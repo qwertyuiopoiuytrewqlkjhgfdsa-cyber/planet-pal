@@ -224,3 +224,38 @@ body.overlay .phead{padding:8px 12px;border-radius:18px;margin-bottom:10px}body.
 .pedestal{position:absolute;bottom:14px;left:50%;width:230px;height:46px;margin-left:-115px;border-radius:50%;background:radial-gradient(ellipse at 50% 35%,#fff,#ffe9f1 55%,#f3c6d6);box-shadow:0 10px 0 -2px #e9b3c6,0 22px 26px rgba(150,80,120,.28);z-index:-1}
 .stagebar{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;position:relative;margin-top:4px}
 .stnote{font-size:11.5px;font-weight:700;color:#8a6f92;margin:8px 6px 0;position:relative}
+
+/* kitchen */
+.kq{display:inline-block;font-size:10px;font-weight:900;border-radius:999px;padding:1px 7px;vertical-align:middle;color:#fff}.kq2{background:#b58cf0}.kq3{background:#f0b23c}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:9px}
+.king{position:relative;background:var(--panel);border:2.5px solid var(--line);border-radius:18px;padding:8px 6px 7px;text-align:center;cursor:pointer;transition:transform .08s}
+.king:hover{transform:translateY(-2px);border-color:var(--accent)}
+.king img,.king .art{width:56px;height:56px;object-fit:contain;display:block;margin:0 auto 3px}
+.king .nm{font-size:11.5px;font-weight:800;line-height:1.2}
+.king.kok{border-color:#7fd3a0;background:color-mix(in srgb,#7fd3a0 16%,var(--panel))}
+.king.kmaybe{border-color:#f0c35a;background:color-mix(in srgb,#f0c35a 16%,var(--panel))}
+.king.kno{border-color:#f2a3ad;opacity:.55}
+.kmark{position:absolute;top:4px;left:7px;font-weight:900;font-size:14px}.kok .kmark{color:#2f9c62}.kmaybe .kmark{color:#b5830c}.kno .kmark{color:#d64860}
+.kinfo{position:absolute;top:4px;right:5px;width:19px;height:19px;border-radius:50%;border:2px solid var(--line);background:var(--panel);font-weight:900;font-size:10px;line-height:1;cursor:pointer;color:var(--muted);font-style:italic}
+.kinfo:hover{border-color:var(--accent);color:var(--accent)}
+.kdish{display:flex;gap:12px;align-items:center;background:var(--panel);border:2.5px solid var(--line);border-radius:20px;padding:9px 13px;margin-bottom:8px;cursor:pointer}
+.kdish:hover{border-color:var(--accent)}.kdish>img,.kdish>.art{width:54px;height:54px;object-fit:contain;flex:none}
+.kd1{flex:1;min-width:0}.kd1 .nm{font-weight:900}.kd1 .meta{font-size:12px;color:var(--muted);font-weight:700}
+.kslots{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:5px}
+.kslotc{display:inline-flex;gap:4px;align-items:center;background:var(--accent-soft);border-radius:999px;padding:2px 5px}.kslotc small{font-weight:800;color:var(--muted)}
+.kplus{color:var(--accent);font-size:16px}.chip.kany{background:var(--accent-soft)}
+.khero{display:flex;gap:16px;align-items:center}.khero>img,.khero>.art{width:92px;height:92px;object-fit:contain;flex:none}
+.kslotrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.kslot{background:var(--panel);border:3px dashed var(--line);border-radius:22px;padding:10px;text-align:center;cursor:pointer;min-height:150px}
+.kslot.on{border-style:solid;border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.kslot.kok{border-style:solid;border-color:#7fd3a0}.kslot.kmaybe{border-style:solid;border-color:#f0c35a}.kslot.kno{border-style:solid;border-color:#ef8b98}
+.kslot img,.kslot .art{width:64px;height:64px;object-fit:contain;display:block;margin:4px auto}
+.kneed{font-size:11.5px;color:var(--muted);font-weight:700}.kneed b{color:var(--ink,inherit);font-size:13px}
+.kempty{font-size:30px;color:var(--line);font-weight:900;padding-top:14px;line-height:1}.kempty small{font-size:11px}
+.kwhy{font-size:11.5px;font-weight:700;margin-top:3px;line-height:1.3}.kok .kwhy{color:#2f9c62}.kmaybe .kwhy{color:#a17408}.kno .kwhy{color:#d64860}
+.kverdict{border-radius:18px;padding:11px 15px;margin:10px 0;font-weight:700;border:2.5px solid var(--line);background:var(--panel);line-height:1.5}
+.kverdict.kok{border-color:#7fd3a0;background:color-mix(in srgb,#7fd3a0 20%,var(--panel));font-size:15px}
+.kverdict.kno{border-color:#ef8b98;background:color-mix(in srgb,#ef8b98 18%,var(--panel))}
+.kverdict.kmaybe{border-color:#f0c35a;background:color-mix(in srgb,#f0c35a 18%,var(--panel))}
+.kgpics{display:flex;gap:2px;margin:6px 0}.kgpics img,.kgpics .art{width:38px;height:38px;object-fit:contain}
+.kbox{border:2.5px solid var(--accent-soft);background:color-mix(in srgb,var(--accent-soft) 45%,var(--panel));border-radius:18px;padding:10px 13px;margin:10px 0}.kbox .btn{margin-top:8px}
