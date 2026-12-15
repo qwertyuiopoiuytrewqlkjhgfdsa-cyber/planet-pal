@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="peach">
+<head>
+<meta charset="utf-8">
+<title>Petit Planet — Planet Pal companion</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <div class="brand"><div id="mascot"></div><div><b>Planet Pal</b><small>your cozy handbook ✿</small></div></div>
+    <nav id="nav"></nav>
+    <div class="foot" id="foot"></div>
+  </aside>
+  <section id="main">
+    <header id="top">
+      <div class="logo" data-go="#/home" title="Home"><span class="gname">Petit <i>Planet</i></span><span class="tag">fan companion ✦</span></div>
+      <input id="q" type="search" placeholder="Search everything… fish, furniture, recipes, neighbors  (Ctrl+K)" autocomplete="off" spellcheck="false">
+      <div class="ovtabs">
+        <button class="btn sm" data-go="#/search">Search</button>
+        <button class="btn sm" data-go="#/today">Today</button>
+        <button class="btn sm" data-go="#/checklist">Checklist</button>
+      </div>
+      <button class="btn hide-ov" id="ovbtn" title="Show the small always-on-top window">Overlay</button>
+      <div id="clock"></div>
+    </header>
+    <main id="view"></main>
+  </section>
+</div>
+<aside id="drawer"><div class="dh"><button class="btn sm" id="dback">←</button><b id="dtitle" style="flex:1"></b><button class="btn sm" id="dclose">Close</button></div><div class="db" id="dbody"></div></aside>
+<div id="stage"><div class="stagebox">
+  <div class="stagehead"><b id="stname"></b><span class="muted" id="stsub"></span></div>
+  <div class="stand" id="stand"><div class="spin" id="spin"></div><div class="pedestal"></div></div>
+  <div class="stagebar"><button class="btn sm" id="stspin">⟳ Auto-spin</button><button class="btn sm" id="stflip">⇄ Flip</button><button class="btn sm" id="stzin">＋</button><button class="btn sm" id="stzout">－</button><button class="btn sm" id="streset">Reset</button><button class="btn sm pri" id="stclose">Close</button></div>
+  <p class="stnote">Drag to turn it · scroll to zoom. This is the game's own picture shown as a turnable cut-out — the game's full 3D models aren't available to fan tools.</p>
+</div></div>
+<div id="toast"></div>
+<script src="normalize.js"></script>
+<script src="data.js"></script>
+<script src="guides.js"></script>
+<script src="app.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

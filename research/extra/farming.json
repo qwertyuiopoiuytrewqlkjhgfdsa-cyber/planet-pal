@@ -1,0 +1,3311 @@
+{
+ "topic": "Farming, Flowers, Fishing & Cooking",
+ "tables": [
+  {
+   "title": "Flower breeding combinations",
+   "note": "Both parents must be the same species. No official percentages exist. Player logs (see 'Player-tested breeding odds') put the chance that a new sprout is the hybrid colour at roughly 1 in 4 with full friend watering; otherwise the sprout copies a parent. Recipes come from player guides and Final Beta records; rows marked 'player-tested live' were seen in the released game.",
+   "columns": [
+    "Flower",
+    "Parent A",
+    "Parent B",
+    "Result",
+    "Chance / notes"
+   ],
+   "rows": [
+    [
+     "Daisy",
+     "White",
+     "Yellow",
+     "Pastel Pink",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net). Can be bred before the mountain unlocks."
+    ],
+    [
+     "Daisy",
+     "Teal",
+     "Teal",
+     "Lime",
+     "Uncommon (blue). Same-colour pair (two separate Teal plants). wiki.net marks this recipe as disputed - other pairs may also work."
+    ],
+    [
+     "Daisy",
+     "Pastel Pink",
+     "Lime",
+     "Violet",
+     "Rare (purple). Needs two hybrids as parents. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Lily",
+     "White",
+     "Yellow",
+     "Golden Yellow",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net). Early hybrid. An older ScreenHype chart calls the result 'orange'."
+    ],
+    [
+     "Lily",
+     "Teal",
+     "Teal",
+     "Mauve",
+     "Uncommon (blue). Same-colour pair. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Lily",
+     "Mauve",
+     "Mauve",
+     "Black Velvet",
+     "Rare (purple). Same-colour hybrid pair. wiki.net marks it disputed (other pairs may also work)."
+    ],
+    [
+     "Mooncycle Rose",
+     "Pink",
+     "Blue",
+     "Mauve",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net). Early hybrid; this is the pair shown in the official handbook example."
+    ],
+    [
+     "Mooncycle Rose",
+     "Teal",
+     "Teal",
+     "Cream",
+     "Uncommon (blue). Same-colour pair. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Mooncycle Rose",
+     "Mauve",
+     "Mauve",
+     "Black Velvet",
+     "Rare (purple). Player-tested on the live game (kazari-qwp records a Mauve x Mauve success). wiki.net still flags it as disputed."
+    ],
+    [
+     "Sunflower",
+     "Yellow",
+     "Red",
+     "Tangerine",
+     "Uncommon (blue). wiki.net marks it disputed (other pairs may also work)."
+    ],
+    [
+     "Sunflower",
+     "Green",
+     "Green",
+     "Cream",
+     "Uncommon (blue). Same-colour pair. Green is the mountain base colour."
+    ],
+    [
+     "Sunflower",
+     "Tangerine",
+     "Cream",
+     "Pastel Pink",
+     "Rare (purple). Needs two hybrids. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "King Protea",
+     "White",
+     "Purple",
+     "Blush",
+     "Uncommon (blue). Early hybrid. wiki.net marks it disputed."
+    ],
+    [
+     "King Protea",
+     "Red",
+     "Red",
+     "Russet",
+     "Uncommon (blue). Same-colour pair. Red is the mountain base colour."
+    ],
+    [
+     "King Protea",
+     "Russet",
+     "Russet",
+     "Sunset",
+     "Rare (purple). Same-colour hybrid pair. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Amaryllis",
+     "Orange",
+     "Orange",
+     "Canary",
+     "Uncommon (blue). Same-colour pair. Orange is the mountain base colour. wiki.net marks it disputed."
+    ],
+    [
+     "Amaryllis",
+     "Red",
+     "White",
+     "Blush",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Amaryllis",
+     "Canary",
+     "Canary",
+     "Lime",
+     "Rare (purple). Same-colour hybrid pair. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Dwarf Dahlia",
+     "Yellow",
+     "Orange",
+     "Pastel Pink",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Dwarf Dahlia",
+     "Yellow",
+     "Teal",
+     "Cream",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Dwarf Dahlia",
+     "Pastel Pink",
+     "Pastel Pink",
+     "Amethyst",
+     "Rare (purple). Same-colour hybrid pair. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Dwarf Dahlia",
+     "Cream",
+     "Pastel Pink",
+     "Blush",
+     "Rare (purple). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Bellflower",
+     "White",
+     "White",
+     "Coral",
+     "Uncommon (blue). Same-colour pair. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Bellflower",
+     "Yellow",
+     "Teal",
+     "Sky Blue",
+     "Uncommon (blue) on petitplanetdex. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Bellflower",
+     "Yellow",
+     "Coral",
+     "Rose Pink",
+     "Rare (purple). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Bellflower",
+     "Sky Blue",
+     "Rose Pink",
+     "Starlace",
+     "Stellar (gold). Top Bellflower colour; needs two hybrids."
+    ],
+    [
+     "Stock (Purple Stock / 'Violet')",
+     "Purple",
+     "Pink",
+     "Fuchsia",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net). petitplanetwiki.net names this species 'Violet'."
+    ],
+    [
+     "Stock (Purple Stock / 'Violet')",
+     "Teal",
+     "Pink",
+     "Primrose",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Stock (Purple Stock / 'Violet')",
+     "Purple",
+     "Fuchsia",
+     "Twilight",
+     "Rare (purple). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Stock (Purple Stock / 'Violet')",
+     "Twilight",
+     "Twilight",
+     "Dusty (called 'Black Velvet' on wiki.net)",
+     "Stellar (gold). Same-colour hybrid pair. Name differs between sources."
+    ],
+    [
+     "Stock (Purple Stock / 'Violet')",
+     "Twilight",
+     "Primrose",
+     "Nightstar",
+     "Stellar (gold). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Canna",
+     "Yellow",
+     "Yellow",
+     "Saffron",
+     "Uncommon (blue). Same-colour pair. 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Canna",
+     "Red",
+     "Orange",
+     "Blush",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Canna",
+     "Saffron",
+     "Saffron",
+     "Jade Gold",
+     "Rare (purple). Same-colour hybrid pair."
+    ],
+    [
+     "Canna",
+     "Jade Gold",
+     "Blush",
+     "Champagne",
+     "Stellar (gold). Top Canna colour."
+    ],
+    [
+     "Moss Rose",
+     "White",
+     "Purple",
+     "Fuchsia",
+     "Uncommon (blue). Player-tested live (kazari-qwp, step 1 of the chain)."
+    ],
+    [
+     "Moss Rose",
+     "Yellow",
+     "Purple",
+     "Tangerine",
+     "Uncommon (blue). Player-tested live. Dead-end colour: no known recipe uses it."
+    ],
+    [
+     "Moss Rose",
+     "White",
+     "Fuchsia",
+     "Blush",
+     "Rare (purple). Player-tested live (step 2)."
+    ],
+    [
+     "Moss Rose",
+     "Blush",
+     "Blush",
+     "Alpenglow (called 'Pink Sunset' on wiki.net)",
+     "Stellar (gold). In the player-tested recipe list (step 3). Same-colour hybrid pair."
+    ],
+    [
+     "Moss Rose",
+     "Yellow",
+     "Blush",
+     "Amberglow (called 'Sunset' on wiki.net)",
+     "Stellar (gold). In the player-tested recipe list (step 3)."
+    ],
+    [
+     "Agapanthus",
+     "Blue",
+     "White",
+     "Blue Ice (called 'Blue and White' on wiki.net)",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Agapanthus",
+     "White",
+     "Purple",
+     "Blush",
+     "Uncommon (blue). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Agapanthus",
+     "White",
+     "Blue Ice",
+     "Baby Blue",
+     "Rare (purple). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Agapanthus",
+     "Purple",
+     "Blush",
+     "Black Velvet",
+     "Rare (purple). 3 sources agree (petitplanetdex, GameWith, petitplanetwiki.net)."
+    ],
+    [
+     "Winter Adonis",
+     "White",
+     "Orange",
+     "Cream",
+     "Uncommon (blue). Player-tested live (kazari-qwp, step 1)."
+    ],
+    [
+     "Winter Adonis",
+     "White",
+     "Red",
+     "Blush",
+     "Uncommon (blue). Player-tested live. Dead-end colour: no known recipe uses it."
+    ],
+    [
+     "Winter Adonis",
+     "White",
+     "Cream",
+     "Sky Blue",
+     "Rare (purple). Player-tested live (step 2). petitplanetdex leaves this pair blank; GameWith and the GitHub data both give White + Cream."
+    ],
+    [
+     "Winter Adonis",
+     "White",
+     "Sky Blue",
+     "Frostwhite",
+     "Stellar (gold). Player-tested live (one recorded success, step 3)."
+    ],
+    [
+     "Petunia",
+     "White",
+     "Red",
+     "Dawn",
+     "Uncommon (blue). UNCONFIRMED: only GameWith lists Petunia pairs; petitplanetdex shows no parents and wiki.net does not list Petunia at all."
+    ],
+    [
+     "Petunia",
+     "Purple",
+     "Purple",
+     "Lavender",
+     "Uncommon (blue). UNCONFIRMED (GameWith only). Same-colour pair."
+    ],
+    [
+     "Petunia",
+     "Dawn",
+     "Lavender",
+     "Sky Blue",
+     "Rare (purple). UNCONFIRMED (GameWith only)."
+    ]
+   ]
+  },
+  {
+   "title": "Flower species overview",
+   "note": "Each planet's own specialty flower is one random species from its galaxy's three. Glenn sells your galaxy's base seed colours. Counts differ by source: 87 flowers / 13 species (wiki.net) vs 93 / 14 with Petunia (petitplanetdex).",
+   "columns": [
+    "Species",
+    "Base colours (seed / wild)",
+    "Where base colours come from",
+    "Hybrid-only colours",
+    "Best rarity"
+   ],
+   "rows": [
+    [
+     "Daisy",
+     "White, Yellow, Teal",
+     "Hexia planets. White/Yellow seeds at Glenn's Goods; Teal after the mountain area opens (Luca Arbor Lv. 13)",
+     "Pastel Pink, Lime, Violet",
+     "Rare"
+    ],
+    [
+     "Lily",
+     "White, Yellow, Teal",
+     "Hexia. Same rule as Daisy",
+     "Golden Yellow, Mauve, Black Velvet",
+     "Rare"
+    ],
+    [
+     "Mooncycle Rose",
+     "Pink, Blue, Teal",
+     "Hexia. Pink/Blue at Glenn's; Teal with the mountain",
+     "Mauve, Cream, Black Velvet",
+     "Rare"
+    ],
+    [
+     "Sunflower",
+     "Red, Yellow, Green",
+     "Taffeh. Green with the mountain",
+     "Tangerine, Cream, Pastel Pink",
+     "Rare"
+    ],
+    [
+     "King Protea",
+     "Purple, White, Red",
+     "Taffeh. Red with the mountain",
+     "Blush, Russet, Sunset",
+     "Rare"
+    ],
+    [
+     "Amaryllis",
+     "Red, White, Orange",
+     "Taffeh. Orange with the mountain",
+     "Canary, Blush, Lime",
+     "Rare"
+    ],
+    [
+     "Dwarf Dahlia",
+     "Yellow, Orange, Teal",
+     "Starsea Voyage islets (dig up plants, or seeds from voyage surprise chests)",
+     "Pastel Pink, Cream, Amethyst, Blush",
+     "Rare"
+    ],
+    [
+     "Bellflower",
+     "White, Teal, Yellow",
+     "Islets",
+     "Coral, Sky Blue, Rose Pink, Starlace",
+     "Stellar"
+    ],
+    [
+     "Stock (Purple Stock)",
+     "Purple, Pink, Teal",
+     "Islets",
+     "Fuchsia, Primrose, Twilight, Dusty, Nightstar",
+     "Stellar (x2)"
+    ],
+    [
+     "Canna",
+     "Orange, Yellow, Red",
+     "Islets (petitplanetdex) - wiki.net files it under Taffeh; conflicting",
+     "Saffron, Blush, Jade Gold, Champagne",
+     "Stellar"
+    ],
+    [
+     "Moss Rose",
+     "White, Purple, Yellow",
+     "Islets",
+     "Fuchsia, Tangerine, Blush, Alpenglow, Amberglow",
+     "Stellar (x2)"
+    ],
+    [
+     "Agapanthus",
+     "Blue, Purple, White",
+     "Islets",
+     "Blue Ice, Blush, Baby Blue, Black Velvet",
+     "Rare"
+    ],
+    [
+     "Winter Adonis",
+     "Orange, Red, White",
+     "Islets (Season of Snowfall voyage zone)",
+     "Cream, Blush, Sky Blue, Frostwhite",
+     "Stellar"
+    ],
+    [
+     "Petunia",
+     "White, Red, Purple",
+     "Unknown - region blank in game data; may be future content",
+     "Lavender, Dawn, Sky Blue",
+     "Rare"
+    ]
+   ]
+  },
+  {
+   "title": "Flower rarity, value and limits",
+   "note": "Prices and points are from 1.0.0 game data via petitplanetdex (wiki.net lists Stellar at 30 points - conflict). Revert counts and daily caps are unverified player reports; a Final Beta report instead claimed 10 new flowers total per planet per day.",
+   "columns": [
+    "Quality",
+    "Sell price (Dough)",
+    "Collection points",
+    "Flowers needed per hair dye",
+    "Picks before colour reverts (player reports)",
+    "Daily new-colour cap (player reports)"
+   ],
+   "rows": [
+    [
+     "Common (base colours)",
+     "2",
+     "5",
+     "30",
+     "Does not revert",
+     "-"
+    ],
+    [
+     "Uncommon / blue (1st-step hybrids)",
+     "12",
+     "10",
+     "3",
+     "about 7",
+     "10"
+    ],
+    [
+     "Rare / purple (2nd-step hybrids)",
+     "48",
+     "20",
+     "2",
+     "about 6",
+     "8 (another report says 4)"
+    ],
+    [
+     "Stellar / gold (3rd-step hybrids)",
+     "240",
+     "40",
+     "1",
+     "about 5",
+     "6 (another report says 4)"
+    ]
+   ]
+  },
+  {
+   "title": "Flower breeding rules and layouts",
+   "columns": [
+    "Topic",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Basic rule",
+     "Two plants of the same species next to each other, at least one empty soil tile touching them, watered every day. At the daily reset a new bud may appear in the empty tile."
+    ],
+    [
+     "What can be a parent",
+     "Plants in bud or full bloom can pair; fresh seedlings cannot yet. Same-colour recipes still need two separate plants."
+    ],
+    [
+     "Adjacency",
+     "Players report all 8 surrounding tiles count, diagonals included. petitplanetdex still treats diagonal pairing as unverified - when testing a new pair, put the plants directly side by side."
+    ],
+    [
+     "Result of a sprout",
+     "A sprout is either the hybrid colour or a plain copy of one parent. Only specific colour pairs can give a new colour."
+    ],
+    [
+     "Reading the result early",
+     "The bud's name already states its colour (for example 'Pastel Pink Daisy Bud'), so you do not have to wait for the bloom."
+    ],
+    [
+     "Watering",
+     "Rain and snow water flowers for you. Flower tiles show a watering status like crops."
+    ],
+    [
+     "Friend / neighbour watering",
+     "Officially raises the chance of a new colour. Player reports: up to 4-5 friend waterings per flower per day; best logged results were at 4."
+    ],
+    [
+     "Growth time",
+     "Flower seeds take about 2 days; stages are Seedling, Bud, Plant."
+    ],
+    [
+     "Picking vs digging",
+     "Picking gives the flower item (dye, gifts, cooking, QualityPro fertiliser) and does not stop breeding. Digging with the shovel gives a replantable 'Plant'."
+    ],
+    [
+     "Colour reversion",
+     "Rare-coloured plants turn back into a common colour after several pickings, so keep one unpicked plant of each hybrid as breeding stock."
+    ],
+    [
+     "Common buds",
+     "If a copy of a parent sprouts, dig it out or move it so the gap is free again."
+    ],
+    [
+     "Layout: isolated pair",
+     "A B with space all round. Best for proving a recipe."
+    ],
+    [
+     "Layout: cross",
+     "One scarce parent in the middle with four of the other colour on its sides, corners left empty."
+    ],
+    [
+     "Layout: X / five-plant",
+     "Four corners plus centre of a 3x3, edges empty."
+    ],
+    [
+     "Layout: 3x3 checkerboard",
+     "Alternate the two colours with gaps that touch both."
+    ],
+    [
+     "Layout: 3x3 ring",
+     "Eight plants around one empty centre tile; compact (GameWith)."
+    ],
+    [
+     "Layout: alternating rows",
+     "Two staggered rows of A/B with empty rows either side for bulk breeding."
+    ],
+    [
+     "Mistake to avoid",
+     "A solid block of flowers has nowhere for a sprout to land. Paths and other objects next to the bed also block landing tiles."
+    ]
+   ]
+  },
+  {
+   "title": "Player-tested breeding odds (kazari-qwp GitHub data, to 14 Dec 2026)",
+   "note": "Unofficial community research, translated from Chinese. The authors state the model is still uncertain.",
+   "columns": [
+    "Measure",
+    "Value",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Sample size",
+     "21 plot records, 62 offspring, 16 new colours",
+     "Winter Adonis, Moss Rose and Mooncycle Rose only. Small sample; treat as rough."
+    ],
+    [
+     "New colour among offspring, 4 friend waterings",
+     "13 of 50 (about 27%; 95% range roughly 16-40%)",
+     "The rest were copies of a parent."
+    ],
+    [
+     "New colour among offspring, 2 friend waterings",
+     "3 of 12",
+     "Too few to compare reliably."
+    ],
+    [
+     "1 friend watering",
+     "0 offspring from the one plot logged",
+     "That plot was also blocked by a road and other flowers."
+    ],
+    [
+     "Chance a parent produces any sprout per day",
+     "about 19% per plant (or about 9% per neighbouring partner)",
+     "Two competing models; the data cannot yet tell them apart."
+    ],
+    [
+     "Daily new-colour cap seen in game",
+     "10 blue, 8 purple, 6 gold per account",
+     "Copies do not use up the cap."
+    ],
+    [
+     "Parents per day",
+     "A pair that sprouts is used up for that day",
+     "Leave free tiles next to both parents."
+    ],
+    [
+     "Gold (Stellar) plants",
+     "Give one flower a day for five days after the first day, then revert",
+     "Matches the 'about 5 picks' report."
+    ],
+    [
+     "Hybrid depth",
+     "Step 1 = blue, step 2 = purple, step 3 = gold",
+     "For example White+Orange -> Cream -> Sky Blue -> Frostwhite Winter Adonis."
+    ]
+   ]
+  },
+  {
+   "title": "Crop grades",
+   "note": "Prices are Glenn's base values from 1.0.0 data (petitplanetdex; other lists match). GameWith's Melon example shows exactly double (24 / 48 / 100 / 100 / 600), which looks like a high Greenmarket day - treat as conflicting. Collection points from wiki.net.",
+   "columns": [
+    "Grade",
+    "Quality tier",
+    "Sell price: 1-day crops",
+    "Sell price: multi-harvest crops",
+    "How to get it"
+   ],
+   "rows": [
+    [
+     "Stunted",
+     "Common (5 pts)",
+     "6",
+     "12",
+     "Bad outcome. Dry, pest-hit beds drop ripening crops to this grade. A tester also saw more Stunted crops when using FastGro (unconfirmed)."
+    ],
+    [
+     "Ordinary (no prefix)",
+     "Uncommon (10 pts)",
+     "12",
+     "24",
+     "Default harvest."
+    ],
+    [
+     "Strange",
+     "Rare (15 pts)",
+     "25",
+     "50",
+     "Interplanting: different crop species on neighbouring plots (diagonals count), watered daily. Unlocks with Farming Skill Lv. 1."
+    ],
+    [
+     "Plump (GameWith: 'Large')",
+     "Rare (15 pts)",
+     "25",
+     "50",
+     "Same-crop planting: the same species on neighbouring plots, watered daily. A solid 3x3 block (or 3x6) works well. Unlocks with Farming Skill Lv. 1."
+    ],
+    [
+     "Dreamcrown (giant)",
+     "Stellar (30 pts)",
+     "150",
+     "300",
+     "Farming Skill Lv. 6. A mature Strange plant and a mature Plump plant of the same species inside one 2x2 group with ordinary crops of that species; rolls when the ordinary crops mature. Not guaranteed. Uses 4 plots."
+    ],
+    [
+     "Radiant Crown (tinted Dreamcrown)",
+     "Stellar",
+     "225 (top variant 270)",
+     "450 (top variant 540)",
+     "Farming Skill Lv. 12. Ring the Dreamcrown bed with flowers or trees of a single colour; the colour steers which variant appears."
+    ]
+   ]
+  },
+  {
+   "title": "Crops: growth, harvests and prices",
+   "note": "All 17 crops grow in every season. Seeds cost about 2 Dough at Glenn's. Each harvest can give up to 3 items. Day counts are from wiki.net's seed table; petitplanetdex warns that a growth stage is not a fixed number of days. The gap between repeat harvests is not documented.",
+   "columns": [
+    "Crop",
+    "Type",
+    "First growth / harvests per plant",
+    "Ordinary sell price",
+    "Dreamcrown sell price",
+    "Seed source"
+   ],
+   "rows": [
+    [
+     "Rice",
+     "Grain",
+     "1 day, 1 harvest",
+     "12",
+     "150",
+     "Glenn's Goods from the start (5 free seeds at Farming Lv. 1)"
+    ],
+    [
+     "Pepper",
+     "Vegetable",
+     "1 day, 1 harvest",
+     "12",
+     "150",
+     "Glenn's Goods from the start (5 free seeds at Farming Lv. 1)"
+    ],
+    [
+     "Wheat",
+     "Grain",
+     "1 day, 1 harvest",
+     "12",
+     "150",
+     "Glenn's Goods at Farming Lv. 2"
+    ],
+    [
+     "Garlic",
+     "Vegetable",
+     "1 day, 1 harvest",
+     "12",
+     "150",
+     "Starsea Voyage: Hexia zone H83 Garlic Islet"
+    ],
+    [
+     "Dragon Fruit",
+     "Fruit",
+     "1 day, 1 harvest",
+     "12",
+     "150",
+     "Starsea Voyage: Taffeh zone T31 Dragon Fruit Village Islet"
+    ],
+    [
+     "Tomato",
+     "Vegetable",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 2"
+    ],
+    [
+     "Potato",
+     "Vegetable",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 3"
+    ],
+    [
+     "Carrot",
+     "Vegetable",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 3"
+    ],
+    [
+     "Pineapple",
+     "Fruit",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 3"
+    ],
+    [
+     "Melon",
+     "Fruit",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 4"
+    ],
+    [
+     "Corn",
+     "Grain",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 4"
+    ],
+    [
+     "Cabbage",
+     "Vegetable",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 5"
+    ],
+    [
+     "Eggplant",
+     "Vegetable",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 5"
+    ],
+    [
+     "Cucumber",
+     "Vegetable",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 6"
+    ],
+    [
+     "Strawberry",
+     "Fruit",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Glenn's Goods at Farming Lv. 6"
+    ],
+    [
+     "Blueberry",
+     "Fruit",
+     "2 days, 3 harvests",
+     "24",
+     "300",
+     "Starsea Voyage: Season of Snowfall, Hexia zone H84 Berry Islet"
+    ],
+    [
+     "Passion Fruit",
+     "Fruit",
+     "2 stages, 3 harvests (day count not listed)",
+     "24",
+     "300",
+     "Not found - seed source unconfirmed"
+    ]
+   ]
+  },
+  {
+   "title": "Radiant Crown colour variants",
+   "note": "From 1.0.0 game data via petitplanetdex; not yet verified in play. Every crop has three 1.5x variants and one 1.8x top variant. Where two variants of one crop share a colour group, how the game chooses between them is unknown.",
+   "columns": [
+    "Crop",
+    "Variant",
+    "Sell price (Dough)",
+    "Nearby plant colour that favours it"
+   ],
+   "rows": [
+    [
+     "Blueberry",
+     "Aqua Crown Blueberry",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Blueberry",
+     "Amber Crown Blueberry",
+     "450",
+     "amber"
+    ],
+    [
+     "Blueberry",
+     "Lilac Crown Blueberry",
+     "450",
+     "lilac"
+    ],
+    [
+     "Blueberry",
+     "Peridot Crown Blueberry",
+     "540",
+     "green, aqua"
+    ],
+    [
+     "Cabbage",
+     "Roseate Crown Cabbage",
+     "450",
+     "red"
+    ],
+    [
+     "Cabbage",
+     "Amber Crown Cabbage",
+     "450",
+     "amber"
+    ],
+    [
+     "Cabbage",
+     "Azure Crown Cabbage",
+     "450",
+     "blue"
+    ],
+    [
+     "Cabbage",
+     "Honeyhaze Crown Cabbage",
+     "540",
+     "amber"
+    ],
+    [
+     "Carrot",
+     "Aqua Crown Carrot",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Carrot",
+     "Jade Crown Carrot",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Carrot",
+     "Lilac Crown Carrot",
+     "450",
+     "lilac"
+    ],
+    [
+     "Carrot",
+     "Honeyhaze Crown Carrot",
+     "540",
+     "amber"
+    ],
+    [
+     "Corn",
+     "Lilac Crown Corn",
+     "450",
+     "lilac"
+    ],
+    [
+     "Corn",
+     "Azure Crown Corn",
+     "450",
+     "blue"
+    ],
+    [
+     "Corn",
+     "Jade Crown Corn",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Corn",
+     "Cerulean Crown Corn",
+     "540",
+     "green, aqua"
+    ],
+    [
+     "Cucumber",
+     "Azure Crown Cucumber",
+     "450",
+     "blue"
+    ],
+    [
+     "Cucumber",
+     "Roseate Crown Cucumber",
+     "450",
+     "red"
+    ],
+    [
+     "Cucumber",
+     "Amber Crown Cucumber",
+     "450",
+     "amber"
+    ],
+    [
+     "Cucumber",
+     "Sunflare Crown Cucumber",
+     "540",
+     "red"
+    ],
+    [
+     "Dragon Fruit",
+     "Lilac Crown Dragon Fruit",
+     "225",
+     "lilac"
+    ],
+    [
+     "Dragon Fruit",
+     "Azure Crown Dragon Fruit",
+     "225",
+     "blue"
+    ],
+    [
+     "Dragon Fruit",
+     "Jade Crown Dragon Fruit",
+     "225",
+     "green, aqua"
+    ],
+    [
+     "Dragon Fruit",
+     "Nebula Crown Dragon Fruit",
+     "270",
+     "lilac"
+    ],
+    [
+     "Eggplant",
+     "Amber Crown Eggplant",
+     "450",
+     "amber"
+    ],
+    [
+     "Eggplant",
+     "Aqua Crown Eggplant",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Eggplant",
+     "Jade Crown Eggplant",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Eggplant",
+     "Sunflare Crown Eggplant",
+     "540",
+     "red"
+    ],
+    [
+     "Garlic",
+     "Jade Crown Garlic",
+     "225",
+     "green, aqua"
+    ],
+    [
+     "Garlic",
+     "Aqua Crown Garlic",
+     "225",
+     "green, aqua"
+    ],
+    [
+     "Garlic",
+     "Lilac Crown Garlic",
+     "225",
+     "lilac"
+    ],
+    [
+     "Garlic",
+     "Honeyhaze Crown Garlic",
+     "270",
+     "amber"
+    ],
+    [
+     "Melon",
+     "Roseate Crown Melon",
+     "450",
+     "red"
+    ],
+    [
+     "Melon",
+     "Aqua Crown Melon",
+     "450",
+     "aqua"
+    ],
+    [
+     "Melon",
+     "Lilac Crown Melon",
+     "450",
+     "lilac"
+    ],
+    [
+     "Melon",
+     "Frost Crown Melon",
+     "540",
+     "blue"
+    ],
+    [
+     "Passion Fruit",
+     "Roseate Crown Passion Fruit",
+     "450",
+     "red"
+    ],
+    [
+     "Passion Fruit",
+     "Jade Crown Passion Fruit",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Passion Fruit",
+     "Azure Crown Passion Fruit",
+     "450",
+     "blue"
+    ],
+    [
+     "Passion Fruit",
+     "Peridot Crown Passion Fruit",
+     "540",
+     "green, aqua"
+    ],
+    [
+     "Pepper",
+     "Lilac Crown Pepper",
+     "225",
+     "lilac"
+    ],
+    [
+     "Pepper",
+     "Jade Crown Pepper",
+     "225",
+     "green, aqua"
+    ],
+    [
+     "Pepper",
+     "Roseate Crown Pepper",
+     "225",
+     "red"
+    ],
+    [
+     "Pepper",
+     "Frost Crown Pepper",
+     "270",
+     "blue"
+    ],
+    [
+     "Pineapple",
+     "Roseate Crown Pineapple",
+     "450",
+     "red"
+    ],
+    [
+     "Pineapple",
+     "Azure Crown Pineapple",
+     "450",
+     "blue"
+    ],
+    [
+     "Pineapple",
+     "Jade Crown Pineapple",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Pineapple",
+     "Peridot Crown Pineapple",
+     "540",
+     "green, aqua"
+    ],
+    [
+     "Potato",
+     "Roseate Crown Potato",
+     "450",
+     "red"
+    ],
+    [
+     "Potato",
+     "Amber Crown Potato",
+     "450",
+     "amber"
+    ],
+    [
+     "Potato",
+     "Jade Crown Potato",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Potato",
+     "Nebula Crown Potato",
+     "540",
+     "lilac"
+    ],
+    [
+     "Rice",
+     "Lilac Crown Rice",
+     "225",
+     "lilac"
+    ],
+    [
+     "Rice",
+     "Roseate Crown Rice",
+     "225",
+     "red"
+    ],
+    [
+     "Rice",
+     "Jade Crown Rice",
+     "225",
+     "green, aqua"
+    ],
+    [
+     "Rice",
+     "Cerulean Crown Rice",
+     "270",
+     "green, aqua"
+    ],
+    [
+     "Strawberry",
+     "Amber Crown Strawberry",
+     "450",
+     "amber"
+    ],
+    [
+     "Strawberry",
+     "Azure Crown Strawberry",
+     "450",
+     "blue"
+    ],
+    [
+     "Strawberry",
+     "Lilac Crown Strawberry",
+     "450",
+     "lilac"
+    ],
+    [
+     "Strawberry",
+     "Frost Crown Strawberry",
+     "540",
+     "blue"
+    ],
+    [
+     "Tomato",
+     "Roseate Crown Tomato",
+     "450",
+     "red"
+    ],
+    [
+     "Tomato",
+     "Amber Crown Tomato",
+     "450",
+     "amber"
+    ],
+    [
+     "Tomato",
+     "Jade Crown Tomato",
+     "450",
+     "green, aqua"
+    ],
+    [
+     "Tomato",
+     "Nebula Crown Tomato",
+     "540",
+     "lilac"
+    ],
+    [
+     "Wheat",
+     "Aqua Crown Wheat",
+     "225",
+     "green, aqua"
+    ],
+    [
+     "Wheat",
+     "Roseate Crown Wheat",
+     "225",
+     "red"
+    ],
+    [
+     "Wheat",
+     "Jade Crown Wheat",
+     "225",
+     "green, aqua"
+    ],
+    [
+     "Wheat",
+     "Cerulean Crown Wheat",
+     "270",
+     "green, aqua"
+    ]
+   ]
+  },
+  {
+   "title": "Fertilisers",
+   "note": "Composter: up to 50 ingredients per batch; more and better ingredients give more fertiliser; a preview of the result unlocks at Lv. 4. Mixing capacity starts at 25 and rises by 5 per level from Lv. 3 to 75 at Lv. 12. One fertiliser type per plant, once per harvest; apply in Precision Farming mode. Failed dishes also work as ingredients.",
+   "columns": [
+    "Fertiliser",
+    "Unlock (Farming Skill)",
+    "Made mostly from",
+    "Effect",
+    "Best use"
+   ],
+   "rows": [
+    [
+     "YieldBoost",
+     "Lv. 2 (comes with the Composter)",
+     "Plant matter: Wildgrass, wood, withered seedlings",
+     "Higher chance of extra produce per harvest. Does nothing for Plump or Dreamcrown plants.",
+     "Ordinary beds while grinding harvest-count tasks and cooking stock."
+    ],
+    [
+     "QualityPro",
+     "Lv. 3",
+     "Food-type items / fresh flowers (spare common blooms)",
+     "Higher chance of better-grade crops.",
+     "Plump, Strange and Dreamcrown beds."
+    ],
+    [
+     "FastGro",
+     "Lv. 5",
+     "Creatures: fish, insects, shore creatures",
+     "Shorter growth time. No effect on crops that mature in one day.",
+     "Multi-day crops needed for an order. One tester linked it to more Stunted crops (unconfirmed)."
+    ]
+   ]
+  },
+  {
+   "title": "Farming Skill levels",
+   "columns": [
+    "Level",
+    "Task to clear",
+    "Unlocks"
+   ],
+   "rows": [
+    [
+     "1",
+     "Grow Luca Arbor to Lv. 2",
+     "Plump and Strange crops; 5 Rice + 5 Pepper seeds"
+    ],
+    [
+     "2",
+     "Harvest 20 crops",
+     "Wheat and Tomato seeds at Glenn's; Composter + YieldBoost"
+    ],
+    [
+     "3",
+     "Harvest 40 crops",
+     "Potato, Carrot, Pineapple seeds; QualityPro; capacity 30"
+    ],
+    [
+     "4",
+     "Harvest 40 crops + 2 Strange crops",
+     "Melon and Corn seeds; fertiliser preview; capacity 35"
+    ],
+    [
+     "5",
+     "Harvest 40 crops + 2 Plump crops",
+     "Cabbage and Eggplant seeds; FastGro; 5 QualityPro; capacity 40"
+    ],
+    [
+     "6",
+     "Harvest 60 crops",
+     "Dreamcrown crops; Cucumber and Strawberry seeds; capacity 45"
+    ],
+    [
+     "7",
+     "Harvest 180 crops",
+     "Capacity 50"
+    ],
+    [
+     "8",
+     "Harvest 180 crops + 5 Strange crops",
+     "Capacity 55"
+    ],
+    [
+     "9",
+     "Harvest 250 crops + fertilise 80 times",
+     "Capacity 60"
+    ],
+    [
+     "10",
+     "Harvest 300 crops + fertilise 100 times",
+     "Capacity 65"
+    ],
+    [
+     "11",
+     "Harvest 10 Strange + 10 Plump crops",
+     "Capacity 70"
+    ],
+    [
+     "12",
+     "Harvest 350 crops + 1 Dreamcrown",
+     "Radiant Crown crops; capacity 75"
+    ]
+   ]
+  },
+  {
+   "title": "Farming basics and field care",
+   "columns": [
+    "Topic",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Unlock",
+     "Farming opens when Luca Arbor reaches Lv. 2 (first 20 Luca). Yunguo gives the Shovel and Watering Bucket."
+    ],
+    [
+     "Plot count",
+     "Arbor levels 3, 6, 8, 11, 16, 18, 21, 22, 26, 27 and 29 each add 5 plots; launch cap is 90 plots. GreenNote on the phone shows used/limit."
+    ],
+    [
+     "Watering",
+     "One pour covers 6 plots; hold and walk to chain. The Power Spread meal buff widens watering and fertilising (GameWith: 9 plots; wiki.net: 12 tiles - conflicting) and is spent per use, not by time."
+    ],
+    [
+     "Seed pouch",
+     "In Precision Farming mode a seed bag sows up to 6 dug plots at once."
+    ],
+    [
+     "Pests",
+     "Appear when a bed is left dry, and more often in dense same-crop blocks. They lower crop quality (down to Stunted). Catch them with the Insect Net."
+    ],
+    [
+     "Scarecrow",
+     "'Check Field' lists every nearby crop, harvest count, and how many plots need water, fertiliser or pest removal. From Yunguo Bond Lv. 5 you can ask her to water from here."
+    ],
+    [
+     "Resetting a bed",
+     "Harvest only the ordinary crops and replant around standing Plump/Strange plants; picking a high-grade plant removes it from the setup."
+    ],
+    [
+     "Moving plants",
+     "Shovel 'dig only' lifts a whole mature plant into the bag so it can be replanted in a Dreamcrown bed."
+    ],
+    [
+     "Strange weighting (3x3 alternating rows)",
+     "Relative weights reported by wiki.net: corners 2, top/bottom middle 3, side middle 4, centre 6 - the middle row is best."
+    ],
+    [
+     "Dreamcrown bed",
+     "Middle row alternating Strange and Plump plants of one species, ordinary rows of that species above and below. Extend the row for more 2x2 rolls."
+    ],
+    [
+     "Seasons",
+     "All crops grow all year. Seasons matter for creatures, not crops."
+    ],
+    [
+     "Weather",
+     "Unlocks at Luca Arbor Lv. 5. The Weather Clock setting only changes lighting, not spawns. Real rain and snow water plants."
+    ],
+    [
+     "Greenmarket",
+     "Crop buy prices change at 12:00 and 20:00 server time; 12-Dough crops swing between 6 and 24. Prices differ per planet - the Galactic Bazaar price board lets you visit the best one. Selling 800 Dough of crops unlocks the price forecast."
+    ]
+   ]
+  },
+  {
+   "title": "Crop profit estimate per plot",
+   "note": "ESTIMATE calculated for this file from base prices; not from a published guide. Repeat-harvest timing and average yield are undocumented, so real numbers will differ. Greenmarket swings (0.5x-2x) matter more than crop choice.",
+   "columns": [
+    "Crop group",
+    "Assumption",
+    "Dough per plot per day (ordinary grade, base price)",
+    "Comment"
+   ],
+   "rows": [
+    [
+     "1-day crops (Rice, Wheat, Pepper, Garlic, Dragon Fruit)",
+     "1 item per harvest, replant daily, seed 2 Dough",
+     "about 10",
+     "Up to 3 items per harvest would give up to about 34. Best for hitting Greenmarket forecasts because they can be planted the day before."
+    ],
+    [
+     "Multi-harvest crops (Tomato, Melon, etc.)",
+     "1 item per harvest, 3 harvests, repeat harvests one day apart (unverified)",
+     "about 17",
+     "Up to about 53 with 3 items per harvest. Less replanting work."
+    ],
+    [
+     "Plump / Strange",
+     "Same beds, better layout and QualityPro",
+     "roughly double per item (25 or 50)",
+     "Often worth more as cooking ingredients (purple-ingredient dishes)."
+    ],
+    [
+     "Dreamcrown",
+     "4 plots, chance-based",
+     "150 or 300 each; Radiant up to 270 or 540",
+     "Highest single-item value; banquet 'Dreamy' dishes need gold ingredients."
+    ]
+   ]
+  },
+  {
+   "title": "Fruit trees and tree crops",
+   "note": "Planet specialty is a flower species, not a fruit, as far as current guides show.",
+   "columns": [
+    "Item",
+    "Source",
+    "Status / notes"
+   ],
+   "rows": [
+    [
+     "Apple",
+     "Apple Tree (Apple Seed at Glenn's, about 3 days to grow)",
+     "In the live game. Hexia-side tree; also drops Raw Timber."
+    ],
+    [
+     "Plum",
+     "Plum Tree",
+     "Seed listed at Glenn's; wiki.net flags the fruit as 'upcoming content' - unconfirmed."
+    ],
+    [
+     "Mango",
+     "Mango Tree",
+     "Taffeh-side tree, drops Flamewood. Fruit flagged 'upcoming' on wiki.net but the tree is used in live wood-farming guides - conflicting."
+    ],
+    [
+     "Avocado",
+     "Avocado Tree",
+     "Taffeh-side; flagged 'upcoming' - unconfirmed."
+    ],
+    [
+     "Cactus Fruit",
+     "Cactus",
+     "Flagged 'upcoming' - unconfirmed. Cactus also gives Cactus Fiber."
+    ],
+    [
+     "Bamboo Shoot",
+     "Chopping Bamboo (bamboo groves, especially on islets)",
+     "Counts as a Vegetable in recipes. Also gives Bamboo Logs."
+    ],
+    [
+     "Shaking trees",
+     "Any fruit tree",
+     "Shaking gives fruit to eat without using stamina tools; raw fruit only restores 15 stamina."
+    ],
+    [
+     "Tree harvest limit",
+     "Mattock",
+     "A tree is not destroyed; it drops wood/items up to 3 times a day and refills the next day."
+    ],
+    [
+     "Fruit hybrids / 'fruit king' grid",
+     "-",
+     "NOT FOUND. No source describes fruit-tree crossbreeding or a per-planet signature fruit in the global version. The only 'giant' mechanic is the Dreamcrown for farm crops (including the fruits Melon, Pineapple, Strawberry, Blueberry, Passion Fruit, Dragon Fruit)."
+    ]
+   ]
+  },
+  {
+   "title": "Fishing mechanics",
+   "columns": [
+    "Topic",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Unlock",
+     "Early main story ('Freshwater Fish Observation' with Mobai); catch 5 species to continue."
+    ],
+    [
+     "Rod and bait",
+     "One Fishing Rod for everything. No bait and no rod upgrades are documented."
+    ],
+    [
+     "Casting",
+     "Hold to aim, drag the bobber onto a fish shadow, release. Fish are not scared by a near miss; aiming slightly in front of the mouth works best."
+    ],
+    [
+     "Bite",
+     "The bobber dips (sound cue / 'bite' prompt). Hold to lift and reel."
+    ],
+    [
+     "Fighting fish",
+     "Tougher sea fish need repeated reeling. When the line turns red, let go (or tap quickly) until it turns white, then hold again."
+    ],
+    [
+     "Line breaks",
+     "The fish stays in the water after a snapped line, so you can retry. One guide says a fish that escapes twice may stay wary until the next day (unconfirmed)."
+    ],
+    [
+     "Shadows",
+     "All fish show as dark shadows. Guides mention small, medium and glowing/sparkling gold shadows; sparkle marks rare fish. No per-species shadow-size table exists yet."
+    ],
+    [
+     "Stars and size",
+     "Each catch rolls a size within the species range (shown in the Omnidex). Bigger size = more stars = higher price; a 3-star fish sells for about 18% more than a 2-star one."
+    ],
+    [
+     "Rainbow fish",
+     "A rare rainbow-coloured specimen can appear and counts as the size record for its species (beta-era report, unconfirmed)."
+    ],
+    [
+     "Habitats",
+     "Coastal Waters (67 species), River (44), Mountain Lake (12), Lowland Lake (12), Waterfall Downstream (4) = 139 fish. Counts from the Final Beta table."
+    ],
+    [
+     "Time / weather / season",
+     "About 104 fish bite at any hour and 132 in any weather; the rest need day, night, rain or snow (for example Chum Salmon: winter, snowing). Each Omnidex entry lists its window."
+    ],
+    [
+     "Galaxy and islets",
+     "Hexia and Taffeh planets have exclusive fish; islets on Starsea Voyages add more, and 'flourishing' islets are said to raise rare spawns."
+    ],
+    [
+     "Stamina",
+     "Casting uses stamina; at 0 you cannot fish."
+    ],
+    [
+     "Meal buff",
+     "Angler's Strength (GameWith: 'Fishing Power'): tough freshwater fish bite more readily and tough sea fish are easier to reel. Tier I 25 s, II 40 s, III 60 s."
+    ],
+    [
+     "First catch",
+     "Donate the first of each species to Mors (Eco-house / Omni-Gallery) for collection points and Omni-Vouchers, then sell duplicates. Milestones at 20, 45, 70 and 100 species."
+    ],
+    [
+     "Value bands (2-star / 3-star)",
+     "Common about 15-22 / 18-26; Uncommon about 34-50 / 40-58; Stellar about 134-242 / 159-286 Dough."
+    ],
+    [
+     "Other uses",
+     "Cooking ingredient (Fish, Meat, Freshwater Fish slots, some need a quality tier) and FastGro fertiliser."
+    ]
+   ]
+  },
+  {
+   "title": "Fishing pond build rules",
+   "note": "Community-discovered and tested by petitplanetwiki.net (a Stellar Sockeye Salmon was caught from a home pond). Not official.",
+   "columns": [
+    "Rule",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Idea",
+     "Fill in natural rivers and build your own ponds so every freshwater fish spawns close to home. River fish move into ponds once rivers are gone."
+    ],
+    [
+     "Number of water bodies",
+     "Exactly four on the planet; every separate puddle counts."
+    ],
+    [
+     "Minimum size",
+     "Each water body at least 13x13 tiles (it may be split into 6x6 fishing sections)."
+    ],
+    [
+     "Spacing",
+     "13 tiles of land between ponds, or they will not stock."
+    ],
+    [
+     "Height decides the fish",
+     "Terrain layers 1-2 = Lowland Lake fish; layer 3 and above = Mountain Lake fish."
+    ],
+    [
+     "Waterfall fish",
+     "Raise ground around the pond to layer 3 so water falls into it; the pond must sit at the bottom of the fall."
+    ],
+    [
+     "Suggested split",
+     "Two ponds on the plains, two raised, each with a waterfall rim."
+    ],
+    [
+     "Why 6x6 sections",
+     "6 tiles is about the maximum cast distance; one section shows up to about 3 fish."
+    ],
+    [
+     "Respawn",
+     "Fish restock in a section once you are roughly 12 tiles away - walk a loop around the outside rather than standing in the middle."
+    ],
+    [
+     "Compact loop variant (Reddit)",
+     "6x6 sections packed into a square ring with an empty 15x15 centre. This bends the spacing rule and relies on the distance-based respawn - less proven."
+    ],
+    [
+     "Slow restocking",
+     "Usually caused by leftover water elsewhere on the planet; shrink or remove it."
+    ],
+    [
+     "Sea fish",
+     "Unaffected - Coastal Waters keep their own list, and shore catches remain the best sellers."
+    ]
+   ]
+  },
+  {
+   "title": "Bug catching and shore creature mechanics",
+   "note": "Shore creatures sell for more than fish or bugs of the same rarity, which is why guides call beach runs the best early Dough.",
+   "columns": [
+    "Topic",
+    "Bugs (Insect Net)",
+    "Shore creatures (Shellfish Tongs)"
+   ],
+   "rows": [
+    [
+     "Unlock",
+     "Main memo 'Insect Observation'; catch 5 species",
+     "Main memo 'The Planet's Beach and Sea' (meet Elsasani on the beach); catch 5 species"
+    ],
+    [
+     "Catching",
+     "Walk up until a yellow icon shows over the bug, then swing",
+     "Same yellow icon; aim and press"
+    ],
+    [
+     "Sneaking",
+     "Hold the button to ready the net and creep; many bugs flee from a fast approach",
+     "Hold to crouch-walk, release to grab; needed for wary ones like lobsters"
+    ],
+    [
+     "If it runs",
+     "Bugs are slow - you can chase them at a run",
+     "Try again from a crouch"
+    ],
+    [
+     "Selfie-camera trick",
+     "Approaching in selfie camera mode lets you get close without alerting them",
+     "Same trick works"
+    ],
+    [
+     "Meal buff",
+     "Lightfoot (also translated 'Sneaking' / 'Stealthy Steps'): harder to notice while crouching and better catch success. I 25 s, II 40 s, III 60 s",
+     "Same buff"
+    ],
+    [
+     "Species count (beta table)",
+     "96: Aerial 34, Tree Trunk 19, Grassland 14, Near Flowers 12, River 6, Ore 5, Near Shrubs 4, Near Crops 1, Near Cliffs 1",
+     "82, all in the Intertidal Zone"
+    ],
+    [
+     "Season / time",
+     "Every bug is seasonal; 10 are night-only",
+     "None are year-round; 16 include winter; 77 ignore weather"
+    ],
+    [
+     "Value bands (2-star / 3-star)",
+     "Common about 13-22 / 16-26; Uncommon about 35-50 / 41-58; Stellar about 134-219 / 159-259",
+     "Common about 22-32 / 26-38; Uncommon about 56-77 / 66-91; Stellar about 188-305 / 222-360"
+    ],
+    [
+     "Uses",
+     "Donate, sell, FastGro fertiliser, some furniture. Cannot be cooked",
+     "Donate, sell, fertiliser, and cooking (Seafood, Crab, Shellfish, Shrimp & Lobster slots)"
+    ],
+    [
+     "Stamina",
+     "Swinging costs stamina; none at 0",
+     "Same"
+    ],
+    [
+     "Planting for bugs",
+     "Habitats such as Near Flowers, Near Shrubs, Near Crops and Ore mean flower beds, shrubs, fields and rocks attract their own species",
+     "-"
+    ]
+   ]
+  },
+  {
+   "title": "Cooking Skill (Chef Level) progression",
+   "note": "You need BOTH the EXP and the listed condition; a full bar without the condition stalls. The two sources' EXP numbers differ slightly - beta vs live. Learning a new recipe gives the biggest EXP. 'Chef Level' in memos is the same number.",
+   "columns": [
+    "Level",
+    "Requirement to reach it",
+    "EXP to next (wiki.org beta / GameWith live)",
+    "Unlocks"
+   ],
+   "rows": [
+    [
+     "1",
+     "-",
+     "30 / 40",
+     "Simple dishes can be discovered"
+    ],
+    [
+     "2",
+     "5 dishes cooked in total",
+     "80 / 70",
+     "8 more Simple dishes; chance of higher-quality dishes"
+    ],
+    [
+     "3",
+     "7 dishes learned",
+     "90 / 90",
+     "12 more Simple dishes; Freestyle cooking"
+    ],
+    [
+     "4",
+     "3 dishes at the required proficiency stage",
+     "200 / 200",
+     "13 more Simple dishes; Miracle Feasts can occur"
+    ],
+    [
+     "5",
+     "25 dishes learned",
+     "260 / 280",
+     "Signature dishes"
+    ],
+    [
+     "6",
+     "200 dishes cooked in total",
+     "300 / not listed",
+     "11 more Signature dishes; better odds of higher quality"
+    ],
+    [
+     "7",
+     "4 dishes at the required proficiency stage",
+     "380 / not listed",
+     "10 more Signature dishes"
+    ],
+    [
+     "8",
+     "50 dishes learned",
+     "520 / not listed",
+     "Banquet dishes"
+    ],
+    [
+     "9",
+     "65 dishes learned",
+     "640 / not listed",
+     "5 more Banquet dishes; better Miracle Feast odds"
+    ],
+    [
+     "10",
+     "8 dishes at the required proficiency stage",
+     "max (2,500 total in beta data)",
+     "Title only (translated 'Master of the Hearth' / 'Blazing Cooking God')"
+    ]
+   ]
+  },
+  {
+   "title": "Dish proficiency stages",
+   "note": "Raised by cooking the same dish repeatedly or by using a duplicate Recipe item. There is a daily cap on proficiency gains. Stage names vary by translation; the price multipliers are not published.",
+   "columns": [
+    "Stage",
+    "Benefit"
+   ],
+   "rows": [
+    [
+     "Beginner",
+     "Dish sells for about the same as its ingredients."
+    ],
+    [
+     "Learned",
+     "Batch cooking (up to 5 at once); sell price goes up."
+    ],
+    [
+     "Skilled / Proficient",
+     "Failure chance drops sharply; sell price goes up again."
+    ],
+    [
+     "Perfect / Master",
+     "Biggest sell-price boost; can turn out 'perfect' dishes."
+    ]
+   ]
+  },
+  {
+   "title": "Cooking basics and how recipes are learned",
+   "columns": [
+    "Topic",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Stations",
+     "Cooking Pot from day one ('First-Day Dinner'), then Blender (also called Mixer) and Oven through Mobai's memos - CN players report day 2 and day 3."
+    ],
+    [
+     "Standard recipe",
+     "Two ingredient slots plus a station for Simple/Signature dishes; Banquet dishes use four slots. Most slots take a category (Fruit, Vegetable, Grain, Fish, Seafood, Mushroom, Flower...) and some demand a quality tier."
+    ],
+    [
+     "Cooking Exploration",
+     "Pick a 'Not Learned' dish and guess its ingredients and station. Wrong guesses return all ingredients and show which slots were right."
+    ],
+    [
+     "Recipe items",
+     "Use from the bag to learn; using a duplicate raises that dish's proficiency instead."
+    ],
+    [
+     "Freestyle",
+     "From Cooking Lv. 3: combine any 2+ ingredients and a station to discover dishes (the 'Homestyle / Rare / Dreamy' Blend, Mixed Grill and Claypot Medley come from here)."
+    ],
+    [
+     "Recipe sources",
+     "Mobai's memos, StarDash delivery rewards, Shooting/Drifting Star letters, Loomix Co. letters, neighbour chats and events."
+    ],
+    [
+     "Secret dishes",
+     "Taught by neighbours, some behind Bond levels: Manna teaches four; Yunguo (Bamboo Apple Slushie), Isaki, Rebella, Dorjelang, Harpeno, Heyu, Nerina, Msafiri, Medowlyn and Tika one each."
+    ],
+    [
+     "Dish quality",
+     "Depends on ingredient quality: a gold (Stellar) dish needs at least one gold ingredient, such as a Dreamcrown crop. Many Signature/Banquet recipes need a purple ingredient (Plump or Strange crop, Rare creature)."
+    ],
+    [
+     "Stamina",
+     "Dishes restore their Energy/Strength number (30 to 190). Your stamina bar is set by what you last ate; raw fruit only gives 15. The Quick Bite Pouch auto-eats from 3 slots."
+    ],
+    [
+     "Miracle Feast",
+     "A lucky upgraded result that can happen from Cooking Lv. 4, more often from Lv. 9. Eight kinds are recorded (Barrel Punch, Blazing Stir-Fry, Bountiful Rice, Claypot Soup, Dessert Tower, Golden Fry Bowl, Mega Skewer, Stew), each restoring 180. Exact odds and triggers are unpublished."
+    ],
+    [
+     "Mysterious dishes",
+     "Mysterious Dish / Juice / Baked Treat (restore 10). Unexplained officially; probably the failed-cook results (my inference). Failed dishes can be composted."
+    ],
+    [
+     "Recipe counts",
+     "153 dishes in 1.0.0 data (53 Simple, 43 Signature, 32 Banquet, 25 Secret); beta wikis listed 136."
+    ],
+    [
+     "Selling",
+     "Base prices are only 10, 20 or 50 Dough and rise with proficiency. StarDash dish orders pay far more (150-450 Dough each, 2-3 a day)."
+    ]
+   ]
+  },
+  {
+   "title": "Meal buff effects",
+   "note": "Durations and use counts are from 1.0.0 game data via petitplanetdex; effect descriptions from GameWith. The durations really are listed in seconds. 54 of 153 dishes have no buff.",
+   "columns": [
+    "Buff (other translations)",
+    "What it does",
+    "Tier I",
+    "Tier II",
+    "Tier III",
+    "Earliest dish"
+   ],
+   "rows": [
+    [
+     "Mighty Strike (Full-Power / All-Out Gathering, Full Harvest)",
+     "One Mattock hit drops everything a tree or rock has left",
+     "6 uses",
+     "9 uses",
+     "15 uses",
+     "Grain Porridge (Grain + Grain, Pot, Cooking Lv. 2)"
+    ],
+    [
+     "Power Spread (Full Spread)",
+     "One watering or fertilising action covers a wider area (GameWith: 9 plots; wiki.net: 12 tiles instead of 6 - conflicting)",
+     "4 uses",
+     "8 uses",
+     "10 uses",
+     "Veggie Stir-Fry or Tomato Lobster Bisque (Cooking Lv. 3)"
+    ],
+    [
+     "Quick Tilling",
+     "Faster digging, tilling and replanting",
+     "40 s",
+     "70 s",
+     "100 s",
+     "Pineapple Risotto, Cloud-Froth Wheat Milk, Four Seasons Soup (Cooking Lv. 4)"
+    ],
+    [
+     "Lightfoot (Sneaking, Stealthy Steps)",
+     "Creatures notice you less while crouching; better bug and shore catch success",
+     "25 s",
+     "40 s",
+     "60 s",
+     "Seafood Combo Noodle Soup (Seafood + Wheat, Pot, Cooking Lv. 3)"
+    ],
+    [
+     "Angler's Strength (Fishing Power)",
+     "Tough freshwater fish bite more easily; tough sea fish are easier to reel",
+     "25 s",
+     "40 s",
+     "60 s",
+     "Fruit-Infused Fish Stew (Fruit + Fish, Pot, Cooking Lv. 3)"
+    ],
+    [
+     "Spreading Joy",
+     "Not documented - appears on desserts and milk drinks (UNCONFIRMED what it does)",
+     "no timer or use count listed",
+     "no timer or use count listed",
+     "no tier III dish",
+     "Fruity Wheat Milk, Steamed Rice Cake (Cooking Lv. 5)"
+    ]
+   ]
+  },
+  {
+   "title": "Dishes that give a buff",
+   "note": "Generated from petitplanetdex's 1.0.0 recipe dataset (not yet verified in play). 'Free cooking' = discovered in Freestyle. A quality word before a slot (Purple, Gold) is the minimum ingredient tier.",
+   "columns": [
+    "Buff",
+    "Dish",
+    "Category",
+    "Cooking level / unlock",
+    "Station",
+    "Ingredient slots",
+    "Energy restored",
+    "Base sell price"
+   ],
+   "rows": [
+    [
+     "Mighty Strike I",
+     "Grain Porridge",
+     "Simple",
+     "Lv. 2",
+     "Cooking Pot",
+     "Grain + Grain",
+     "40",
+     "10"
+    ],
+    [
+     "Mighty Strike I",
+     "Baked Rice Pudding",
+     "Simple",
+     "Lv. 4",
+     "Oven",
+     "Rice + Milk",
+     "35",
+     "10"
+    ],
+    [
+     "Mighty Strike I",
+     "Carrot & Meat Stew",
+     "Simple",
+     "Lv. 4",
+     "Cooking Pot",
+     "Purple Carrot + Meat",
+     "50",
+     "20"
+    ],
+    [
+     "Mighty Strike I",
+     "Rare Crab & Spring Bamboo Broth",
+     "Signature",
+     "Lv. 6",
+     "Cooking Pot",
+     "Purple Crab + Bamboo Shoot + Bamboo Shoot",
+     "80",
+     "20"
+    ],
+    [
+     "Mighty Strike I",
+     "Rice Cake Noodles with Veggies & Mushrooms",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Wheat + Rice + Mushroom + Vegetable",
+     "80",
+     "10"
+    ],
+    [
+     "Mighty Strike I",
+     "Bamboo Apple Slushie",
+     "Secret",
+     "Neighbor: Yunguo",
+     "Cooking Pot",
+     "Bamboo Shoot + Purple Fruit",
+     "60",
+     "20"
+    ],
+    [
+     "Mighty Strike I",
+     "Glistening Fruit Pie",
+     "Secret",
+     "Secret / special",
+     "Oven",
+     "Wheat + Purple Fruit + Milk",
+     "80",
+     "20"
+    ],
+    [
+     "Mighty Strike I",
+     "Kabuto Rice Bun",
+     "Secret",
+     "Neighbor: Isaki",
+     "Cooking Pot",
+     "Purple Rice + Fruit",
+     "80",
+     "20"
+    ],
+    [
+     "Mighty Strike I",
+     "Rare Blend",
+     "Simple",
+     "Free cooking",
+     "Blender",
+     "Purple Plant ingredient or Animal ingredient + Plant ingredient or Animal ingredient",
+     "50",
+     "20"
+    ],
+    [
+     "Mighty Strike II",
+     "BBQ Meatshrooms",
+     "Secret",
+     "Neighbor: Rebella",
+     "Cooking Pot",
+     "Mushroom + Purple Seafood",
+     "90",
+     "20"
+    ],
+    [
+     "Mighty Strike III",
+     "Dreamy Eggplant Meatball Feast",
+     "Banquet",
+     "Lv. 9",
+     "Cooking Pot",
+     "Meat + Mushroom + Bamboo Shoot + Gold Eggplant",
+     "170",
+     "50"
+    ],
+    [
+     "Mighty Strike III",
+     "Dreamy Stargazy Blueberry Pie",
+     "Banquet",
+     "Lv. 9",
+     "Oven",
+     "Fish + Wheat + Shellfish + Gold Blueberry",
+     "170",
+     "50"
+    ],
+    [
+     "Mighty Strike III",
+     "Dreamy Strawberry Shortcake",
+     "Banquet",
+     "Lv. 9",
+     "Oven",
+     "Egg + Milk + Wheat + Gold Strawberry",
+     "170",
+     "50"
+    ],
+    [
+     "Power Spread I",
+     "Tomato Lobster Bisque",
+     "Simple",
+     "Lv. 3",
+     "Cooking Pot",
+     "Tomato + Lobster",
+     "40",
+     "10"
+    ],
+    [
+     "Power Spread I",
+     "Veggie Stir-Fry",
+     "Simple",
+     "Lv. 3",
+     "Cooking Pot",
+     "Vegetable + Vegetable",
+     "40",
+     "10"
+    ],
+    [
+     "Power Spread I",
+     "Chilled Fruit Noodles",
+     "Simple",
+     "Lv. 4",
+     "Cooking Pot",
+     "Fruit + Purple Wheat",
+     "60",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Prime Veggie Wheat Blend",
+     "Signature",
+     "Lv. 5",
+     "Blender",
+     "Wheat + Purple Vegetable + Wheat",
+     "70",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Spicy Salsa Wrap",
+     "Signature",
+     "Lv. 5",
+     "Cooking Pot",
+     "Purple Chili + Meat + Grain",
+     "70",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Chromabloom Melon Tea",
+     "Signature",
+     "Lv. 6",
+     "Cooking Pot",
+     "Melon + Purple Flower + Melon",
+     "70",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Floral Melon Pie",
+     "Signature",
+     "Lv. 6",
+     "Oven",
+     "Purple Melon + Wheat + Flower",
+     "70",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Golden Jade Salad",
+     "Signature",
+     "Lv. 6",
+     "Cooking Pot",
+     "Tomato + Purple Cucumber + Cabbage",
+     "80",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Spicy Smashatouille Rice",
+     "Signature",
+     "Lv. 6",
+     "Cooking Pot",
+     "Purple Eggplant + Chili + Rice",
+     "70",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Dragon Fruit & Mango Yogurt",
+     "Signature",
+     "Lv. 7",
+     "Blender",
+     "Purple Dragon fruit + Mango + Milk",
+     "60",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Blueberry Peach Bun",
+     "Secret",
+     "Neighbor: Manna",
+     "Cooking Pot",
+     "Purple Wheat + Blue fruit",
+     "80",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Caterpillar Fungus Herbal Remedy",
+     "Secret",
+     "Neighbor: Dorjelang",
+     "Cooking Pot",
+     "Mushroom + Bamboo Shoot + Purple Vegetable",
+     "80",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Citrus Peach Bun",
+     "Secret",
+     "Neighbor: Manna",
+     "Cooking Pot",
+     "Purple Wheat + Yellow fruit",
+     "80",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Crimson Tassel Peach Bun",
+     "Secret",
+     "Neighbor: Manna",
+     "Oven",
+     "Purple Wheat + Red fruit",
+     "80",
+     "20"
+    ],
+    [
+     "Power Spread I",
+     "Di San Xian",
+     "Secret",
+     "Neighbor: Heyu",
+     "Cooking Pot",
+     "Potato + Purple Eggplant + Chili",
+     "80",
+     "20"
+    ],
+    [
+     "Power Spread II",
+     "Fruity Rice Cake Trio",
+     "Banquet",
+     "Lv. 8",
+     "Oven",
+     "Purple Rice + Green fruit + Red fruit + Yellow fruit",
+     "100",
+     "20"
+    ],
+    [
+     "Power Spread II",
+     "Tricolor Veggie Rice Bake",
+     "Banquet",
+     "Lv. 8",
+     "Oven",
+     "Purple Grain + Green vegetable + Red vegetable + Yellow vegetable",
+     "110",
+     "20"
+    ],
+    [
+     "Power Spread II",
+     "Dreamy Passionfruit Splash",
+     "Banquet",
+     "Lv. 9",
+     "Blender",
+     "Blueberry + Mango + Melon + Gold Passion fruit",
+     "170",
+     "50"
+    ],
+    [
+     "Power Spread II",
+     "Dreamy Blend",
+     "Simple",
+     "Free cooking",
+     "Blender",
+     "Gold Plant ingredient or Animal ingredient + Plant ingredient or Animal ingredient",
+     "110",
+     "50"
+    ],
+    [
+     "Power Spread III",
+     "Dreamy Cottage Pie",
+     "Banquet",
+     "Lv. 9",
+     "Oven",
+     "Milk + Grain + Meat + Gold Potato",
+     "180",
+     "50"
+    ],
+    [
+     "Power Spread III",
+     "Dreamy Dragon Lava Cake",
+     "Banquet",
+     "Lv. 9",
+     "Oven",
+     "Wheat + Milk + Egg + Gold Dragon fruit",
+     "180",
+     "50"
+    ],
+    [
+     "Power Spread III",
+     "Dreamy Light Salad",
+     "Banquet",
+     "Lv. 9",
+     "Cooking Pot",
+     "Chili + Shrimp + Egg + Gold Cucumber",
+     "180",
+     "50"
+    ],
+    [
+     "Power Spread III",
+     "Dreamy Pineapple Lava Tart",
+     "Banquet",
+     "Lv. 9",
+     "Oven",
+     "Egg + Wheat + Milk + Gold Pineapple",
+     "180",
+     "50"
+    ],
+    [
+     "Power Spread III",
+     "Dreamy Volcano Seafood Rice",
+     "Banquet",
+     "Lv. 9",
+     "Cooking Pot",
+     "Seafood + Vegetable + Rice + Gold Chili",
+     "190",
+     "50"
+    ],
+    [
+     "Power Spread III",
+     "Dreamy Wheatstack Burger",
+     "Banquet",
+     "Lv. 9",
+     "Oven",
+     "Cabbage + Egg + Meat + Gold Wheat",
+     "170",
+     "50"
+    ],
+    [
+     "Quick Tilling I",
+     "Cloud-Froth Wheat Milk",
+     "Simple",
+     "Lv. 4",
+     "Blender",
+     "Purple Grain + Milk",
+     "50",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Four Seasons Soup",
+     "Simple",
+     "Lv. 4",
+     "Cooking Pot",
+     "Purple Fruit + Vegetable",
+     "50",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Pineapple Risotto",
+     "Simple",
+     "Lv. 4",
+     "Cooking Pot",
+     "Purple Pineapple + Grain",
+     "60",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Chakalaka Clam Chowder",
+     "Signature",
+     "Lv. 5",
+     "Cooking Pot",
+     "Chili + Vegetable + Purple Shellfish",
+     "80",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Garden Fresh Pizza",
+     "Signature",
+     "Lv. 6",
+     "Oven",
+     "Mushroom + Wheat + Cucumber",
+     "60",
+     "10"
+    ],
+    [
+     "Quick Tilling I",
+     "Hearty Mixed Stew",
+     "Signature",
+     "Lv. 6",
+     "Cooking Pot",
+     "Mushroom + Purple Corn + Vegetable",
+     "70",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Mille-Feuille Cabbage Pot",
+     "Signature",
+     "Lv. 6",
+     "Cooking Pot",
+     "Purple Cabbage + Meat + Garlic",
+     "60",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Blueberry Souffle",
+     "Signature",
+     "Lv. 7",
+     "Oven",
+     "Purple Blueberry + Wheat + Milk",
+     "70",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Cream Cheese Garlic Bun",
+     "Signature",
+     "Lv. 7",
+     "Oven",
+     "Purple Garlic + Grain + Milk",
+     "50",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Tomato & Bamboo Shoot Borscht",
+     "Signature",
+     "Lv. 7",
+     "Cooking Pot",
+     "Purple Tomato + Bamboo Shoot + Potato",
+     "70",
+     "20"
+    ],
+    [
+     "Quick Tilling I",
+     "Pandan Peach Bun",
+     "Secret",
+     "Neighbor: Manna",
+     "Cooking Pot",
+     "Purple Wheat + Green fruit",
+     "80",
+     "20"
+    ],
+    [
+     "Quick Tilling II",
+     "Hearty Fish & Veggie Ramen",
+     "Signature",
+     "Lv. 5",
+     "Cooking Pot",
+     "Fish + Vegetable + Purple Wheat",
+     "90",
+     "20"
+    ],
+    [
+     "Quick Tilling II",
+     "Jumbo Fish Temaki",
+     "Signature",
+     "Lv. 5",
+     "Cooking Pot",
+     "Saltwater fish + Vegetable + Purple Rice",
+     "90",
+     "20"
+    ],
+    [
+     "Quick Tilling II",
+     "Dreamy Garden's Bounty Feast",
+     "Signature",
+     "Lv. 7",
+     "Cooking Pot",
+     "Bamboo Shoot + Gold Vegetable + Flower",
+     "140",
+     "50"
+    ],
+    [
+     "Quick Tilling II",
+     "Ocean Breeze Pizza",
+     "Signature",
+     "Lv. 7",
+     "Oven",
+     "Seafood + Vegetable + Purple Wheat",
+     "110",
+     "20"
+    ],
+    [
+     "Quick Tilling II",
+     "Granny's Veggie Fried Rice",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Carrot + Tomato + Cabbage + Purple Grain",
+     "110",
+     "20"
+    ],
+    [
+     "Quick Tilling II",
+     "Seasonal Veggie BBQ Party",
+     "Banquet",
+     "Lv. 8",
+     "Oven",
+     "Purple Potato + Purple Tomato + Purple Carrot + Purple Cucumber",
+     "100",
+     "20"
+    ],
+    [
+     "Quick Tilling II",
+     "Dreamy Melonberry Juice",
+     "Banquet",
+     "Lv. 9",
+     "Blender",
+     "Strawberry + Blueberry + Apple + Gold Melon",
+     "170",
+     "50"
+    ],
+    [
+     "Quick Tilling II",
+     "Carapulcra Stew",
+     "Secret",
+     "Neighbor: Harpeno",
+     "Cooking Pot",
+     "Purple Animal ingredient + Grain",
+     "90",
+     "20"
+    ],
+    [
+     "Quick Tilling II",
+     "Dreamy Mixed Grill",
+     "Simple",
+     "Free cooking",
+     "Oven",
+     "Gold Plant ingredient or Animal ingredient + Plant ingredient or Animal ingredient",
+     "110",
+     "50"
+    ],
+    [
+     "Quick Tilling II",
+     "Tidal Wave Yogurt",
+     "Secret",
+     "Neighbor: Nerina",
+     "Blender",
+     "Purple Fruit + Shellfish",
+     "90",
+     "20"
+    ],
+    [
+     "Quick Tilling III",
+     "Dreamy Carrot Borscht",
+     "Banquet",
+     "Lv. 9",
+     "Cooking Pot",
+     "Potato + Tomato + Meat + Gold Carrot",
+     "170",
+     "50"
+    ],
+    [
+     "Quick Tilling III",
+     "Dreamy Golden Fried Rice",
+     "Banquet",
+     "Lv. 9",
+     "Cooking Pot",
+     "Meat + Egg + Vegetable + Gold Rice",
+     "170",
+     "50"
+    ],
+    [
+     "Quick Tilling III",
+     "Dreamy Tomato Noodle Soup",
+     "Banquet",
+     "Lv. 9",
+     "Cooking Pot",
+     "Garlic + Wheat + Milk + Gold Tomato",
+     "190",
+     "50"
+    ],
+    [
+     "Lightfoot I",
+     "Seafood Combo Noodle Soup",
+     "Simple",
+     "Lv. 3",
+     "Cooking Pot",
+     "Purple Seafood + Wheat",
+     "70",
+     "20"
+    ],
+    [
+     "Lightfoot I",
+     "Seafood Clay Pot Rice",
+     "Simple",
+     "Lv. 4",
+     "Oven",
+     "Purple Seafood + Grain",
+     "70",
+     "20"
+    ],
+    [
+     "Lightfoot I",
+     "Seaside Skewers",
+     "Signature",
+     "Lv. 5",
+     "Oven",
+     "Purple Seafood + Fruit + Meat",
+     "70",
+     "20"
+    ],
+    [
+     "Lightfoot I",
+     "Urchin Shell Steamed Egg",
+     "Signature",
+     "Lv. 7",
+     "Cooking Pot",
+     "Purple Sea urchin + Crab + Egg",
+     "70",
+     "20"
+    ],
+    [
+     "Lightfoot II",
+     "Spicy Lobster Soup",
+     "Signature",
+     "Lv. 6",
+     "Cooking Pot",
+     "Fruit + Chili + Purple Lobster",
+     "90",
+     "20"
+    ],
+    [
+     "Lightfoot II",
+     "Dreamy Grilled Shrimp with Fruit",
+     "Banquet",
+     "Lv. 8",
+     "Oven",
+     "Gold Fruit + Shrimp + Shrimp",
+     "140",
+     "50"
+    ],
+    [
+     "Lightfoot II",
+     "Dreamy Urchin Jungle Feast",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Vegetable + Fruit + Potato + Gold Sea urchin",
+     "150",
+     "50"
+    ],
+    [
+     "Lightfoot II",
+     "Dreamy Claypot Medley",
+     "Simple",
+     "Free cooking",
+     "Cooking Pot",
+     "Gold Plant ingredient or Animal ingredient + Plant ingredient or Animal ingredient",
+     "110",
+     "50"
+    ],
+    [
+     "Lightfoot III",
+     "Dreamy Miracle Garlic Lobster",
+     "Signature",
+     "Lv. 7",
+     "Oven",
+     "Gold Lobster + Vegetable + Garlic",
+     "140",
+     "50"
+    ],
+    [
+     "Lightfoot III",
+     "Dreamy Chili-Garlic Crab Pot",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Garlic + Chili + Meat + Gold Crab",
+     "190",
+     "50"
+    ],
+    [
+     "Lightfoot III",
+     "Dreamy Coast Seafood Feast",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Gold Shrimp + Fish + Vegetable + Mushroom",
+     "170",
+     "50"
+    ],
+    [
+     "Lightfoot III",
+     "Dreamy Shellfish & Seafood Platter",
+     "Banquet",
+     "Lv. 8",
+     "Oven",
+     "Lobster + Mushroom + Crab + Gold Shellfish",
+     "170",
+     "50"
+    ],
+    [
+     "Lightfoot III",
+     "Dreamy All-in-One Taco",
+     "Banquet",
+     "Lv. 9",
+     "Cooking Pot",
+     "Shrimp + Meat + Vegetable + Gold Corn",
+     "180",
+     "50"
+    ],
+    [
+     "Lightfoot III",
+     "Dreamy Minced Garlic Seafood Platter",
+     "Banquet",
+     "Lv. 9",
+     "Oven",
+     "Lobster + Seafood + Crab + Gold Garlic",
+     "170",
+     "50"
+    ],
+    [
+     "Angler's Strength I",
+     "Fruit-Infused Fish Stew",
+     "Simple",
+     "Lv. 3",
+     "Cooking Pot",
+     "Fruit + Purple Fish",
+     "70",
+     "20"
+    ],
+    [
+     "Angler's Strength I",
+     "Fruit-Crusted Baked Fish",
+     "Simple",
+     "Lv. 4",
+     "Oven",
+     "Fruit + Purple Fish",
+     "70",
+     "20"
+    ],
+    [
+     "Angler's Strength I",
+     "Fried Fish & Tomato Pizza",
+     "Signature",
+     "Lv. 5",
+     "Oven",
+     "Tomato + Fish + Wheat",
+     "60",
+     "10"
+    ],
+    [
+     "Angler's Strength I",
+     "Seared Seafood Platter",
+     "Signature",
+     "Lv. 5",
+     "Oven",
+     "Purple Saltwater fish + Shrimp + Shellfish",
+     "80",
+     "20"
+    ],
+    [
+     "Angler's Strength I",
+     "Shrimp & Fish Tempura",
+     "Signature",
+     "Lv. 5",
+     "Cooking Pot",
+     "Fish + Grain + Purple Shrimp",
+     "80",
+     "20"
+    ],
+    [
+     "Angler's Strength I",
+     "Simmered Fish and Bamboo Soup",
+     "Signature",
+     "Lv. 6",
+     "Cooking Pot",
+     "Bamboo Shoot + Vegetable + Purple Fish",
+     "80",
+     "20"
+    ],
+    [
+     "Angler's Strength I",
+     "Rare Claypot Medley",
+     "Simple",
+     "Free cooking",
+     "Cooking Pot",
+     "Purple Plant ingredient or Animal ingredient + Plant ingredient or Animal ingredient",
+     "50",
+     "20"
+    ],
+    [
+     "Angler's Strength I",
+     "Rare Mixed Grill",
+     "Simple",
+     "Free cooking",
+     "Oven",
+     "Purple Plant ingredient or Animal ingredient + Plant ingredient or Animal ingredient",
+     "50",
+     "20"
+    ],
+    [
+     "Angler's Strength II",
+     "Crystal Fish Rice",
+     "Signature",
+     "Lv. 5",
+     "Cooking Pot",
+     "Purple Freshwater fish + Rice + Vegetable",
+     "90",
+     "20"
+    ],
+    [
+     "Angler's Strength II",
+     "Seabreeze Lobster Stew",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Purple Lobster + Freshwater fish + Shellfish + Mushroom",
+     "120",
+     "20"
+    ],
+    [
+     "Angler's Strength II",
+     "Campfire-Grilled Fish",
+     "Secret",
+     "Neighbor: Msafiri",
+     "Oven",
+     "Purple Fish + Fish",
+     "90",
+     "20"
+    ],
+    [
+     "Angler's Strength III",
+     "Dreamy Fish Trio",
+     "Signature",
+     "Lv. 7",
+     "Cooking Pot",
+     "Gold Saltwater fish + Mushroom + Tomato",
+     "130",
+     "50"
+    ],
+    [
+     "Angler's Strength III",
+     "Dreamy Fresh-Catch Sushi",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Gold Fish + Rice + Rice + Vegetable",
+     "180",
+     "50"
+    ],
+    [
+     "Angler's Strength III",
+     "Dreamy Ruby & Emerald Fish Feast",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Gold Freshwater fish + Green vegetable + Red vegetable",
+     "140",
+     "50"
+    ],
+    [
+     "Angler's Strength III",
+     "Dreamy Cabbage Spring Rolls",
+     "Banquet",
+     "Lv. 9",
+     "Cooking Pot",
+     "Meat + Meat + Vegetable + Gold Cabbage",
+     "160",
+     "50"
+    ],
+    [
+     "Spreading Joy I",
+     "Fruity Wheat Milk",
+     "Signature",
+     "Lv. 5",
+     "Blender",
+     "Purple Fruit + Wheat + Milk",
+     "60",
+     "20"
+    ],
+    [
+     "Spreading Joy I",
+     "Steamed Rice Cake",
+     "Signature",
+     "Lv. 5",
+     "Oven",
+     "Grain + Rice + Milk",
+     "50",
+     "10"
+    ],
+    [
+     "Spreading Joy I",
+     "Berry Bloom Milk",
+     "Signature",
+     "Lv. 6",
+     "Blender",
+     "Purple Strawberry + Flower + Milk",
+     "60",
+     "20"
+    ],
+    [
+     "Spreading Joy I",
+     "Strawberry Shortcake",
+     "Signature",
+     "Lv. 6",
+     "Oven",
+     "Milk + Wheat + Strawberry",
+     "50",
+     "10"
+    ],
+    [
+     "Spreading Joy I",
+     "Pitaya Berry Bowl",
+     "Signature",
+     "Lv. 7",
+     "Cooking Pot",
+     "Dragon fruit + Blueberry + Milk",
+     "50",
+     "10"
+    ],
+    [
+     "Spreading Joy II",
+     "Rainbow Fruit Rice Bowl",
+     "Banquet",
+     "Lv. 8",
+     "Cooking Pot",
+     "Yellow fruit + Green fruit + Red fruit + Purple Grain",
+     "110",
+     "20"
+    ],
+    [
+     "Spreading Joy II",
+     "Cloudlet Cookies",
+     "Secret",
+     "Neighbor: Medowlyn",
+     "Oven",
+     "Purple Wheat + Milk",
+     "70",
+     "20"
+    ],
+    [
+     "Spreading Joy II",
+     "Fruit Fiesta Donut",
+     "Secret",
+     "Neighbor: Tika",
+     "Oven",
+     "Wheat + Purple Fruit",
+     "80",
+     "20"
+    ]
+   ]
+  },
+  {
+   "title": "Best dishes by purpose",
+   "note": "Recommendations assembled for this file from the data above, not taken from a guide.",
+   "columns": [
+    "Purpose",
+    "Pick",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Cheap stamina",
+     "Blissful Floral & Fruit Tea or Aromatic Fruit Tea (Lv. 1, restore 30)",
+     "Made only from shaken fruit and picked flowers, which cost no stamina to gather."
+    ],
+    [
+     "Wood and ore runs",
+     "Grain Porridge (Mighty Strike I, 6 uses)",
+     "Two grains from 1-day crops; each hit empties a tree or rock, saving stamina."
+    ],
+    [
+     "Big gathering sessions",
+     "Dreamy Eggplant Meatball Feast / Dreamy Strawberry Shortcake / Dreamy Stargazy Blueberry Pie (Mighty Strike III, 15 uses)",
+     "Needs Cooking Lv. 9 and a gold ingredient."
+    ],
+    [
+     "Watering large fields",
+     "Veggie Stir-Fry (Power Spread I) early; Dreamy Blend from Freestyle (II, 8 uses); Lv. 9 Dreamy banquets (III, 10 uses)",
+     "Spent per watering, not by time, so nothing is wasted."
+    ],
+    [
+     "Fishing tough fish",
+     "Fruit-Infused Fish Stew or Fruit-Crusted Baked Fish (Angler's Strength I, restore 70)",
+     "Cheap Fruit + Fish and a large stamina refill."
+    ],
+    [
+     "Skittish bugs and lobsters",
+     "Seafood Combo Noodle Soup (Lightfoot I, restore 70)",
+     "Seafood + Wheat at Cooking Lv. 3."
+    ],
+    [
+     "Replanting day",
+     "Cloud-Froth Wheat Milk or Four Seasons Soup (Quick Tilling I, 40 s); Jumbo Fish Temaki at Lv. 5 (II, 70 s)",
+     "Speeds digging and replanting."
+    ],
+    [
+     "Most stamina",
+     "Dreamy Chili-Garlic Crab Pot, Dreamy Volcano Seafood Rice, Dreamy Tomato Noodle Soup (restore 190)",
+     "Highest Energy values in the data."
+    ],
+    [
+     "Dough from cooking",
+     "Raise a cheap Simple dish to top proficiency, and cook the dishes StarDash orders ask for",
+     "Raw dish prices are low (10-50 base); orders pay 150-450. Dreamcrown crops are usually worth more sold raw (150-300) than inside a 50-Dough dish."
+    ],
+    [
+     "Skill EXP",
+     "Discover new recipes first, then batch-cook cheap learned dishes",
+     "New recipes give the most EXP; watch the daily proficiency cap."
+    ]
+   ]
+  },
+  {
+   "title": "Wood and tree materials",
+   "note": "Tree seeds take about 3 days to grow. Neighbour house upgrades ask for 8-15 of one wood type at a time.",
+   "columns": [
+    "Material",
+    "Quality",
+    "Source trees",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Broken Wood",
+     "Common",
+     "Any tree (Apple, Plum, Hexian Flower Tree, Mango, Avocado, Taffean Flower Tree, Baobab, Fir, Ginkgo, Dragon Blood Tree, Companion Tree, Welcoming Pine)",
+     "Guaranteed drop. Most-used wood (DIY Bench x5, Scarecrow x10). Spare pieces can go in the Composter."
+    ],
+    [
+     "Raw Timber",
+     "Blue",
+     "Apple, Plum, Hexian Flower Tree",
+     "Hexia's standard wood. Chance drop."
+    ],
+    [
+     "Flamewood",
+     "Blue",
+     "Mango, Avocado, Taffean Flower Tree",
+     "Taffeh's standard wood. Chance drop."
+    ],
+    [
+     "Baobab Wood",
+     "Blue",
+     "Baobab Tree",
+     "Chance drop. Baobab Seed sold at Glenn's."
+    ],
+    [
+     "Fir Wood",
+     "Blue",
+     "Fir",
+     "Chance drop. Fir Seed sold at Glenn's."
+    ],
+    [
+     "Ginkgo Wood",
+     "Blue",
+     "Ginkgo, Companion Tree",
+     "Chance drop. Ginkgo seeds come from islets."
+    ],
+    [
+     "Dracaena Wood",
+     "Blue",
+     "Dragon Blood Tree",
+     "Chance drop."
+    ],
+    [
+     "Frostpine Wood",
+     "Common",
+     "Welcoming Pine",
+     "Used by the Winter Plum furniture set."
+    ],
+    [
+     "Bamboo Log",
+     "Blue",
+     "Bamboo",
+     "Bamboo groves, mostly on islets; also drops Bamboo Shoots."
+    ],
+    [
+     "Cactus Fiber",
+     "Blue",
+     "Cactus",
+     "Chance drop."
+    ],
+    [
+     "Tree Sap",
+     "Blue",
+     "Any tree (random), islet surprise chests",
+     "Sells for 20 Dough but is better kept for furniture and neighbour house upgrades (often 10 at a time)."
+    ],
+    [
+     "Wildgrass",
+     "Common",
+     "Gathering",
+     "YieldBoost ingredient and furniture material (up to 20 per item) - do not compost it all."
+    ]
+   ]
+  },
+  {
+   "title": "Ore and stone",
+   "columns": [
+    "Material",
+    "Quality",
+    "Source",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Stone",
+     "Common",
+     "Any rock / ore deposit",
+     "Used across 17 furniture sets."
+    ],
+    [
+     "Quartz",
+     "Blue",
+     "Quartz deposits (chance)",
+     "One search result says Quartz is found on islets rather than the home planet; petitplanetdex only says 'quartz deposits' - conflicting."
+    ],
+    [
+     "Iron Ore",
+     "Blue",
+     "Iron deposits (chance)",
+     "-"
+    ],
+    [
+     "Goldflux Ore",
+     "Purple",
+     "Goldflux deposits (chance)",
+     "Rare; only the Icy Fluorite set uses it so far."
+    ],
+    [
+     "Meteorite Ore",
+     "Blue",
+     "Digging up dirt mounds with the shovel (chance)",
+     "Not mined from rocks."
+    ],
+    [
+     "Unidentified Stone",
+     "Common",
+     "Mining on your planet while Rebella lives there at Bond Lv. 4+",
+     "Give to Rebella for appraisal."
+    ],
+    [
+     "Chalcocite Deposit, Clay",
+     "Common",
+     "Listed in game data without a source",
+     "Possibly unused/future - unconfirmed."
+    ]
+   ]
+  },
+  {
+   "title": "Gathering rules and fast wood farming",
+   "note": "Conflict: wiki.net describes 'chopping down' trees while GameWith says trees are never removed by the Mattock. No respawn timers beyond 'next day' are published.",
+   "columns": [
+    "Topic",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Tool",
+     "A single Mattock handles both trees and rocks. No tool tiers or upgrades are documented for Mattock, Shovel, Net, Tongs, Rod or Watering Bucket."
+    ],
+    [
+     "Trees",
+     "Never destroyed by the Mattock. A tree gives wood/items up to 3 times per day, then refills the next day."
+    ],
+    [
+     "Rocks",
+     "Break after 5 hits and reappear at a random spot the next day."
+    ],
+    [
+     "Drops",
+     "Land on the ground and must be picked up; they stay there for days if you forget."
+    ],
+    [
+     "Stamina",
+     "Every swing costs stamina; tools stop at 0."
+    ],
+    [
+     "Mighty Strike",
+     "With the buff one hit gives all of a tree's or rock's remaining drops."
+    ],
+    [
+     "Fast wood farming - needs",
+     "Planetmaker (story day 4-5) for Multi-Select and Store All, plus Vignette Lv. 5 to save a custom Blueprint."
+    ],
+    [
+     "Fast wood farming - setup",
+     "Move every tree you harvest daily into one flat rectangle, box-select only the trees, save as a Blueprint."
+    ],
+    [
+     "Fast wood farming - daily loop",
+     "Hit every tree, leave the drops, then in Planetmaker box-select trees and drops and press Store All; place the saved Blueprint to put the grove back."
+    ],
+    [
+     "Limits",
+     "Multi-Select holds 50 items per box, so big groves need two passes. A grove counts toward Area Load (a Mango Tree is 350, a dropped Broken Wood 100, zone cap 10,000). A Blueprint under 100% means some of its trees are still planted."
+    ],
+    [
+     "Islets",
+     "Starsea Voyage islands have trees, rocks and bamboo not found at home - harvest them every trip."
+    ],
+    [
+     "Other sources",
+     "Msafiri's letters can include wood; other players' Trading Racks sell it."
+    ],
+    [
+     "Footprints",
+     "Woodcutting Expert (25/50/100/200/350 trees) and Mining Expert (15/30/90/160/350 ore) give Footprints and Luca jars; Tree Sap Collector at 5/20/40."
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  "Breed flowers in steps: base colours make blue hybrids, blue make purple, purple make gold. Never pick your only plant of a hybrid - it reverts after a few harvests.",
+  "Leave empty soil touching both parents. A full flower block cannot sprout anything.",
+  "Ask friends and neighbours to water breeding beds - it is the one confirmed way to raise new-colour odds; logged results were best at 4 friend waterings.",
+  "Read the bud's name the morning it appears to know its colour, and move plain copies out of the gap straight away.",
+  "Teal Daisy/Lily/Rose, Green Sunflower, Red King Protea and Orange Amaryllis only appear once the mountain area opens at Luca Arbor Lv. 13, so half of each chain waits for that.",
+  "Petunia recipes come from a single source and the species has no region in the data - do not plan around it yet.",
+  "Same species in a block gives Plump crops, different species side by side gives Strange crops. Water every single day or pests will ruin the grade.",
+  "For a Dreamcrown you need one Plump and one Strange plant of the same crop in the same 2x2 - dig them up whole with the shovel's dig-only mode and replant them in a middle row.",
+  "Use YieldBoost on ordinary beds, QualityPro on grade beds, FastGro only on multi-day crops. YieldBoost is wasted on Plump and Dreamcrown plants.",
+  "After Farming Lv. 12, surround Dreamcrown beds with one flower colour to aim for a Radiant Crown; the top variant of each crop is worth 1.8x.",
+  "Check Greenmarket after 12:00 and 20:00 and sell on whichever planet pays most - one-day crops (rice, wheat, pepper) can be grown overnight to match the forecast.",
+  "Always donate the first of every fish, bug and shore creature to Mors before selling.",
+  "When the fishing line turns red, stop holding. The fish does not leave if the line snaps.",
+  "Shore creatures sell better than fish or bugs of the same rarity - a beach lap with the tongs is strong early income.",
+  "To sneak up on anything jumpy, crouch, eat a Lightfoot dish, or approach in selfie camera mode.",
+  "A home fishery needs exactly four water bodies, each 13x13 or more and 13 tiles apart; height sets which lake fish appear and a waterfall rim adds waterfall fish.",
+  "Eat Grain Porridge before chopping or mining: six swings each clear a whole tree or rock.",
+  "Keep Broken Wood, special woods and Tree Sap for furniture and neighbour houses - they sell for almost nothing.",
+  "Learn every new recipe you can for Cooking EXP, then repeat a few cheap dishes to hit the proficiency requirements at levels 4, 7 and 10.",
+  "Failed guesses in Cooking Exploration refund your ingredients, so guessing is free.",
+  "Most numbers here come from datamined 1.0.0 tables or Final Beta wikis; the game is ten days old, so recheck anything marked unconfirmed."
+ ],
+ "sources": [
+  "https://petitplanetdex.com/guides/flower-growing",
+  "https://petitplanetdex.com/guides/flower-growing/flower-growing-tutorial",
+  "https://petitplanetdex.com/guides/crops",
+  "https://petitplanetdex.com/guides/crops/tomato",
+  "https://petitplanetdex.com/guides/recipes",
+  "https://img.petitplanetdex.com/s_406e733l4h6b0e/recipe-dataset.e452e14792.json",
+  "https://petitplanetdex.com/guides/materials",
+  "https://petitplanetwiki.net/flower-breeding/",
+  "https://petitplanetwiki.net/farming/",
+  "https://petitplanetwiki.net/crops/",
+  "https://petitplanetwiki.net/fruit/",
+  "https://petitplanetwiki.net/fishing-pond-build/",
+  "https://petitplanetwiki.net/fast-wood-farming/",
+  "https://petitplanetwiki.net/cooking/",
+  "https://petitplanetwiki.net/fish/",
+  "https://petitplanetwiki.net/bugs/",
+  "https://petitplanetwiki.net/shore-dwellers/",
+  "https://petitplanetwiki.org/cooking",
+  "https://github.com/kazari-qwp/petit-planet-flower-breeding",
+  "https://gamewith.ai/petitplanet/en/articles/flower-guide",
+  "https://gamewith.ai/petitplanet/en/articles/giant-crops-guide",
+  "https://gamewith.ai/petitplanet/en/articles/mutated-crops-guide",
+  "https://gamewith.ai/petitplanet/en/articles/interplanting-guide",
+  "https://gamewith.ai/petitplanet/en/articles/pests",
+  "https://gamewith.ai/petitplanet/en/articles/scarecrow",
+  "https://gamewith.ai/petitplanet/en/articles/farming-guide",
+  "https://gamewith.ai/petitplanet/en/articles/fertilizer-and-composter",
+  "https://gamewith.ai/petitplanet/en/articles/greenmarket-guide",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-get-dough",
+  "https://gamewith.ai/petitplanet/en/articles/fishing-guide",
+  "https://gamewith.ai/petitplanet/en/articles/bug-catching-guide",
+  "https://gamewith.ai/petitplanet/en/articles/beachcombing-guide",
+  "https://gamewith.ai/petitplanet/en/articles/cooking-guide",
+  "https://gamewith.ai/petitplanet/en/articles/cooking-skill",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-restore-stamina",
+  "https://gamewith.ai/petitplanet/en/articles/mattock-guide",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-get-wood",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-get-tree-sap",
+  "https://gamewith.ai/petitplanet/en/articles/watering-can",
+  "https://www.theclick.gg/petit-planet-fertilizer/",
+  "https://www.enjoygm.com/blog/petit-planet/petit-planet-fishing-guide",
+  "https://www.screenhype.co.uk/petit-planet-flower-crossbreeding-guide-all-hybrids/"
+ ]
+}

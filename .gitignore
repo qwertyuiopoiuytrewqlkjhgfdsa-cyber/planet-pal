@@ -1,0 +1,12 @@
+bin/
+obj/
+dist/
+dist-lite/
+share/
+app/web/data.js
+app/web/guides.js
+research/export.json
+research/ds/
+research/*.html
+research/*.xml
+research/*.json

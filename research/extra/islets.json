@@ -1,0 +1,969 @@
+{
+ "topic": "Islets & Starsea",
+ "tables": [
+  {
+   "title": "Every islet",
+   "note": "Names, kinds, unlocks, tier odds, creatures and specialties come from the Miracle Parade / game-config list and match petitplanetdex and Game8. Extra plants, star spots, puzzle answers and chest spots come from Game8 islet pages (four of them cross-checked with GamingDeputy). \"Only in this zone\" = featured creatures that are not on the preview list of the other two zones. No source explains what an islet tier changes.",
+   "columns": [
+    "Islet",
+    "Galaxy",
+    "Zone",
+    "Type",
+    "How to reach",
+    "Resources",
+    "Exclusive creatures",
+    "Chests / puzzles",
+    "Other notes"
+   ],
+   "rows": [
+    [
+     "Ashen Ore Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Ore [data kind: Ore]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Stone, Quartz, Iron Ore, Goldflux Ore, White Bellflower, Yellow Bellflower, Teal Bellflower. Also seen: Apple Tree (Apple), plain Shrub.",
+     "Only in this zone: Crimson Marsh Glider, Green Flat-Horned Leaf Beetle, Empress Butterfly, Common Flangetail, Common Red Stag Beetle, Common Mapwing. (12 featured creatures in total.)",
+     "Star: behind a tree in the small side area on the left of the islet; hop over the ledge to reach it. Chest: middle of that same left-hand area, next to a tent. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Ashen Ore Islet."
+    ],
+    [
+     "Night Bamboo Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Seeds / local specialty plants [data kind: Local Specialty]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Bamboo, Azalea Bush",
+     "Only in this zone: Calico Koi, Golden Wonder Killifish, Phoenix Barb, Giant Snakehead, River Tonguesole, Dwarf Snakehead, Crimson Marsh Glider, Green Flat-Horned Leaf Beetle, Empress Butterfly, Common Flangetail, Common Red Stag Beetle, Common Mapwing. (22 featured creatures in total.)",
+     "Star: beside a bamboo tree in the Go-board area; cross the bridge on the top level. Chest: by the small pond on the lower level. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Night Bamboo Islet. Good source of Bamboo to dig up and replant."
+    ],
+    [
+     "Garlic Garden Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Crops [data kind: Crop]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "White Bellflower, Yellow Bellflower, Teal Bellflower. Garlic and Strange Garlic (one site also lists Plump Garlic); Apple Tree, plain Shrub.",
+     "Only in this zone: Calico Koi, Golden Wonder Killifish, Phoenix Barb, Giant Snakehead, Dwarf Snakehead. (9 featured creatures in total.)",
+     "PUZZLE (carrot-shaped En Root sign): push each coloured piece onto the tile of the same colour. Move the red piece first if it is in the way, then teal onto teal, then yellow onto yellow. The star appears when all match. Chest: next to the stairs that lead up to the puzzle area; go round over the bridge. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Garlic Islet. Base data lists only Bellflowers as specialties; Game8 and petitplanetwiki.net both add Garlic."
+    ],
+    [
+     "Nightcamp Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Aquatic Creatures (saltwater fish) [data kind: Saltwater Fish]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Purple Stock, Pink Stock, Teal Stock. Game8 only saw Purple Stock.",
+     "Only in this zone: Blue Trim Parrotfish, Red-Breasted Wrasse, Royal Angelfish, Leopard Whipray, Giant Bluefin Tuna, Fairy Basslet. (12 featured creatures in total.)",
+     "Star: below the curved log fence behind the tent in the middle. Chest: just below the tent, on its left side. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Campfire Tales Islet."
+    ],
+    [
+     "Lakeheart Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Aquatic Creatures (freshwater fish) [data kind: Freshwater Fish]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Teal Dwarf Dahlia. Also seen: White Lily, Apple Tree.",
+     "Only in this zone: Calico Koi, Golden Wonder Killifish, Phoenix Barb, Giant Snakehead, Dwarf Snakehead. (9 featured creatures in total.)",
+     "PUZZLE \"Operation Love\": plant a Teal Dwarf Dahlia in the empty plot beside the heart-shaped pond. Chest: behind a hedge after you go up the bridge. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Lakebend Luca Islet. Msafiri (Fishing Expert) is the suggested companion."
+    ],
+    [
+     "Seaside Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Land Creatures (insects) [data kind: Insect]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Yellow Dwarf Dahlia, Orange Dwarf Dahlia, Teal Dwarf Dahlia. Also seen: Apple Tree, plain Shrub.",
+     "Only in this zone: Crimson Marsh Glider, Green Flat-Horned Leaf Beetle, Empress Butterfly, Common Flangetail, Common Red Stag Beetle, Common Mapwing. (12 featured creatures in total.)",
+     "Star: behind shrubs below the seating area in the middle. Chest: near a red post box by the shore. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Seaside Islet."
+    ],
+    [
+     "Autumnbreeze Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Seeds / local specialty plants [data kind: Local Specialty]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Ginkgo, Gardenia Bush. Also seen: White Lily; a Mango tree was reported here too.",
+     "Only in this zone: Crimson Marsh Glider, Green Flat-Horned Leaf Beetle, Empress Butterfly, Common Flangetail, Common Red Stag Beetle, Common Mapwing. (12 featured creatures in total.)",
+     "Star: in the wheat field behind the central windmill. Chest: between the wheat fields to the left of the windmill. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Goldenfields Islet. The only listed source islet for Ginkgo."
+    ],
+    [
+     "Twin Beach Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Shore-Dwellers [data kind: Shore-Dweller]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Yellow Dwarf Dahlia, Orange Dwarf Dahlia, Teal Dwarf Dahlia. Also seen: White Lily, Apple Tree, Plum.",
+     "Only in this zone: Striped Hermit Crab, Six-Rayed Star, Candy-Striped Shrimp, Rainbow Mantis Shrimp, Pronghorn Spiny Lobster. (9 featured creatures in total.)",
+     "PUZZLE: follow the trail of seashells and dig the plot at its end; the star flies out to the shore. Chest: near a tree by the shore. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Heartsea Islet. Needs a Shovel."
+    ],
+    [
+     "Garden Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Puzzle (3 Wandering Stars) [data kind: Gameplay]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. Costs 1 Star Anchor to dock.",
+     "Gardenia Bush, Azalea Bush. No flowers; Azalea and Gardenia bushes only.",
+     "Only in this zone: Crimson Marsh Glider, Green Flat-Horned Leaf Beetle, Empress Butterfly, Common Flangetail, Common Red Stag Beetle, Common Mapwing. (12 featured creatures in total.)",
+     "PUZZLE x3 - each needs a Maizeglow Potted Plant placed on a tile: (1) the tile by the table; (2) the tile under the yellow chess piece (push the piece off first); (3) the tile under the tree canopy. Chest: behind a Loomix Co. bench and a tree. Rare chest: in the rose bushes. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 100%. Wandering Stars: 3. Other-site name: Garden Shrub Islet. Bring 3 Maizeglow Potted Plants. Always Tier 1."
+    ],
+    [
+     "Waterwheel Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Aquatic Creatures (fresh + saltwater fish) [data kind: Freshwater and Saltwater Fish]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. Costs 1 Star Anchor to dock.",
+     "White Bellflower, Yellow Bellflower, Teal Bellflower",
+     "Only in this zone: Calico Koi, Golden Wonder Killifish, Phoenix Barb, Giant Snakehead, Dwarf Snakehead, Blue Trim Parrotfish, Red-Breasted Wrasse, Royal Angelfish, Leopard Whipray, Fairy Basslet. (19 featured creatures in total.)",
+     "Star: under a chair beside an umbrella. Chest: by a bathtub near the beach chairs. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Braided Streams Islet. Both fresh and saltwater fish in one stop."
+    ],
+    [
+     "Cabin Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Land Creatures (insects) [data kind: Insect]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. Costs 1 Star Anchor to dock.",
+     "Purple Stock, Pink Stock, Teal Stock. Game8 only saw Purple Stock.",
+     "Only in this zone: Crimson Marsh Glider, Green Flat-Horned Leaf Beetle, Empress Butterfly, Common Flangetail, Common Red Stag Beetle, Common Mapwing. (12 featured creatures in total.)",
+     "Star: under a tree below the stairs. Chest: beside a tree near the moon-shaped structure. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Wanderer's Cabin Islet."
+    ],
+    [
+     "Reef Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Shore-Dwellers [data kind: Shore-Dweller]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. Costs 1 Star Anchor to dock.",
+     "Purple Stock, Pink Stock, Teal Stock. Game8 only saw Purple Stock.",
+     "Only in this zone: Striped Hermit Crab, Six-Rayed Star, Candy-Striped Shrimp, Rainbow Mantis Shrimp, Morning Sun Star. (10 featured creatures in total.)",
+     "Star: inside a small tank by the stalls. Chest: next to the umbrella and cooler. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Sandy Haven Islet."
+    ],
+    [
+     "Snowmine Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Ore [data kind: Ore]",
+     "On the zone map from your first visit. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "Quartz, Iron Ore, Goldflux Ore, Heavenly Bamboo Shrub, Purple Stock, Pink Stock, Teal Stock. Also seen: Yellow Lily, Fir tree.",
+     "Only in this zone: Spotless Ladybug, Blushing Snail, Blue Dasher, Gold-Spotted Flower Chafer, Army Ant, Golden Emperor Moth, Great Purple Hairstreak, Blizzard Leopard Gecko, White Scarab Beetle, Giant Hornet, Pale Grass Blue, Giant Land Snail. (18 featured creatures in total.)",
+     "Star: in a sunken hollow; squeeze through the narrow path behind a pine and drop off the ledge. Chest: in the same hollow as the star. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Orewealth Islet."
+    ],
+    [
+     "Snowberry Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Crops [data kind: Crop]",
+     "On the zone map from your first visit. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "Blueberry, Strange Blueberry, Plump Blueberry, White Winter Adonis, Red Winter Adonis, Orange Winter Adonis, Heavenly Bamboo Shrub. Game8 saw Blueberry + Strange Blueberry and a Plum Tree; it did not see Red Winter Adonis.",
+     "Only in this zone: Mint Tetra, Burton's Mouthbrooder, Lyretail Killifish, Redfin Pickerel, Shiro Utsuri Koi, Argus Snakehead, Silver Arowana, Giant Freshwater Stingray, Whitespotted Pike, Blackspotted Pike, Spotless Ladybug, Blushing Snail, Blue Dasher, Gold-Spotted Flower Chafer, Army Ant, Golden Emperor Moth, Great Purple Hairstreak, Blizzard Leopard Gecko, Noodlefish, Red Garra, White Scarab Beetle, Giant Hornet, Pale Grass Blue, Giant Land Snail. (34 featured creatures in total.)",
+     "PUZZLE: dig up the blueberry seedling near the En Root sign and plant it in the empty plot beside the other blueberry plants. Chest: next to the stairs by the windmill. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Berry Islet. Needs a Shovel."
+    ],
+    [
+     "Snowspring Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Seeds / local specialty plants [data kind: Local Specialty]",
+     "On the zone map from your first visit. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "Welcoming Pine, White Bellflower, Teal Bellflower, Yellow Bellflower",
+     "Only in this zone: Mint Tetra, Burton's Mouthbrooder, Lyretail Killifish, Redfin Pickerel, Shiro Utsuri Koi, Argus Snakehead, Silver Arowana, Giant Freshwater Stingray, Whitespotted Pike, Blackspotted Pike, Spotless Ladybug, Blushing Snail, Blue Dasher, Gold-Spotted Flower Chafer, Army Ant, Golden Emperor Moth, Great Purple Hairstreak, Blizzard Leopard Gecko, Noodlefish, Red Garra, White Scarab Beetle, Giant Hornet, Pale Grass Blue, Giant Land Snail. (34 featured creatures in total.)",
+     "PUZZLE: throw a snowball at the little yeti; the star appears nearby. Chest: down the path across from the puzzle snowman. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Glasswater Islet. Source of Welcoming Pine."
+    ],
+    [
+     "Islet of Paths",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Aquatic Creatures (saltwater fish) [data kind: Saltwater Fish]",
+     "On the zone map from your first visit. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "White Winter Adonis, Red Winter Adonis, Orange Winter Adonis. Game8/GamingDeputy also list Quartz, Iron Ore, Goldflux Ore and an Apple Tree here.",
+     "Only in this zone: King Salmon, Orangeside Triggerfish, Half-And-Half Chromis, Leopard Flounder, Peacock Sole, Bluespotted Ribbontail Ray, Round Ribbontail Ray, Peacock Flounder, Bluefin Tuna, Sheepshead Wrasse, Pinktail Triggerfish, Brown-Marbled Grouper. (17 featured creatures in total.)",
+     "Star: behind the small waterfalls; from the chest follow the path between the falls. Chest: under a log bridge - from the vending machine go to the lamp post by the stairs and into the grass on its right. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Windmill Cove Islet. CONFLICT: base data says Saltwater Fish; GamingDeputy lists freshwater fish (Rice Fish, Mint Tetra, Argus Snakehead, Noodlefish, Red Garra...). Check in game."
+    ],
+    [
+     "Countryside Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Land Creatures (insects) [data kind: Insect]",
+     "On the zone map from your first visit. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "White Bellflower, Teal Bellflower, Yellow Bellflower, Heavenly Bamboo Shrub. Also seen: Plum Tree.",
+     "Only in this zone: Spotless Ladybug, Blushing Snail, Blue Dasher, Gold-Spotted Flower Chafer, Army Ant, Golden Emperor Moth, Great Purple Hairstreak, Blizzard Leopard Gecko, White Scarab Beetle, Giant Hornet, Pale Grass Blue, Giant Land Snail. (18 featured creatures in total.)",
+     "Star: under a red gazebo; go through the archway and up the stairs to the hilltop. Chest: between two small lily-pad pools. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Gardenwalk Islet."
+    ],
+    [
+     "Little Pond Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Aquatic Creatures (freshwater fish) [data kind: Freshwater Fish]",
+     "On the zone map from your first visit. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "Yellow Dwarf Dahlia, Orange Dwarf Dahlia, Teal Dwarf Dahlia. Also seen: Apple Tree.",
+     "Only in this zone: Mint Tetra, Burton's Mouthbrooder, Lyretail Killifish, Redfin Pickerel, Shiro Utsuri Koi, Argus Snakehead, Silver Arowana, Giant Freshwater Stingray, Whitespotted Pike, Blackspotted Pike, Noodlefish, Red Garra. (16 featured creatures in total.)",
+     "Star: on a small circle of yellow tiles, down the stairs by a little pond. Chest: take the path to the right of the desk in the study area. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Lakeheart Islet (name used in the H84 list on petitplanetwiki.net)."
+    ],
+    [
+     "Pinespring Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Seeds / local specialty plants [data kind: Local Specialty]",
+     "On the zone map from your first visit. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "Welcoming Pine, White Winter Adonis, Red Winter Adonis, Orange Winter Adonis. Plain Shrub also seen.",
+     "Only in this zone: Mint Tetra, Burton's Mouthbrooder, Lyretail Killifish, Redfin Pickerel, Shiro Utsuri Koi, Argus Snakehead, Silver Arowana, Giant Freshwater Stingray, Whitespotted Pike, Blackspotted Pike, Spotless Ladybug, Blushing Snail, Blue Dasher, Gold-Spotted Flower Chafer, Army Ant, Golden Emperor Moth, Great Purple Hairstreak, Blizzard Leopard Gecko, Noodlefish, Red Garra, White Scarab Beetle, Giant Hornet, Pale Grass Blue, Giant Land Snail. (34 featured creatures in total.)",
+     "PUZZLE \"Welcoming Pines\": dig up the Welcoming Pine sapling near the Puzzle Recording and plant it on the empty plot. Chest: on the cobblestone path near a small waterfall. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Bamboo Brook Islet (match unconfirmed). Needs a Shovel."
+    ],
+    [
+     "Beach Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Shore-Dwellers [data kind: Shore-Dweller]",
+     "On the zone map from your first visit. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "White Winter Adonis, Red Winter Adonis, Orange Winter Adonis, Heavenly Bamboo Shrub",
+     "Only in this zone: Whiteleg Shrimp, Calling Fiddler Crab, Stained Collector Urchin, Crystal Crab, Electric Blue Hermit Crab, Green Abalone, Red Swimming Crab, Calico Box Crab, Deep-Sea Clawed Lobster, Regal Thorny Oyster, Giant Isopod, Round Bald Crab. (17 featured creatures in total.)",
+     "Star: hidden in the central wheat field, under the tree in the middle. Chest: on the edge of the raised ground that holds the wheat field. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Night Gardenia Islet."
+    ],
+    [
+     "Snowtide Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Aquatic Creatures (fresh + saltwater fish) [data kind: Freshwater and Saltwater Fish]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "White Winter Adonis, Red Winter Adonis, Orange Winter Adonis, Heavenly Bamboo Shrub",
+     "Only in this zone: Mint Tetra, Burton's Mouthbrooder, Lyretail Killifish, Redfin Pickerel, Shiro Utsuri Koi, Argus Snakehead, Silver Arowana, Giant Freshwater Stingray, Whitespotted Pike, Blackspotted Pike, King Salmon, Orangeside Triggerfish, Half-And-Half Chromis, Leopard Flounder, Peacock Sole, Bluespotted Ribbontail Ray, Round Ribbontail Ray, Peacock Flounder, Bluefin Tuna, Sheepshead Wrasse, Noodlefish, Red Garra, Pinktail Triggerfish, Brown-Marbled Grouper. (34 featured creatures in total.)",
+     "Star: behind bushes to the right of a tall tree. Chest: near a tree at the bottom of the stairs. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Nightmoor Islet. Largest fish list in H84 (fresh + salt)."
+    ],
+    [
+     "Snowy Boardwalk Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Puzzle (3 Wandering Stars) [data kind: Gameplay]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "Yellow Dwarf Dahlia, Heavenly Bamboo Shrub",
+     "Only in this zone: Mint Tetra, Burton's Mouthbrooder, Lyretail Killifish, Redfin Pickerel, Shiro Utsuri Koi, Argus Snakehead, Silver Arowana, Giant Freshwater Stingray, Whitespotted Pike, Blackspotted Pike, Spotless Ladybug, Blushing Snail, Blue Dasher, Gold-Spotted Flower Chafer, Army Ant, Golden Emperor Moth, Great Purple Hairstreak, Blizzard Leopard Gecko, Noodlefish, Red Garra, White Scarab Beetle, Giant Hornet, Pale Grass Blue, Giant Land Snail. (34 featured creatures in total.)",
+     "PUZZLE x3: (1) a star sitting in a small area by a pond; (2) push a snowball to the finish line - first clear the snow pile off the yellow chess piece blocking the path and push that aside; (3) hit all three yetis with snowballs. Chest: under the bridge between the pillars and flowerpots. Rare chest: at the top of the stairs just before a puzzle area. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 100%. Wandering Stars: 3. Other-site name: Boardwalk Maze Luca Islet. Always Tier 1."
+    ],
+    [
+     "Snowfield Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Land Creatures (insects) [data kind: Insect]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "White Winter Adonis, Red Winter Adonis, Orange Winter Adonis, Heavenly Bamboo Shrub",
+     "Only in this zone: Spotless Ladybug, Blushing Snail, Blue Dasher, Gold-Spotted Flower Chafer, Army Ant, Golden Emperor Moth, Great Purple Hairstreak, Blizzard Leopard Gecko, White Scarab Beetle, Giant Hornet, Pale Grass Blue, Giant Land Snail. (18 featured creatures in total.)",
+     "PUZZLE: hit the yeti on the right with a snowball. Chest: go through the gate; it is beside the tree. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Dragonfly Night Islet."
+    ],
+    [
+     "Lobster Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Shore-Dwellers [data kind: Shore-Dweller]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. The zone needs Season of Snowfall (from Dec 11 2026). Costs 1 Star Anchor to dock.",
+     "Purple Stock, Pink Stock, Teal Stock",
+     "Only in this zone: Crystal Crab, Electric Blue Hermit Crab, Green Abalone, Red Swimming Crab, Calico Box Crab, Deep-Sea Clawed Lobster, Regal Thorny Oyster, Giant Isopod, Round Bald Crab, Whiteleg Shrimp, Calling Fiddler Crab, Stained Collector Urchin. (16 featured creatures in total.)",
+     "Star: on the grass to the right of a torch. Chest: near a torch by the shore. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 8% · Tier 4 2%. Wandering Stars: 1. Other-site name: Fjord Islet. Only islet with a Tier 4 roll (2%)."
+    ],
+    [
+     "Orevale Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Ore [data kind: Ore]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Quartz, Iron Ore, Goldflux Ore, White Moss Rose, Yellow Moss Rose, Purple Moss Rose. Also seen: Mango Tree.",
+     "Only in this zone: Metallic Wood-Boring Beetle, Red False Acraea, Goliath Beetle, Giant Flower Beetle. (10 featured creatures in total.)",
+     "Star: in a narrow gap between two raised blocks of ground. Chest: under a tree near the well. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Orevale Islet."
+    ],
+    [
+     "Nightshore Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Seeds / local specialty plants [data kind: Local Specialty]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Dragon Blood Tree, White Moss Rose, Yellow Moss Rose, Purple Moss Rose. Also seen: Stone, Quartz, Iron Ore, plain Shrub.",
+     "Only in this zone: Blackfin Pearlfish, Speckled Peacock Bass, Ropefish, Blue Neon Cichlid, Orange-Blotched Pacu, Royal Tetra, Metallic Wood-Boring Beetle, Red False Acraea, Goliath Beetle, Owl Butterfly, Giant Flower Beetle, Ghostly Silkmoth. (22 featured creatures in total.)",
+     "Star: on the shore behind a big rock under a log bridge, between the rock and the upper platform wall. Chest: past the two tree-trunk guardians, one level below the central pond. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Oceangaze Islet. Source of Dragon Blood Tree."
+    ],
+    [
+     "Orchard Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Crops [data kind: Crop]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Desert Rose Shrub, Dragon Fruit, Strange Dragon Fruit, Plump Dragon Fruit. Also seen: Quartz, Iron Ore, Goldflux Ore, Purple King Protea, Avocado, Mango.",
+     "Only in this zone: Blackfin Pearlfish, Speckled Peacock Bass, Blue Neon Cichlid, Orange-Blotched Pacu, Hummingbird Tetra, Royal Tetra, Metallic Wood-Boring Beetle, Red False Acraea, Goliath Beetle, Giant Flower Beetle. (20 featured creatures in total.)",
+     "PUZZLE: place (not plant) a Dragon Fruit on the empty plot between the other fruit - Backpack > Consumables > Place. No shovel needed. Chest: near a tree on a small patch of land ringed by a stream. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Dragon Fruit Village Islet. Keep one Dragon Fruit in your bag for the puzzle."
+    ],
+    [
+     "Harborside Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Aquatic Creatures (saltwater fish) [data kind: Saltwater Fish]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Blue Agapanthus, Purple Agapanthus, White Agapanthus. Also seen: Avocado Tree, Agave Plant.",
+     "Only in this zone: Blue Tang, Four-Line Wrasse, Yellowfin Tuna, Rainbow Parrotfish, Whiptail Stingray. (10 featured creatures in total.)",
+     "Star: by the shore next to a pair of Loomix Co. boxes. Chest: by the longer brick wall on the inland side. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Harborside Islet."
+    ],
+    [
+     "Fence Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Land Creatures (insects) [data kind: Insect]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Bird of Paradise Bush. Also seen: Purple King Protea, Avocado Tree, Mango Tree.",
+     "Only in this zone: Metallic Wood-Boring Beetle, Red False Acraea, Goliath Beetle, Giant Flower Beetle. (10 featured creatures in total.)",
+     "PUZZLE: catch the Mantis that hops from fence to fence with your net. Break the ore to wait inside a pen, or swing while it is in the air. Chest: past the two log circles in the puzzle area. Chests refill at the daily reset.",
+     "Arrival tier odds: not recorded. Wandering Stars: 1. Other-site name: Fenced Yard Luca Islet. No tier odds in the base data."
+    ],
+    [
+     "Cascade Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Aquatic Creatures (freshwater fish) [data kind: Freshwater Fish]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Orange Canna, Yellow Canna, Red Canna. Also seen: Mango Tree. Game8 did not see Red Canna.",
+     "Only in this zone: Blackfin Pearlfish, Speckled Peacock Bass, Blue Neon Cichlid, Orange-Blotched Pacu, Hummingbird Tetra, Royal Tetra. (10 featured creatures in total.)",
+     "Star: in front of a gazebo tucked in a corner, half hidden by two trees. Chest: near the top of the small cascade. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Cascade Islet."
+    ],
+    [
+     "Cactus Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Seeds / local specialty plants [data kind: Local Specialty]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "Cactus, Orange Canna, Yellow Canna, Red Canna",
+     "Only in this zone: Blackfin Pearlfish, Speckled Peacock Bass, Blue Neon Cichlid, Orange-Blotched Pacu, Hummingbird Tetra, Royal Tetra, Metallic Wood-Boring Beetle, Red False Acraea, Goliath Beetle, Giant Flower Beetle. (20 featured creatures in total.)",
+     "Star: head past the fenced soil plot into the area with tall pale walls, through the striped barricades; it is in the corner. Chest: up the stairs near the tall-walled area, beside a tree. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Cacti-vating Islet. Cactus was the source of Cactus Fiber in the beta."
+    ],
+    [
+     "Night Market Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Shore-Dwellers [data kind: Shore-Dweller]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. Costs 1 Star Anchor to dock.",
+     "Orange Canna, Yellow Canna, Red Canna",
+     "Only in this zone: Purple Scallop, Angel Red Shrimp, Hingebeak Shrimp, Zebra Mantis Shrimp, Flat‑Clawed Hermit Crab, Peacock Mantis Shrimp. (10 featured creatures in total.)",
+     "PUZZLE: pick up the melon by the table and the star appears. Chest: by a stall sign near the shore. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Night Market Islet."
+    ],
+    [
+     "Blue Cave Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Shore-Dwellers [data kind: Shore-Dweller]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. Costs 1 Star Anchor to dock.",
+     "Blue Agapanthus, Purple Agapanthus, White Agapanthus",
+     "Only in this zone: Purple Scallop, Angel Red Shrimp, Hingebeak Shrimp, Zebra Mantis Shrimp, Flat‑Clawed Hermit Crab. (10 featured creatures in total.)",
+     "Star: next to a cart with a bread basket. Chest: next to a pair of pale green chairs. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Bluehole Cliffs Islet."
+    ],
+    [
+     "Evenbuzz Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Land Creatures (insects) [data kind: Insect]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. Costs 1 Star Anchor to dock.",
+     "Blue Agapanthus, Purple Agapanthus, White Agapanthus",
+     "Only in this zone: Metallic Wood-Boring Beetle, Red False Acraea, Goliath Beetle, Owl Butterfly, Giant Flower Beetle, Ghostly Silkmoth. (12 featured creatures in total.)",
+     "Star: on a ledge to the left of the stairs. Chest: under a drum near the seats and couches. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Sunward Steps Islet. Night insects (Owl Butterfly, Ghostly Silkmoth) are listed here."
+    ],
+    [
+     "Claypot Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Puzzle (3 Wandering Stars) [data kind: Gameplay]",
+     "Hidden at first: appears on the map after you have landed on 8 different islets in this zone. Costs 1 Star Anchor to dock.",
+     "Orange Canna, Purple Moss Rose, Blue Agapanthus, White Agapanthus",
+     "Only in this zone: Blackfin Pearlfish, Speckled Peacock Bass, Blue Neon Cichlid, Orange-Blotched Pacu, Hummingbird Tetra, Royal Tetra. (10 featured creatures in total.)",
+     "PUZZLE x3 - plant a flower in the plot in front of each chess piece: Blue Agapanthus at the blue piece, Purple Moss Rose at the red piece, White Agapanthus at the green piece. Chest: between two trees past the umbrellas. Rare chest: on a ledge between two umbrellas and the rows of clay pots. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 100%. Wandering Stars: 3. Other-site name: Pot Garden Islet. Always Tier 1. Needs a Shovel; the flowers grow on the islet."
+    ],
+    [
+     "Little Jar Islet",
+     "Taffeh",
+     "Taffeh Zone T31 (also written Taffeh Sector T31)",
+     "Aquatic Creatures (fresh + saltwater fish) [data kind: Freshwater and Saltwater Fish]",
+     "On the zone map from your first visit. Costs 1 Star Anchor to dock.",
+     "White Moss Rose, Yellow Moss Rose, Purple Moss Rose. Also seen: Avocado Tree.",
+     "Only in this zone: Blackfin Pearlfish, Speckled Peacock Bass, Ropefish, Blue Neon Cichlid, Orange-Blotched Pacu, Royal Tetra, Blue Tang, Four-Line Wrasse, Yellowfin Tuna, Whiptail Stingray, Unicorn Sole. (21 featured creatures in total.)",
+     "Star: behind four large vases painted with sunflowers. Chest: on the beach by a chair and parasol. Chests refill at the daily reset.",
+     "Arrival tier odds: Tier 1 55% · Tier 2 35% · Tier 3 10%. Wandering Stars: 1. Other-site name: Claypot Islet (petitplanetwiki.net uses that name for this fishing islet). Both fresh and saltwater fish in one stop."
+    ],
+    [
+     "Encounter: Duskshore Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Dorjelang (Game8) / Yunguo (Miracle Parade) / either one (petitplanetdex) - CONFLICTING"
+    ],
+    [
+     "Encounter: Improv Reel Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Manna"
+    ],
+    [
+     "Encounter: Insect Chorus Islet",
+     "Hexia",
+     "Hexia Zone H83",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Isaki (not offered to Hexia starters, who get Isaki in the story). Missing from the Miracle Parade list."
+    ],
+    [
+     "Encounter: Treelodge Islet",
+     "Taffeh",
+     "Taffeh Zone T31",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Msafiri (not offered to Taffeh starters, who get Msafiri in the story)"
+    ],
+    [
+     "Encounter: Patrol Crossing Islet",
+     "Taffeh",
+     "Taffeh Zone T31",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Harpeno"
+    ],
+    [
+     "Encounter: Fruit-Laden Islet",
+     "Taffeh",
+     "Taffeh Zone T31",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Tika"
+    ],
+    [
+     "Encounter: Cloudslumber Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Medowlyn (one small guide says Rebella - treat as an error)"
+    ],
+    [
+     "Encounter: Home of Yesteryear Islet",
+     "Hexia",
+     "Season of Snowfall - Hexia Zone H84",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Heyu"
+    ],
+    [
+     "Encounter: Mineral Maze Islet",
+     "Hexia (Miracle Parade tags it Taffeh - conflicting)",
+     "Season of Snowfall - Hexia Zone H84",
+     "Encounter (Neighbor first meeting)",
+     "Random: can pop up when you dock in this zone; no fixed pin. One visit only - it is gone once you leave. Costs 1 Star Anchor.",
+     "Whatever grows there can be gathered once; grab it before leaving. Not itemised by any source.",
+     "Not documented.",
+     "No Wandering Star (x0). No chest documented.",
+     "Neighbor: Rebella. Game8 says it only shows after 8 islets are explored."
+    ]
+   ]
+  },
+  {
+   "title": "Starsea Voyage rules",
+   "columns": [
+    "Subject",
+    "What is known",
+    "Confidence"
+   ],
+   "rows": [
+    [
+     "Unlock",
+     "Finish the Memo task \"Travel Preparations\" (Elsasani hands you a Pink Toolbox). Doable from Day 2.",
+     "Confirmed (official + Game8 + GameWith)"
+    ],
+    [
+     "How to leave",
+     "Talk to Elsasani at your pier / Planet Station and pick the voyage option, choose companions, press Depart. You steer the Starboat across the Starsea and press Dock near an islet.",
+     "Confirmed"
+    ],
+    [
+     "Cost",
+     "1 Star Anchor per landing, including re-landing on an islet you already visited. No fuel or battery at launch.",
+     "Confirmed"
+    ],
+    [
+     "Star Anchor supply",
+     "Loomix Mart > Online Store > Daily Deals: 3 per day, 100 Footprints for the first, 200 each for the 2nd and 3rd. 2 free from Travel Preparations (so 5 landings on unlock day). You can buy more mid-trip from the travel port.",
+     "Confirmed (prices from GameWith, cap official)"
+    ],
+    [
+     "Carry cap",
+     "10 Star Anchors in the Backpack.",
+     "Confirmed (official)"
+    ],
+    [
+     "Landings per day",
+     "No separate landing limit - only the anchors you hold. 3 a day sustained, up to 10 in one go if you saved up.",
+     "Inferred from the caps"
+    ],
+    [
+     "Time limit",
+     "No voyage or islet timer is mentioned by any source. The trip ends when you choose Leave or try to dock with 0 anchors.",
+     "Not found - probably none"
+    ],
+    [
+     "Companions",
+     "Up to 2 Neighbors who live on your planet. Orders: Follow, Wait Here, Explore Freely, Gathering. Skills are Expert / Enthusiast / Poor at (never does it).",
+     "Confirmed"
+    ],
+    [
+     "Co-op",
+     "No source describes sailing with another player. Multiplayer is visiting planets (up to 7 visitors) and the Galactic Bazaar.",
+     "Not found - assume solo"
+    ],
+    [
+     "Islet reveal",
+     "Each zone has 12 islets; 8 show at first, the other 4 appear after landing on 8 different islets in that zone. Unvisited islets show as \"?\" until the first landing.",
+     "Confirmed"
+    ],
+    [
+     "Finding a type",
+     "The map icon shows the type: fish, bug, crab, stone (ore), sack (seeds), crop, puzzle. Select an islet on the Starsea Map (top-left) to see its stars, creatures and specialties; \"Warp Here\" jumps to zones you have visited.",
+     "Confirmed (Game8, GameWith)"
+    ],
+    [
+     "Tiers",
+     "Game data gives each islet arrival odds: usually Tier 1 55% / Tier 2 35% / Tier 3 10%. Puzzle islets are always Tier 1. Lobster Islet is 55/35/8/2 with a Tier 4. petitplanetwiki.net shows a \"1 Star - Daytime - Clear\" label, so a tier is probably a star-rated variant of the islet.",
+     "Odds from game data; what a tier changes is NOT documented"
+    ],
+    [
+     "Wandering Stars",
+     "14 per zone: 1 on each normal islet, 3 on the puzzle islet, 0 on encounter islets. Each turns into 30 Lucasprouts when you leave the islet.",
+     "Confirmed (GameWith, Game8). One French guide says they pay for boat upgrades - that is old beta info."
+    ],
+    [
+     "Chests",
+     "Every normal islet has a Common Travel Surprise Box: always Tree Sap, sometimes seeds or furniture tied to that islet. They refill at the daily reset. Puzzle islets can also hold a rare (Precious) box with better loot and Inspo Cards.",
+     "Confirmed"
+    ],
+    [
+     "Chest furniture by galaxy",
+     "Surprise boxes carry Grainharvester furniture in Hexia zones and Sunflower furniture (incl. Inspo Cards) in Taffeh zones.",
+     "GameWith only"
+    ],
+    [
+     "Building material crates",
+     "No source lists building-material crates on islets. Loose materials are ore, wood and Tree Sap only.",
+     "Not found"
+    ],
+    [
+     "Eco Health",
+     "Digging plants up with the Shovel lowers an islet's Eco Health: Thriving > Growing > Recovering > Depleted. At Depleted you cannot gather. Kept at Recovering or better, it resets when you re-land.",
+     "GameWith"
+    ],
+    [
+     "\"Gathered out\" cue",
+     "A companion says a line about the gathering limit when nothing is left - time to leave.",
+     "GameWith"
+    ],
+    [
+     "Footprint goals",
+     "\"Stable Star Anchor\": 5 landings = 300 Footprints + 2 Luca; 10 landings = 300 Footprints + 3 Luca. Repeat landings count.",
+     "GameWith"
+    ],
+    [
+     "Removed beta systems",
+     "Car / vehicle upgrades, Battery Pack, Lumia Booster and Lucadrops were cut before launch. Ignore older guides that mention them.",
+     "Confirmed"
+    ]
+   ]
+  },
+  {
+   "title": "Zones and how to open them",
+   "note": "No source ties any zone to a Luca Arbor level. Star Gates have no condition.",
+   "columns": [
+    "Zone",
+    "Galaxy",
+    "Islets",
+    "How to open",
+    "Neighbors met here"
+   ],
+   "rows": [
+    [
+     "Hexia Zone H83",
+     "Hexia",
+     "12 + 3 encounter islets",
+     "Starting zone for Hexia players. Taffeh players sail to the Star Gate (arch icon) in T31 marked \"To Hexia Zone H83\" - no requirement. After one visit you can warp there from the map.",
+     "Isaki, Dorjelang, Manna"
+    ],
+    [
+     "Taffeh Zone T31 (Taffeh Sector T31)",
+     "Taffeh",
+     "12 (base data has 11 with tier info plus Fence Islet) + 3 encounter islets",
+     "Starting zone for Taffeh players. Hexia players use the Star Gate in H83. Older beta notes also mention visiting a friend who lives in the other galaxy.",
+     "Msafiri, Harpeno, Tika"
+    ],
+    [
+     "Season of Snowfall - Hexia Zone H84",
+     "Hexia (seasonal)",
+     "12 + 3 encounter islets",
+     "Opens with Season of Snowfall (Dec 11 2026, 06:00 UTC+8). Reached by a Star Gate. The zone is said to stay after the season; the three seasonal Neighbor encounters do not. Season end date not found.",
+     "Medowlyn, Heyu, Rebella"
+    ],
+    [
+     "Norvan / Pashah zones",
+     "Norvan, Pashah",
+     "None released",
+     "Not in the game yet - only icons and unused map rows exist.",
+     "(Frostia, Medowlyn, Rebella come from Norvan; Nerina from Pashah)"
+    ]
+   ]
+  },
+  {
+   "title": "Galaxies and home planets",
+   "note": "You pick Hexia or Taffeh once at the start. Each start has about 50 species the other lacks (roughly half on the planet, half in its islet zone); 152-160 are shared. Terrain and grass colours can be changed later through Luca Arbor / Luca Fruits. No source describes owning a second home planet - the other galaxy is reached by Star Gate, friends' planets and Glenn's rotating stock.",
+   "columns": [
+    "Galaxy",
+    "Start?",
+    "Terrain / climate",
+    "First fruit",
+    "Starter crop",
+    "Starter flowers (1 of 3 at random)",
+    "Second Neighbor",
+    "Story outfit / furniture",
+    "Planet-only creatures (examples)"
+   ],
+   "rows": [
+    [
+     "Hexia",
+     "Yes",
+     "Verdant Plains, warm and humid; rivers, bamboo, rice paddies",
+     "Plum",
+     "Rice (the shop also sells Fir Seed and Hexian Flower Tree)",
+     "Lily, Daisy, Mooncycle Rose",
+     "Isaki",
+     "Lotus Leaf outfit / Nelumbra furniture (12 pieces)",
+     "Red-Line Torpedo Barb, Taimen, Kaluga, Mantis, Orchid Mantis, Aurora Swallowtail, Red Spiny Lobster"
+    ],
+    [
+     "Taffeh",
+     "Yes",
+     "Golden Savanna (also called Golden Prairies), hot and dry; sandstone cliffs, dragon blood trees, cornfields",
+     "Mango",
+     "CONFLICT: Pepper (GameWith: Pepper Seeds are sold only on Taffeh) vs Wheat (petitplanetwiki.net)",
+     "Sunflower, King Protea, Amaryllis",
+     "Msafiri",
+     "Sunseeker outfit / Baridi furniture (12 pieces)",
+     "Piranha, Arapaima, Oscar, Dung Beetle, Sunset Moth, Helena Morpho, Sally Lightfoot Crab"
+    ],
+    [
+     "Norvan",
+     "No",
+     "Not published",
+     "-",
+     "-",
+     "-",
+     "-",
+     "-",
+     "Home of Frostia, Medowlyn, Rebella. Not playable."
+    ],
+    [
+     "Pashah",
+     "No",
+     "Not published",
+     "-",
+     "-",
+     "-",
+     "-",
+     "-",
+     "Home of Nerina. Not playable."
+    ]
+   ]
+  },
+  {
+   "title": "Neighbor encounters and how to invite",
+   "note": "Steps: (1) land on the \"Encounter:\" islet and talk - you swap Starcove contacts (Bond 1). (2) Keep voyaging; the Neighbor turns up again on a random islet, which raises Bond to 2 and unlocks \"Invite to Visit\" in Starcove (daily invite cap). (3) Do their Memo request to reach Bond 3, ask them to move in, get the Building Kit from Mobai and place it. Sources disagree on whether Bond 2 or 3 is the \"invite\" level: Bond 2 = visit, Bond 3 = move in.",
+   "columns": [
+    "Neighbor",
+    "Encounter islet",
+    "Zone",
+    "Voyage skills",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Yunguo",
+     "None needed (story); Miracle Parade data links Duskshore Islet",
+     "Hexia H83",
+     "Harvesting Expert, Bug-Catching Enthusiast",
+     "First Neighbor for everyone."
+    ],
+    [
+     "Isaki",
+     "Insect Chorus Islet",
+     "Hexia H83",
+     "Bug-Catching Expert, Mining + Woodcutting Enthusiast, poor at Fishing",
+     "Story Neighbor #2 on Hexia. Taffeh players meet him here."
+    ],
+    [
+     "Dorjelang",
+     "Duskshore Islet (Game8)",
+     "Hexia H83",
+     "Woodcutting Expert, Beachcombing Expert (some lists say Enthusiast), Fishing Enthusiast, poor at Bug-Catching",
+     ""
+    ],
+    [
+     "Manna",
+     "Improv Reel Islet",
+     "Hexia H83",
+     "Mining Expert, Woodcutting Expert, Beachcombing Enthusiast",
+     ""
+    ],
+    [
+     "Msafiri",
+     "Treelodge Islet",
+     "Taffeh T31",
+     "Woodcutting Expert, Fishing Expert, Mining + Bug-Catching Enthusiast",
+     "Story Neighbor #2 on Taffeh. Hexia players meet him here."
+    ],
+    [
+     "Harpeno",
+     "Patrol Crossing Islet",
+     "Taffeh T31",
+     "Bug-Catching Expert, Beachcombing + Harvesting Enthusiast, poor at Fishing",
+     ""
+    ],
+    [
+     "Tika",
+     "Fruit-Laden Islet",
+     "Taffeh T31",
+     "Harvesting Expert, Beachcombing Expert, Fishing + Bug-Catching Enthusiast",
+     ""
+    ],
+    [
+     "Medowlyn",
+     "Cloudslumber Islet",
+     "Snowfall H84",
+     "Harvesting Expert, Woodcutting + Bug-Catching Enthusiast",
+     "Seasonal: meet twice and reach Bond 2 before Season of Snowfall ends."
+    ],
+    [
+     "Heyu",
+     "Home of Yesteryear Islet",
+     "Snowfall H84",
+     "Harvesting Expert, Mining + Woodcutting Enthusiast, poor at Fishing, Bug-Catching, Beachcombing",
+     "Seasonal, same deadline."
+    ],
+    [
+     "Rebella",
+     "Mineral Maze Islet",
+     "Snowfall H84",
+     "Mining Expert, Fishing + Beachcombing Enthusiast, poor at Harvesting",
+     "Seasonal, same deadline."
+    ],
+    [
+     "Frostia",
+     "Not found",
+     "-",
+     "Bug-Catching Expert, Fishing + Woodcutting Enthusiast, poor at Beachcombing",
+     "No encounter islet in any source."
+    ],
+    [
+     "Nerina",
+     "Not found",
+     "-",
+     "Fishing, Harvesting, Bug-Catching Enthusiast, poor at Mining",
+     "No encounter islet in any source."
+    ]
+   ]
+  },
+  {
+   "title": "Galactic Bazaar",
+   "columns": [
+    "Spot / activity",
+    "What you do",
+    "Reward / detail"
+   ],
+   "rows": [
+    [
+     "Getting there",
+     "First visit comes in the main Memo \"Planet Station\": give Elsasani 4 Broken Seashells + 4 Coral to finish the pier. After that, talk to Elsasani and choose the Bazaar. The Bazaar Station attendant sends you home or to another channel.",
+     "Multiplayer hub shared with other players"
+    ],
+    [
+     "Bazaar Guide",
+     "Top-right menu (F5 on PC): map, event times, Peel Palooza progress, daily Jelly cap. Unlocked by reading the notice board (Goodman).",
+     "Daily cap: 80 Bazaar Jelly from activities"
+    ],
+    [
+     "Bazaar Peel Palooza",
+     "Six one-time trials: play an Aleo game, trade at the kiosk, spin the Magic Wheel, chat with Naro at Cafe Untamed, sit down for a rest, play Riffe's Story Soup.",
+     "Bazaar Headwear Gift Box + Bazaar Help Sign"
+    ],
+    [
+     "Aleo's Stage - Pitch & Profit",
+     "12:00-19:00 daily. Hand in one item matching the day's theme, then talk it up (60 s solo, 90 s free talk) to move the price. Once per day.",
+     "Dough equal to the final price + Bazaar Jelly"
+    ],
+    [
+     "Aleo's Stage - Beat Boogie",
+     "19:00-12:00 daily. Rhythm/memory dance, Easy / Normal / Hard, up to 4 players (beta name: Decadanza Dance-A-Thon).",
+     "Bazaar Jelly, more with more players; Music Tiles once you hit the Jelly cap"
+    ],
+    [
+     "Hat-Trick Magic Wheel (Civilla)",
+     "Spend a Hat-Trick Magic Ticket, pick a number 1-6, result in 30 seconds. Closer to the gold number = better prize. 1 first, 2 second, 3 third prizes.",
+     "Gold: Bazaar Jelly Special drink (bump into players for Jelly). Silver: Shapeshifting Special. Also Music Tiles. Odds not published."
+    ],
+    [
+     "Prize Kiosk / Exchange Shop",
+     "Counter near the stage, three tabs, paid in Bazaar Jelly.",
+     "Handy Picks: Magic Ticket (free when you hold 0, 2 Jelly after) and 31 Reactions at 15-50 Jelly. Bazaar Style: Pointed Hat 1000, Top 1750, Shorts 1250, Socks 625, Boots 1600, Balloon Skirt 1000, Headwear Gift Box 30, 2 hairstyles 500 each, 2 eye styles 400 each, 4 instruments 60-120. Furniture: Amira Table 800, 11 Bazaar pieces 90-290, Note Railing 10 (limit 10)."
+    ],
+    [
+     "Daily Mingle",
+     "Small social tasks claimed in the Bazaar Guide.",
+     "Arrive at the Bazaar 10 Jelly; greet someone with a Reaction 5 Jelly (beta: cafe chat 8)"
+    ],
+    [
+     "Goodman's Interview",
+     "Goodman asks, or you volunteer; answer the topic in chat.",
+     "Bazaar Jelly"
+    ],
+    [
+     "Riffe's Story Circle (campfire)",
+     "Sit by the fire for Story Soup / Word Soup guessing games; stay seated to the end. Open chat area, up to 6 seats in the beta.",
+     "Chance of Bazaar Jelly"
+    ],
+    [
+     "Cafe Untamed (Naro)",
+     "Order or gift drinks (sweetness, temperature); a public room and a friends-only room; Mood Chairs for chatting.",
+     "Social; counts for Peel Palooza"
+    ],
+    [
+     "Almif (Alimuf) Card table",
+     "2-4 player match-the-colour-or-number card game; first to empty their hand wins.",
+     "After a few games a home card table appears in the kiosk"
+    ],
+    [
+     "River fishing",
+     "Fish the river beside the card table.",
+     "Jelly-covered fish give 6 Jelly each (beta wiki said 4)"
+    ],
+    [
+     "Music Corner",
+     "Play Maracas, Ukulele, Clarinet or Drums with others.",
+     "Beta wiki only - not confirmed at launch"
+    ],
+    [
+     "Other services",
+     "Crop Price Board (other planets' buy prices), Fella (Planet Station Sign, Trading Racks), Spell Salon by Nimue (hair and body dye), Help Hub / Bazaar Help Signs, Acquaintance code scan.",
+     "-"
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  "Buy all 3 Star Anchors every day even if you are not sailing; they bank up to 10.",
+  "The first anchor of the day is half price (100 Footprints); the next two are 200 each.",
+  "Each zone hides 4 islets until you have landed on 8 different ones, so visit new islets first.",
+  "Puzzle islets (Garden, Claypot, Snowy Boardwalk) are among the hidden four and give 3 Wandering Stars plus a rare chest.",
+  "Carry a Shovel, a net, 3 Maizeglow Potted Plants and one Dragon Fruit so no puzzle sends you home.",
+  "A carrot-shaped En Root sign means there is a puzzle; play its recording for the hint.",
+  "Chests refill at the daily reset, so a favourite islet is worth one landing a day for Tree Sap.",
+  "Wandering Stars are one-time pickups: 14 per zone, 30 Lucasprouts each.",
+  "Pick companions by the islet icon: Msafiri for fish, Isaki, Harpeno or Frostia for bugs, Manna or Rebella for ore, Tika or Dorjelang for shores.",
+  "A Neighbor marked \"Poor at\" never does that job at all.",
+  "Do not dig an islet down to Depleted Eco Health; keep it at Recovering or better and it resets.",
+  "Dig up trees, bushes and flowers you lack and replant them at home.",
+  "Encounter islets vanish when you leave, so gather everything first.",
+  "The other starting galaxy is open to everyone: sail through the Star Gate (arch icon), then warp there afterwards.",
+  "Meet Medowlyn, Heyu and Rebella twice before Season of Snowfall ends or you cannot move them in.",
+  "At the Bazaar, activity Jelly stops at 80 a day; the six Bazaar clothing pieces cost 7,225 Jelly in total, so plan for months.",
+  "Ignore guides that mention car batteries, Lucadrops or vehicle upgrades - those were removed before launch."
+ ],
+ "sources": [
+  "https://miracleparade.com/starsea",
+  "https://petitplanetdex.com/guides/starsea-exploration",
+  "https://game8.co/games/Petit-Planet/archives/639475",
+  "https://game8.co/games/Petit-Planet/archives/646139",
+  "https://game8.co/games/Petit-Planet/archives/646145",
+  "https://game8.co/games/Petit-Planet/archives/646147",
+  "https://game8.co/games/Petit-Planet/archives/645795",
+  "https://game8.co/games/Petit-Planet/archives/645891",
+  "https://game8.co/games/Petit-Planet/archives/646022",
+  "https://game8.co/games/Petit-Planet/archives/647882",
+  "https://gamewith.ai/petitplanet/en/articles/starsea-voyage-guide",
+  "https://gamewith.ai/petitplanet/en/articles/star-anchor-guide",
+  "https://gamewith.ai/petitplanet/en/articles/shooting-and-drifting-stars",
+  "https://gamewith.ai/petitplanet/en/articles/hexia-or-taffeh",
+  "https://gamewith.ai/petitplanet/en/articles/hexia-guide",
+  "https://gamewith.ai/petitplanet/en/articles/taffeh-guide",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-move-in-neighbors",
+  "https://gamewith.ai/petitplanet/en/articles/starcove-guide",
+  "https://gamewith.ai/petitplanet/en/articles/galactic-bazaar-guide",
+  "https://gamewith.ai/petitplanet/en/articles/bazaar-jelly",
+  "https://gamewith.ai/petitplanet/en/articles/multiplayer-guide",
+  "https://petitplanetwiki.net/starsea-map/",
+  "https://petitplanetwiki.net/starsea-voyage/",
+  "https://petitplanetwiki.net/galaxies/",
+  "https://petitplanetwiki.net/news/starsea-voyage-guide/",
+  "https://petitplanetwiki.org/starsea-voyage",
+  "https://petitplanetwiki.org/galaxies",
+  "https://petitplanetwiki.org/galactic-bazaar",
+  "https://petitplanetwiki.gg/galaxies/",
+  "https://petitplanetwiki.gg/starsea-voyage/",
+  "https://grindnstrat.com/petit-planet-starsea-voyage-guide/",
+  "https://www.gamingdeputy.com/france/petit-planet-garlic-garden-puzzle/",
+  "https://www.gamingdeputy.com/france/petit-planet-ilot-orchard-solution-enigme/",
+  "https://www.gamingdeputy.com/france/petit-planet-ilot-des-sentiers-guide/",
+  "https://www.gamingdeputy.com/france/petit-planet-snowmine-islet-guide/",
+  "https://www.gamingdeputy.com/france/petit-planet-voyage-mer-etoiles-ilots/",
+  "https://www.gamezebo.com/walkthroughs/petit-planet-starsea-voyages/"
+ ]
+}

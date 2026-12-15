@@ -1,0 +1,1018 @@
+{
+ "topic": "Codes, Events & Dailies",
+ "tables": [
+  {
+   "title": "Redemption codes",
+   "note": "Checked 2026-12-14. No code has expired yet; the first to go is 8BPTGJZNWM8Z on Dec 17. Each code works once per account. Partner-code item lists mostly come from fan trackers, not the partner posts. Statuses are as reported by trackers - none were redeemed by this research.",
+   "columns": [
+    "Code",
+    "Reward",
+    "Expires",
+    "Status",
+    "Source"
+   ],
+   "rows": [
+    [
+     "PTPL1204",
+     "Curio Sea Whistle x10",
+     "2027-01-03 10:00 UTC+8",
+     "Active (official, Nov 1 special program)",
+     "https://x.com/PetitPlanetGame/status/2116854563391344839"
+    ],
+    [
+     "PTPLCOZYGIFT",
+     "Curio Sea Whistle x5",
+     "2027-01-05 23:59 UTC+8",
+     "Active (official winter gift, posted Dec 11)",
+     "https://x.com/PetitPlanetGame/status/2131380983488266746"
+    ],
+    [
+     "8BPTGJZNWM8Z",
+     "Dough x50",
+     "2026-12-17 23:59 UTC+8",
+     "Active - expires soonest (official meteor shower post, Dec 11)",
+     "https://x.com/PetitPlanetGame/status/2131343238246085017"
+    ],
+    [
+     "CUPTPL1204",
+     "Quartz x1, Stone x10, Dough x100",
+     "2027-02-24 23:59 UTC+8",
+     "Active (official countdown post)",
+     "https://x.com/PetitPlanetGame/status/2126504562337173864"
+    ],
+    [
+     "EB6BZW2FK4YV",
+     "Sea Whistle x1, Lucasprout x60",
+     "2027-02-24 23:59 UTC+8",
+     "Active (official; trackers disagree on whether it came from the JP pre-launch broadcast or the Fly Me to Petit Planet post)",
+     "https://www.youtube.com/watch?v=0mBUSq_URXw"
+    ],
+    [
+     "PTPL1204MIRALA",
+     "Dough x100, Broken Wood x10",
+     "2027-02-24 23:59 UTC+8",
+     "Active (Miraculous partner code)",
+     "https://x.com/BeMiraculousLB/status/2128995218653377021"
+    ],
+    [
+     "PTPL1204WINX",
+     "Dough x100, Raw Timber x10",
+     "2027-02-24 23:59 UTC+8",
+     "Active (Winx Club partner code)",
+     "https://x.com/WinxClubonX/status/2128885874418983079"
+    ],
+    [
+     "PTPL1204SMURFS",
+     "Dough x100, Flamewood x10 (items from community trackers)",
+     "2027-02-24 (no time given in post)",
+     "Active (Smurfs partner code)",
+     "https://x.com/SmurfsMovie/status/2128768965606248461"
+    ],
+    [
+     "PTPL1204MUFFIN",
+     "Dough x100, Broken Wood x10 (items from community trackers)",
+     "2027-02-24 23:59 UTC+8",
+     "Active (Muffin Corner partner code)",
+     "https://x.com/MuffinCorner/status/2128674294838509685"
+    ],
+    [
+     "PTPL1204CHIITAN",
+     "Dough x100, Quartz x2 (items from community trackers)",
+     "Not stated",
+     "Active, expiry unknown (Chiitan partner code)",
+     "https://x.com/chiitan7407/status/2128685843099607274"
+    ],
+    [
+     "PTPL1204LOOPY",
+     "Dough x100 + Iron Ore (x2 per GameWith, x10 per petitplanetwiki.net - amount unconfirmed)",
+     "Not stated",
+     "Active, expiry unknown (Zanmang Loopy partner code)",
+     "https://petitplanetwiki.net/codes/"
+    ],
+    [
+     "PTPL1204COZY",
+     "Lucasprout x60",
+     "Not stated",
+     "Active, expiry unknown (creator promo code, no official post found)",
+     "https://gamewith.ai/petitplanet/en/articles/redemption-codes"
+    ],
+    [
+     "PTPL1204GA",
+     "Dough x100, Broken Wood x10, Stone x8",
+     "Not stated",
+     "Active, unofficial origin (community code, fan sites report it working)",
+     "https://gamewith.ai/petitplanet/en/articles/redemption-codes"
+    ],
+    [
+     "PTPL1204LIFESIM",
+     "Dough x100, Broken Wood x10, Stone x8",
+     "Not stated",
+     "Active, unofficial origin (community code, fan sites report it working)",
+     "https://gamewith.ai/petitplanet/en/articles/redemption-codes"
+    ],
+    [
+     "PTPL1204PLANET",
+     "Dough x100, Broken Seashell x10",
+     "Not stated",
+     "Active, unofficial origin (community code, fan sites report it working)",
+     "https://gamewith.ai/petitplanet/en/articles/redemption-codes"
+    ],
+    [
+     "PTPL1204LIFE3",
+     "Quartz x3",
+     "Not stated",
+     "Unconfirmed - listed by one fan wiki only (says it worked Dec 8)",
+     "https://petitplanetwiki.net/codes/"
+    ]
+   ]
+  },
+  {
+   "title": "How to redeem a code",
+   "columns": [
+    "Method",
+    "Steps",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "In game",
+     "Phone menu (top-left) > Settings (gear) > Account > Redemption Code > type the code",
+     "Reward arrives in the PuffPost Box (in-game mail); PuffPost must be unlocked first"
+    ],
+    [
+     "Official website",
+     "https://planet.hoyoverse.com/en-us/redeem > log in with HoYoverse account > pick server (nickname fills in) > enter code",
+     "You must have created a character and linked the HoYoverse account first; reward still comes by in-game mail"
+    ],
+    [
+     "Mail expiry",
+     "Open the PuffPost Box soon after redeeming",
+     "A fan wiki reports mailbox rewards expire 30 days after arrival (not confirmed officially)"
+    ],
+    [
+     "Typing rules",
+     "Capital letters and digits only, no spaces or dashes",
+     "A trailing space when pasting is the usual cause of an 'invalid' error"
+    ]
+   ]
+  },
+  {
+   "title": "Free rewards that need no code",
+   "columns": [
+    "Reward",
+    "How to get it",
+    "Window",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Curio Sea Whistle x10 (App Store No. 1 celebration)",
+     "Arrives by PuffPost once mail is unlocked",
+     "Claimable from 2026-12-04 18:00 UTC+8; account must be registered by 2027-01-05 23:59 UTC+8",
+     "https://x.com/PetitPlanetGame/status/2128406388548292750"
+    ],
+    [
+     "Curio Sea Whistle x10 (Seven Cups of Tea Beneath the Boughs)",
+     "7 login days in the Event Center (unlock via Miracle Parade Station memo). Per-day split reported as 1/2/1/1/1/1/3",
+     "From 2026-12-04; no end date - closes the day after all 7 are claimed; check-in rolls over at 06:00 server time",
+     "https://planet.hoyoverse.com/en-us/news?detail=167612"
+    ],
+    [
+     "Sea Whistle x10 (Planet Growth Rewards)",
+     "Luca Arbor milestones: x1 at Lv 2, 7, 10, 15 and x2 at Lv 20, 25, 30 (per-level split from a fan wiki)",
+     "From 2026-12-04; no end date",
+     "https://planet.hoyoverse.com/en-us/news?detail=167611"
+    ],
+    [
+     "Pre-registration bundle (A Letter to Planet Tenders)",
+     "Event Center: Sproutling Outfit, Bazaar Jelly x100, Bestie Star-Light, Red Star Firework x2, Sweet Special x2, Blissful Floral & Fruit Tea x2",
+     "2026-12-04 to 2027-01-03 05:59 UTC+8 (unclaimed items go to PuffPost afterwards)",
+     "https://www.hoyolab.com/article/47653349"
+    ],
+    [
+     "HoYoLAB daily Check In",
+     "Check in daily on the Petit Planet HoYoLAB channel for Lucasprouts and Dough; new players get 50 extra Lucasprouts over the first 3 check-ins",
+     "From 2026-12-04, no end stated; no make-up check-ins in December (expected January)",
+     "https://www.hoyolab.com/article/47654261"
+    ],
+    [
+     "Archiboo Top Choice Pack (Besties, Made to Match!)",
+     "Web event: form a team of 3 pre-registered players",
+     "2026-12-04 to 2026-12-25 10:00 UTC+8",
+     "https://petitplanetwiki.net/events/"
+    ],
+    [
+     "Launch a Planet rewards (Lucasprouts etc.)",
+     "Only for accounts that joined the November web event; create a character on the same account",
+     "Character deadline 2026-12-30 23:59 UTC+8",
+     "https://planet.hoyoverse.com/en-us/home?detail=167105"
+    ]
+   ]
+  },
+  {
+   "title": "Events and campaigns (current and upcoming)",
+   "note": "Dates without clock times come from the official two-part Season of Snowfall calendar image, which only prints dates (UTC+8) and says schedules may change.",
+   "columns": [
+    "Event",
+    "Type",
+    "Start",
+    "End",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Season of Snowfall: A Leisurely Winter Day",
+     "In-game season",
+     "2026-12-11 06:00 UTC+8",
+     "2027-02-22 05:59 UTC+8",
+     "First season: limited Starsea zone, 3 limited Neighbors, 48 seasonal creatures, Keepsake tracks, 6-volume story"
+    ],
+    [
+     "Season story Volume 1",
+     "In-game story",
+     "2026-12-16 06:00 UTC+8",
+     "2027-02-22 05:59 UTC+8",
+     "Volumes 2-6 unlock later; dates announced in game"
+    ],
+    [
+     "Jingle! It's Starry Surprise Day!",
+     "Festival",
+     "2026-12-16 (UTC+8, no time given)",
+     "2026-12-28 (UTC+8)",
+     "Winter holiday festival on the official calendar; details not yet published"
+    ],
+    [
+     "New Year Fireworks",
+     "Festival",
+     "2026-12-31 (UTC+8)",
+     "2027-01-04 (UTC+8)",
+     "Listed on official calendar, no details yet"
+    ],
+    [
+     "Cozy Winter Check-Ins",
+     "Check-in event",
+     "2027-01-18 (UTC+8)",
+     "2027-02-22 (UTC+8)",
+     "Listed on official calendar Part II, rewards not yet published"
+    ],
+    [
+     "Spring Revel: Woolsome Reunion",
+     "Festival",
+     "2027-01-25 (UTC+8)",
+     "2027-02-22 (UTC+8)",
+     "Lunar New Year style festival with three featured events"
+    ],
+    [
+     "Fireworks Ring Out the Old",
+     "Spring Revel featured event",
+     "2027-02-05 (UTC+8)",
+     "2027-02-05 (UTC+8)",
+     "One-day event"
+    ],
+    [
+     "Traditions Come to Life",
+     "Spring Revel featured event",
+     "2027-02-06 (UTC+8)",
+     "2027-02-15 (UTC+8)",
+     "Details not yet published"
+    ],
+    [
+     "Gravity Day: A Starlit Encounter",
+     "Festival",
+     "2027-02-14 (UTC+8)",
+     "2027-02-17 (UTC+8)",
+     "Details not yet published"
+    ],
+    [
+     "Lanterns Light Up the Night",
+     "Spring Revel featured event",
+     "2027-02-18 (UTC+8)",
+     "2027-02-22 (UTC+8)",
+     "Details not yet published"
+    ],
+    [
+     "Twitch Drops",
+     "Stream rewards",
+     "2026-12-11 16:00 UTC+8",
+     "2027-01-06 23:59 UTC+8",
+     "Link Twitch + game account, watch Petit Planet category streams"
+    ],
+    [
+     "Discord Quest",
+     "Discord reward",
+     "Launch period (exact start not found)",
+     "2026-12-31 (time not confirmed)",
+     "Reward is Discord Orbs or an Avatar Decoration; exact task not confirmed - check Discord > Quests"
+    ],
+    [
+     "Meteor shower interaction post",
+     "Social / code",
+     "2026-12-11",
+     "2026-12-17 23:59 UTC+8",
+     "Source of code 8BPTGJZNWM8Z (Dough x50)"
+    ],
+    [
+     "Seasonal Creation Event S1 (Themed Creation Challenge + Creator Incentive Program)",
+     "Web / creator contest",
+     "2026-12-04",
+     "2027-01-31 23:59 UTC+8",
+     "Winter planet builds or fan art; judging Feb 1-21, results Feb 22 - Mar 1 2027; cash + Lucasprout prizes"
+    ],
+    [
+     "#StarSEAgnalArrival giveaway",
+     "X giveaway",
+     "2026-11-28",
+     "2026-12-15 23:59 UTC+8",
+     "Follow + quote-repost; 100 x USD 50 gift cards"
+    ],
+    [
+     "#StarseaPuffPostBox prize draw",
+     "X giveaway",
+     "Entry step closed 2026-12-03",
+     "2026-12-20 23:59 UTC+8",
+     "60 winners (phone, headphones, gift cards)"
+    ],
+    [
+     "Petit Planet Is Now Live! repost draw",
+     "X giveaway",
+     "2026-12-04 09:00 UTC+8",
+     "2026-12-20 23:59 UTC+8",
+     "Follow + repost launch post; 100 x USD 50 gift cards"
+    ],
+    [
+     "Fly Me to Petit Planet",
+     "X campaign",
+     "2026-12-04 10:00 UTC+8",
+     "Not announced",
+     "Share a 3-item packing list; 10 camera prizes. Guest characters are social-only, not in game"
+    ]
+   ]
+  },
+  {
+   "title": "Season of Snowfall - how it works",
+   "columns": [
+    "Topic",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Unlock",
+     "Finish the First Starsea Voyage memo (possible on play day 2). The season story and Snowspring Planet also need the Pier built (Planet Station Sign task)"
+    ],
+    [
+     "Limited area",
+     "Starsea zone Hexia H84: 12 limited Islets and 14 Wandering Stars. GameWith says the Islets stay available after the season (not confirmed officially)"
+    ],
+    [
+     "Limited Neighbors",
+     "Heyu, Medowlyn, Rebella - met at random on Islets during the season"
+    ],
+    [
+     "Invite rule (missable)",
+     "For EACH one you want: have 2 Starsea encounters with them AND reach Bond Lv 2+ before 2027-02-22 05:59 UTC+8. Miss it and they cannot be invited afterwards"
+    ],
+    [
+     "Snowspring Archiboo",
+     "Seasonal currency earned by completing Daily Footprints each day; +1 per day with any Travel Pass"
+    ],
+    [
+     "Neighbor Keepsakes",
+     "One exchange lane per Neighbor: limited outfits (Lumenite, Winter Banquet, Cloudborne Crane sets), themed furniture, Reactions (Rawr, Brush Hair, Crane Stance), Luca Fruit. Pass holders can exchange up to level 12 per lane"
+    ],
+    [
+     "Wonder Keepsakes (pass only)",
+     "Luca Fruit: Snowspring Waters, Frostwaltz Wand, Snowlit Plum Hot Spring - one each; need a finished Keepsake lane plus story progress"
+    ],
+    [
+     "Bond gifts",
+     "Each seasonal Neighbor gives an 8-piece furniture series + Inspo Cards: Heyu = Winter Plum, Rebella = Icy Fluorite, Medowlyn = Cuddly Nook"
+    ],
+    [
+     "Seasonal Omnidex",
+     "48 seasonal creatures; progress pays Omni-Vouchers, full set pays the Omni-Tome furniture and (if done in season) the Snow-Defying Explorer title"
+    ],
+    [
+     "When it ends",
+     "Keepsake exchange closes; leftover Snowspring Archiboos turn into Footprints; ungifted companion passes turn into Starberries"
+    ]
+   ]
+  },
+  {
+   "title": "Travel Pass (Season of Snowfall)",
+   "note": "On sale 2026-12-11 06:00 to 2027-02-22 02:59 UTC+8 (3 hours before season end); active until 2027-02-22 05:59 UTC+8. Bought in the Curio Emporium or the season panel. Can upgrade Travel to Wonder any time during the sale. Ungifted companion passes convert to 400 Starberries (700 for Wonder) at season end. Starberry prices come from a top-up reseller's guide and were not confirmed on an official page.",
+   "columns": [
+    "Pass",
+    "Price",
+    "Benefits"
+   ],
+   "rows": [
+    [
+     "Free track (no pass)",
+     "Free",
+     "Snowspring Archiboos from Daily Footprints; base Keepsake lanes for the 3 seasonal Neighbors"
+    ],
+    [
+     "Travel Pass - Solo",
+     "680 Starberries (third-party figure, unconfirmed)",
+     "+1 Snowspring Archiboo per day, extra pass-only Keepsakes (to lane level 12, incl. Dough and Sea Whistles), unlocks Wonder Keepsakes"
+    ],
+    [
+     "Travel Pass - Duo",
+     "1,080 Starberries (unconfirmed)",
+     "Same, plus a companion pass to gift to a friend (returns to you if not accepted in 24 h)"
+    ],
+    [
+     "Wonder Travel Pass - Solo",
+     "980 Starberries (unconfirmed)",
+     "All Travel Pass benefits + Lucasprout x300, Snowspring Archiboo x30 and the Merry Idler title immediately"
+    ],
+    [
+     "Wonder Travel Pass - Duo",
+     "1,680 Starberries (unconfirmed)",
+     "Same, plus a Wonder companion pass to gift"
+    ]
+   ]
+  },
+  {
+   "title": "Twitch Drops (2026-12-11 16:00 to 2027-01-06 23:59 UTC+8)",
+   "note": "Link accounts first at https://hoyo.link/n6UKWGGRO, then watch any stream in the Petit Planet Twitch category.",
+   "columns": [
+    "Total watch time",
+    "Reward"
+   ],
+   "rows": [
+    [
+     "15 minutes",
+     "Broken Wood x5"
+    ],
+    [
+     "30 minutes",
+     "Raw Timber x2"
+    ],
+    [
+     "45 minutes",
+     "Broken Seashell x3"
+    ],
+    [
+     "60 minutes",
+     "Iron Ore x2"
+    ],
+    [
+     "120 minutes",
+     "Lucasprout x20"
+    ]
+   ]
+  },
+  {
+   "title": "Starsea Call banners",
+   "note": "Starsea Call unlocks after the Miracle Parade Station story memo. Only outfits and furniture are in the pools - Neighbors are never sold. Each banner counts its guarantee separately.",
+   "columns": [
+    "Banner",
+    "Type",
+    "Start",
+    "End",
+    "Currency",
+    "Guarantee within 10 calls"
+   ],
+   "rows": [
+    [
+     "Astral Dreamseeker",
+     "New Curios outfit (direct drop)",
+     "2026-12-04 09:00 UTC+8",
+     "2027-01-13 05:59 server time",
+     "Curio Sea Whistle",
+     "One piece of the featured set (base 7%, 13.57% incl. guarantee)"
+    ],
+    [
+     "Galactic Dreamseeker",
+     "New Curios outfit (direct drop)",
+     "2026-12-04 09:00 UTC+8",
+     "2027-01-13 05:59 server time",
+     "Curio Sea Whistle",
+     "One piece of the featured set (base 7%)"
+    ],
+    [
+     "Floradise",
+     "New Curios furniture (direct drop)",
+     "2026-12-04 09:00 UTC+8",
+     "2027-02-24 05:29 UTC+8",
+     "Curio Sea Whistle",
+     "A seasonal Miracle or Stellar furniture piece (Miracle 1.4%, Stellar 5.6% base)"
+    ],
+    [
+     "Cloud Waltz / Unfallen Rain (Seasonal Picks: First Sprouts, Changing Skies)",
+     "Seasonal Picks outfits (material exchange)",
+     "2026-12-04 09:00 UTC+8",
+     "2027-01-05 05:59 server time",
+     "Sea Whistle",
+     "Yarn x20-24 (x100 at 2%, x20-24 at 8%, x5-8 at 90%)"
+    ],
+    [
+     "Sprouting Star",
+     "Seasonal Picks furniture (material exchange)",
+     "2026-12-04 09:00 UTC+8",
+     "2027-01-05 05:59 server time",
+     "Sea Whistle",
+     "Block x20-24 (same odds as Yarn)"
+    ],
+    [
+     "Wildbloom Promenade / Wildbloom Saunter",
+     "New outfits (upcoming)",
+     "2027-01-13 (UTC+8)",
+     "2027-02-24 (UTC+8)",
+     "Not announced",
+     "Not announced"
+    ],
+    [
+     "Everbliss / Everjoy",
+     "New outfits (upcoming, Spring Revel)",
+     "2027-01-25 (UTC+8)",
+     "2027-02-22 (UTC+8)",
+     "Not announced",
+     "Not announced"
+    ],
+    [
+     "Everfortune",
+     "New furniture set (upcoming, Spring Revel)",
+     "2027-01-25 (UTC+8)",
+     "2027-02-22 (UTC+8)",
+     "Not announced",
+     "Not announced"
+    ]
+   ]
+  },
+  {
+   "title": "Starsea Call costs and exchange rules",
+   "columns": [
+    "Rule",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Cost per call",
+     "1 Curio Sea Whistle = 80 Lucasprouts (or 80 Starberries); 1 Sea Whistle = 60 Lucasprouts (or 60 Starberries)"
+    ],
+    [
+     "Discount bundles",
+     "5 Curio Sea Whistles for 200 Starberries (50% off, 1 purchase) and for 280 Starberries (30% off, 2 purchases); the limit is shared across all three Curio banners"
+    ],
+    [
+     "Duplicates (Curio banners)",
+     "Auto-convert to Curio Cloth (outfits) or Curio Block (furniture): 20 for the top pieces down to 1-2 for the commonest"
+    ],
+    [
+     "Buying missing pieces",
+     "Top-rarity outfit piece costs 220 Curio Cloth; top-rarity furniture costs 70 Curio Blocks"
+    ],
+    [
+     "Seasonal Picks",
+     "Calls give Yarn or Blocks, which you spend in the exchange shop on the exact piece you want"
+    ],
+    [
+     "Carry-over",
+     "Curio Cloth, Curio Block, Yarn and Block never expire and work in later seasons; but a banner's own items cannot be pulled or exchanged after it ends"
+    ],
+    [
+     "Set bonus",
+     "Collecting a full Dreamseeker set unlocks its Enchantment effect, usable even when mixing pieces"
+    ],
+    [
+     "Starberry packs",
+     "60 / 300 / 980 / 1,980 / 3,280 / 6,480 Starberries; the first purchase of each size is doubled. First top-up of any size gives the Puffy Mushroom outfit"
+    ],
+    [
+     "Planet Nurturing Pass (monthly)",
+     "Starberry x180 at purchase + Lucasprout x40 per day for 30 days; unclaimed days are kept for only 3 days. Real-money price not confirmed here"
+    ]
+   ]
+  },
+  {
+   "title": "Daily reset by server",
+   "note": "'Wait until the next day' always means the next 06:00 reset, not 24 hours. No server transfer exists and data is separate per server. Limited-time windows written as 'server time' end at that hour on your own server's clock.",
+   "columns": [
+    "Server",
+    "Reset (server time)",
+    "Approx. UTC",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Asia",
+     "06:00 (UTC+8)",
+     "22:00 UTC previous day",
+     "Event times in official posts are written in UTC+8"
+    ],
+    [
+     "TW, HK, MO",
+     "06:00 (UTC+8)",
+     "22:00 UTC previous day",
+     "Same clock as Asia"
+    ],
+    [
+     "America",
+     "06:00 (UTC-5, i.e. 06:00 EST / 03:00 PST)",
+     "11:00 UTC",
+     "Offset per a fan guide and HoYoverse's usual convention - verify on the in-game clock"
+    ],
+    [
+     "Europe",
+     "06:00 (UTC+1) - unconfirmed",
+     "05:00 UTC - unconfirmed",
+     "One guide lists it as 06:00 GMT / 07:00 CET instead (06:00 UTC); check in game"
+    ]
+   ]
+  },
+  {
+   "title": "Daily checklist",
+   "note": "Mostly from GameWith's daily guide plus a Brazilian reset guide; numeric caps marked 'not found' were not published by the sources.",
+   "columns": [
+    "Task",
+    "Limit / rule",
+    "Resets"
+   ],
+   "rows": [
+    [
+     "Seven Cups of Tea check-in",
+     "1 claim per day until 7 days are done",
+     "06:00 server"
+    ],
+    [
+     "HoYoLAB web check-in",
+     "1 per day (outside the game)",
+     "Daily (HoYoLAB clock, UTC+8)"
+    ],
+    [
+     "Daily Footprints",
+     "Fill the gauge via 5 categories (Life, Neighbors, Special Events, Social, Planet Building); lap rewards drop 400 > 200 > 100 > 20 Footprints",
+     "06:00 server"
+    ],
+    [
+     "Snowspring Archiboo (season)",
+     "Comes from completing Daily Footprints; +1 with a Travel Pass; Archiboo stops appearing once it 'rests' for the day",
+     "06:00 server"
+    ],
+    [
+     "Chat with each Neighbor",
+     "First chat of the day raises Bond",
+     "06:00 server"
+    ],
+    [
+     "Gift each Neighbor",
+     "1 gift per Neighbor per day",
+     "06:00 server"
+    ],
+    [
+     "Star Anchors (Loomix Mart)",
+     "Buy up to 3 per day, hold up to 10; 1 is used per Islet landing on a Starsea Voyage",
+     "06:00 server"
+    ],
+    [
+     "Loomix Mart Daily Deals / Daily Styles",
+     "Limited stock, bought with Footprints",
+     "06:00 server"
+    ],
+    [
+     "Glenn's Goods",
+     "New stock daily; crop seed purchase limits refill",
+     "06:00 server"
+    ],
+    [
+     "Trees, rocks, flowers, wild grass",
+     "Wood/stone nodes and plants on your planet regrow",
+     "06:00 server"
+    ],
+    [
+     "Drifting Stars on the beach; Dirt Mounds (Luca Arbor Lv 9+)",
+     "Walk the shore daily; dig mounds for Meteorite Ore",
+     "06:00 server"
+    ],
+    [
+     "Water crops and flowers",
+     "Daily watering drives growth, giant/mutated crops and flower spreading; crops tick at reset",
+     "06:00 server"
+    ],
+    [
+     "StarDash deliveries",
+     "Daily order cap (rises with Delivery Skill); the order board refreshes about hourly",
+     "Cap at 06:00; board hourly"
+    ],
+    [
+     "Greenmarket crop sales",
+     "Buy prices update twice a day; featured crops rotate every few days",
+     "12:00 and 20:00 server"
+    ],
+    [
+     "Bazaar Jelly",
+     "Daily cap of 80, shared across Galactic Bazaar activities (Daily Mingle tasks etc.)",
+     "06:00 server"
+    ],
+    [
+     "Pitch & Profit (Aleo's Stage)",
+     "Open 12:00-19:00; Dough reward once per day; theme changes daily",
+     "Daily"
+    ],
+    [
+     "Beat Boogie (Aleo's Stage)",
+     "Open 19:00 until 12:00 next day",
+     "Time-of-day"
+    ],
+    [
+     "Dorjelang Hat Gift Box",
+     "1 per day (Bond Lv 2)",
+     "06:00 server"
+    ],
+    [
+     "Starcove Neighbor invites",
+     "Daily cap on invitations (number not found)",
+     "06:00 server"
+    ],
+    [
+     "Cooking Proficiency",
+     "Daily cap on proficiency gained (number not found)",
+     "06:00 server"
+    ],
+    [
+     "Trading Rack",
+     "One item type per slot per day; visitors have a daily purchase cap",
+     "06:00 server"
+    ],
+    [
+     "Star Popularity",
+     "Some social actions have a daily record cap",
+     "06:00 server"
+    ],
+    [
+     "Fish, insects, shore-dwellers",
+     "No daily limit - they keep respawning regardless of reset",
+     "Not tied to reset"
+    ],
+    [
+     "Planet Nurturing Pass (if owned)",
+     "Claim Lucasprout x40; backlog kept 3 days only",
+     "Daily"
+    ]
+   ]
+  },
+  {
+   "title": "Weekly and multi-day cycles",
+   "columns": [
+    "Item",
+    "Cycle",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Weekly task reset",
+     "No weekly task system or weekly reset day was found in any source",
+     "Not found / unconfirmed"
+    ],
+    [
+     "Weather forecast",
+     "Weather Clock shows today's hourly forecast plus the week ahead",
+     "Fan guide"
+    ],
+    [
+     "Greenmarket featured crops",
+     "3 featured crops rotate every few days (a fan calendar shows roughly 5-7 day windows)",
+     "Exact length unconfirmed"
+    ],
+    [
+     "Season story volumes",
+     "6 volumes released gradually from 2026-12-16; later dates shown in game",
+     "Official"
+    ],
+    [
+     "Season length",
+     "About 10.5 weeks (Dec 11 - Feb 22)",
+     "Official"
+    ]
+   ]
+  },
+  {
+   "title": "In-game clock, seasons and weather",
+   "columns": [
+    "Topic",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Clock",
+     "Game time is real time on your server's clock (1:1). It cannot be skipped or changed by device clock"
+    ],
+    [
+     "Day rollover",
+     "06:00 server time; crops and 'next day' timers advance then"
+    ],
+    [
+     "Day vs night for creatures",
+     "Creatures use three tags: All Day, Daytime, Nighttime. A fan database reports Daytime as 06:00-18:00 server time and Nighttime as the rest (player-reported, not official)"
+    ],
+    [
+     "Weather Clock (Sunlight tab)",
+     "Lets you move sunrise (05:00 or later) and sunset (23:00 or earlier); day and night must each be 6-18 h; applies next day. Cosmetic only - it does NOT change which creatures spawn"
+    ],
+    [
+     "Weather",
+     "Unlocks at Luca Arbor Lv 5; types include rain and snow; changes with the reset. Creature tags are Any Weather, Rainy, Snowy. Players cannot pick the weather (as far as known)"
+    ],
+    [
+     "Snow days",
+     "Snowballs appear (roll two together for a snowman) and Snow Crystals can be collected for winter furniture; some fish (e.g. Chum Salmon, Pond Smelt) need Winter + Snowy"
+    ],
+    [
+     "Seasons",
+     "Real-calendar seasons shared by everyone. Current: Winter. A fan calendar built from game data lists Winter 2026-12-04 to 2027-02-25, Spring to 2027-05-31, Summer to 2027-09-01, Autumn to 2027-11-26 (unconfirmed)"
+    ],
+    [
+     "Seasonal creatures",
+     "Per the same fan calendar: 56 species tagged winter, 72 spring, 47 summer; everything else is year-round. GameWith lists 204 creatures in total"
+    ],
+    [
+     "Timed activities",
+     "Pitch & Profit 12:00-19:00, Beat Boogie 19:00-12:00, Greenmarket prices 12:00 and 20:00, StarDash board hourly (all server time)"
+    ]
+   ]
+  },
+  {
+   "title": "Roadmap, platforms and servers",
+   "columns": [
+    "Item",
+    "Status",
+    "Details"
+   ],
+   "rows": [
+    [
+     "PC / iOS / Android launch",
+     "Released",
+     "2026-12-04 09:00 UTC+8. PC via HoYoPlay and Epic Games Store; Android build also runs on HarmonyOS"
+    ],
+    [
+     "Nintendo Switch 2",
+     "Announced",
+     "2027, no exact date. Whether saves carry over from PC/mobile is not announced"
+    ],
+    [
+     "PlayStation / Xbox / Steam / macOS",
+     "Not announced",
+     "No official word"
+    ],
+    [
+     "Controller support",
+     "Planned",
+     "Not in the launch version on any platform; HoYoverse says it is planned for a future version (no date)"
+    ],
+    [
+     "Servers",
+     "4 regions",
+     "America, Asia, Europe, and TW/HK/MO. Separate data per server, no transfers"
+    ],
+    [
+     "Cross-save",
+     "Yes (PC and mobile) - per fan/press guides",
+     "Same HoYoverse account on the same server shares progress between PC, iOS and Android"
+    ],
+    [
+     "Cross-play",
+     "Yes, same server only - per fan/press guides",
+     "Multiplayer and visits work across PC and mobile but only with players on your server"
+    ],
+    [
+     "Next Starsea Call sets",
+     "Scheduled",
+     "Wildbloom outfits 2027-01-13; Everbliss/Everjoy outfits and Everfortune furniture 2027-01-25"
+    ],
+    [
+     "Spring Revel: Woolsome Reunion",
+     "Scheduled",
+     "2027-01-25 to 2027-02-22 (UTC+8)"
+    ],
+    [
+     "Season 2 / next version",
+     "Not announced",
+     "Season of Snowfall ends 2027-02-22 05:59 UTC+8 and Floradise ends 2027-02-24, so a new season around 2027-02-24/25 is a guess, not confirmed"
+    ],
+    [
+     "HoYoLAB make-up check-ins",
+     "Expected",
+     "January 2027 per the check-in announcement"
+    ]
+   ]
+  },
+  {
+   "title": "Patch notes so far (hotfixes, 2026-12-04 to 2026-12-14)",
+   "note": "All from HoYoverse's rolling 'Known Issues & Optimizations' post. No numbered version update (1.1 etc.) has been released or announced yet.",
+   "columns": [
+    "Date",
+    "Summary"
+   ],
+   "rows": [
+    [
+     "2026-12-04",
+     "Launch day fixes: fishing not working in some cases, nickname changes failing, some features not enabling"
+    ],
+    [
+     "2026-12-05",
+     "Fixed Omni-Gallery display, Greenmarket price text, Omnidex search, Pitch & Profit entry, photo-taking, stuck movement, birthday memo reminder; adjusted birthday cake item time limits"
+    ],
+    [
+     "2026-12-06",
+     "Fixed MiniCorner filter, furniture load values, being locked out of your home, Orchard and Fence Islet puzzles, weather system glitches, Bazaar Traveler interactions; clearer Neighbor Relations task"
+    ],
+    [
+     "2026-12-07",
+     "Fixed missing Building Kit from 'Set Up a Bigger Shop' and Harpeno's Birthday Party not progressing/ending; camera, furniture display and item-use fixes"
+    ],
+    [
+     "2026-12-08",
+     "Large batch: hair-dye/eye colour display, Riffe bonfire jelly rewards, paint roller, tool wheel losing tools, backpack not opening, mobile custom controls, PC controller-plugged input bug, fishing stutter, house entry, meals with Neighbors"
+    ],
+    [
+     "2026-12-09",
+     "Fixed crops not plantable, photos not saving, Best Friend Ceremony photo step, Beat Boogie scoring, Msafiri's house vanishing (re-place via Planetmaker > Facilities), wrong Bond/rewards, daily creature refresh count, multiplayer gathering permissions; tuned creature spawns after Luca Arbor growth"
+    ],
+    [
+     "2026-12-10",
+     "Fixed insects uncatchable, off-season fish being catchable, fishing blocked, tools unusable in some areas, Best Friends process sticking, Glenn's shop purchase limits, Drifting Star footprint progress; better tracking for Manna's memos"
+    ],
+    [
+     "2026-12-11",
+     "Fixed fixed facilities being movable in Planetmaker and Unfallen Rain Eyes pupils in Best Friend Ceremony photos (Season of Snowfall went live the same day)"
+    ],
+    [
+     "2026-12-12 / 13",
+     "No entries in the official known-issues post"
+    ],
+    [
+     "2026-12-14",
+     "Fixed login failure on certain devices and abnormal Heyu behaviour"
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  "Redeem 8BPTGJZNWM8Z first - it dies on Dec 17 at 23:59 UTC+8, weeks before any other code.",
+  "Three separate sources each give 10 Curio Sea Whistles (code PTPL1204, the 7-day tea check-in, the App Store celebration mail) - do all three for 30, plus 5 more from PTPLCOZYGIFT.",
+  "Curio Sea Whistles and plain Sea Whistles are different currencies for different banner lines; don't add them together when planning calls.",
+  "Every banner guarantees something within 10 calls, so spend in blocks of 10 on one banner rather than spreading single calls around.",
+  "To keep Heyu, Medowlyn or Rebella you need two Starsea meetings AND Bond Lv 2 with each before Feb 22 05:59 UTC+8 - the one truly missable thing this season.",
+  "Finish Daily Footprints every day during the season; it is the only free source of Snowspring Archiboos, and leftovers only convert to ordinary Footprints.",
+  "Travel Pass sales stop 3 hours before the season ends (Feb 22 02:59 UTC+8), and you can upgrade to Wonder later, so there is no need to buy the big one up front.",
+  "Buy 3 Star Anchors every day even if you do not sail - they stack to 10 and each Islet landing costs one.",
+  "'Wait a day' means 'wait for 06:00 server time', so planting or starting an upgrade just before reset finishes almost immediately.",
+  "Sell crops after checking the 12:00 and 20:00 Greenmarket price updates, and sell featured crops before their window rotates out.",
+  "Changing sunrise/sunset on the Weather Clock is cosmetic; night-only creatures still need real server night.",
+  "Fish, bugs and shore-dwellers are not on the daily reset - farm them freely, but check the weekly forecast for rain or snow species.",
+  "Open PuffPost soon after redeeming codes; mail reportedly expires sooner than the codes do.",
+  "Pick your server carefully: there are no transfers, and friends on another server cannot visit you.",
+  "Event calendar entries after December list dates only and can change - recheck in-game notices before relying on them."
+ ],
+ "sources": [
+  "https://petitplanethub.com/llms.txt",
+  "https://petitplanethub.com/codes",
+  "https://petitplanethub.com/news",
+  "https://petitplanetwiki.net/codes/",
+  "https://petitplanetwiki.net/events/",
+  "https://petitplanetwiki.net/starsea-call/",
+  "https://petitplanetwiki.gg/codes/",
+  "https://gamewith.ai/petitplanet/en/articles/redemption-codes",
+  "https://gamewith.ai/petitplanet/en/articles/season-of-snowfall",
+  "https://gamewith.ai/petitplanet/en/articles/starsea-call-guide",
+  "https://gamewith.ai/petitplanet/en/articles/daily-tasks",
+  "https://gamewith.ai/petitplanet/en/articles/daily-footprints",
+  "https://gamewith.ai/petitplanet/en/articles/servers",
+  "https://gamewith.ai/petitplanet/en/articles/can-you-change-time",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-change-weather",
+  "https://gamewith.ai/petitplanet/en/articles/in-game-purchases",
+  "https://gamewith.ai/petitplanet/en/articles/planet-nurturing-pass",
+  "https://gamewith.ai/petitplanet/en/articles/switch-2-version",
+  "https://gamewith.ai/petitplanet/en/articles/platforms-and-system-requirements",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-get-archiboo",
+  "https://gamewith.ai/petitplanet/en/creatures",
+  "https://www.hoyolab.com/article/47663555",
+  "https://www.hoyolab.com/article/47753609",
+  "https://www.hoyolab.com/article/47743405",
+  "https://www.hoyolab.com/article/47743406",
+  "https://www.hoyolab.com/article/47757005",
+  "https://www.hoyolab.com/article/47654261",
+  "https://www.hoyolab.com/article/47653349",
+  "https://dotgg.gg/petit-planet/season-of-snowfall-travel-pass-release-details",
+  "https://dotgg.gg/petit-planet/petit-planet-official-launch-faq/",
+  "https://planet.hoyoverse.com/en-us/redeem",
+  "https://planet.hoyoverse.com/en-us/news/detail/168255",
+  "https://planet.hoyoverse.com/en-us/news?detail=167612",
+  "https://planet.hoyoverse.com/en-us/news?detail=167611",
+  "https://planet.hoyoverse.com/en-us/news?detail=167618",
+  "https://x.com/PetitPlanetGame/status/2116854563391344839",
+  "https://x.com/PetitPlanetGame/status/2131343238246085017",
+  "https://x.com/PetitPlanetGame/status/2131380983488266746",
+  "https://x.com/PetitPlanetGame/status/2126504562337173864",
+  "https://x.com/PetitPlanetGame/status/2131328136503513272",
+  "https://x.com/PetitPlanetGame/status/2128406388548292750",
+  "https://x.com/PetitPlanetGame/status/2116855187088502880",
+  "https://miracleparade.com/calendar",
+  "https://miracleparade.com/news",
+  "https://criticalhits.com.br/dicas/petit-planet-horario-do-reset-diario-e-atividades-afetadas/",
+  "https://www.topuplive.com/news/petit-planet-season-pass-guide.html",
+  "https://games.gg/petit-planet/guides/can-you-play-petit-planet-on-playstation-xbox-or-nintendo-switch/"
+ ]
+}

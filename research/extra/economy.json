@@ -1,0 +1,1643 @@
+{
+ "topic": "Economy",
+ "tables": [
+  {
+   "title": "Greenmarket: how it works",
+   "columns": [
+    "Rule",
+    "Detail",
+    "Confidence / source"
+   ],
+   "rows": [
+    [
+     "What it is",
+     "Glenn's crop-buying stand ('Today's Greenmarket'). It buys only 3 named crops per buying period, at a floating price; the same crops cannot be sold through his normal sell menu while they are wanted.",
+     "Agreed by GameWith, The Click, Tooltip"
+    ],
+    [
+     "Unlock",
+     "Main story 'When the Planet Grows': harvest during the memo 'Professional Crop Buyer', wait a day, then talk to Glenn in 'Selling Crops for the Best Price'.",
+     "GameWith, Tooltip"
+    ],
+    [
+     "Price range",
+     "Each crop floats between 50% and 200% of its base sell price. Base 12 crops (Wheat, Rice, Pepper): 6 to 24 Dough. Base 24 crops (Tomato, Melon, Potato, Pineapple, Cabbage, Corn, Strawberry, Cucumber, Carrot, Eggplant): 12 to 48 Dough. Higher grades (Plump, Strange, Dreamcrown, Radiant Crown) scale from their own base price the same way.",
+     "Miracle Parade game-data tables; Tooltip"
+    ],
+    [
+     "Wanted crops",
+     "13 crops can be wanted. Blueberry, Passion Fruit, Dragon Fruit and Garlic are never bought by the market.",
+     "Miracle Parade greenmarket-crops table"
+    ],
+    [
+     "Buying period",
+     "About one week per set of 3 crops, changing at 06:00 server time (launch windows: Dec 5-13, Dec 13-20, Dec 20-27 and so on).",
+     "Miracle Parade calendar dataset"
+    ],
+    [
+     "Price refresh",
+     "Twice a day at 12:00 and 20:00 server time according to GameWith, The Click and PetitPlanetDex. Tooltip says three times: 04:00, 12:00 and 20:00. Sources disagree on the 04:00 change.",
+     "Conflict - check in game"
+    ],
+    [
+     "What moves the price",
+     "Several planets share one market. The price follows yesterday's total harvest in that market: a small harvest pushes the price up, a glut pushes it down.",
+     "The Click, Tooltip, GameWith"
+    ],
+    [
+     "Daily allowance",
+     "50 of each wanted crop per day per Greenmarket. After that, sell the rest on another planet's Greenmarket.",
+     "GameWith, The Click, Tooltip (Miracle Parade's calendar carries an unlabeled value of 100 per launch window; meaning unconfirmed)"
+    ],
+    [
+     "Fresh Harvest rule",
+     "Only crops harvested inside the current buying period get the full price. Crops harvested earlier ('Past Harvest') sell for half the current offer.",
+     "The Click, Tooltip, GameWith"
+    ],
+    [
+     "Price Forecast",
+     "Unlocks after selling 800 Dough worth of crops at the Greenmarket (memo 'Greenmarket Forecast'), then talk to Glenn. Shows which crops are likely to rise so you can plant ahead.",
+     "GameWith, The Click, Tooltip"
+    ],
+    [
+     "Comparing planets",
+     "In game: 'Friend's Greenmarket' (Friends' Prices and Return Rate Ranking tabs, Starmigos only) and the public Crop Price Board at the Galactic Bazaar (tap a star, Visit, no friendship needed). Out of game: the official Starmigo Market web tool and fan boards.",
+     "GameWith, The Click"
+    ],
+    [
+     "Selling elsewhere",
+     "Visit by Friend's Greenmarket, the Bazaar board, an 8-character Star Code or Yoohoo, then sell to that planet's Glenn at that planet's prices. Same regional server only. Needs the Planet Station Sign from the Bazaar placed on your planet.",
+     "GameWith, PetitPlanetDex"
+    ],
+    [
+     "Launch bug fix",
+     "A Dec 5 2026 update fixed wrong prices, wrong price-change arrows and confusing older-harvest text.",
+     "The Click"
+    ]
+   ]
+  },
+  {
+   "title": "Greenmarket buying periods (launch schedule)",
+   "note": "From Miracle Parade's public calendar dataset (GET https://api.miracleparade.com/v1/datasets/calendar), read from game data. Wanted crops can differ between planets/markets according to GameWith, so treat this as the recorded schedule, not a guarantee for every planet.",
+   "columns": [
+    "Starts (06:00 server)",
+    "Ends (05:59 server)",
+    "Wanted crops"
+   ],
+   "rows": [
+    [
+     "2026-12-01",
+     "2026-12-05",
+     "Potato, Cucumber, Strawberry"
+    ],
+    [
+     "2026-12-05",
+     "2026-12-13",
+     "Rice, Pepper, Wheat"
+    ],
+    [
+     "2026-12-13",
+     "2026-12-20",
+     "Tomato, Wheat, Carrot"
+    ],
+    [
+     "2026-12-20",
+     "2026-12-27",
+     "Strawberry, Potato, Pepper"
+    ],
+    [
+     "2026-12-27",
+     "2027-01-03",
+     "Pineapple, Eggplant, Rice"
+    ],
+    [
+     "2027-01-03",
+     "2027-01-10",
+     "Cucumber, Corn, Wheat"
+    ],
+    [
+     "2027-01-10",
+     "2027-01-17",
+     "Melon, Cabbage, Pepper"
+    ],
+    [
+     "2027-01-17",
+     "2027-01-24",
+     "Tomato, Strawberry, Rice"
+    ],
+    [
+     "2027-01-24",
+     "2027-01-31",
+     "Carrot, Potato, Wheat"
+    ],
+    [
+     "2027-01-31",
+     "2027-02-07",
+     "Strawberry, Pineapple, Pepper"
+    ],
+    [
+     "2027-02-07",
+     "2027-02-14",
+     "Potato, Eggplant, Rice"
+    ],
+    [
+     "2027-02-14",
+     "2027-02-21",
+     "Pineapple, Cucumber, Wheat"
+    ],
+    [
+     "2027-02-21",
+     "2027-02-28",
+     "Eggplant, Corn, Pepper"
+    ],
+    [
+     "2027-02-28",
+     "2027-03-07",
+     "Cucumber, Melon, Rice"
+    ],
+    [
+     "2027-03-07",
+     "2027-03-14",
+     "Corn, Cabbage, Wheat"
+    ],
+    [
+     "2027-03-14",
+     "2027-03-21",
+     "Melon, Tomato, Pepper"
+    ],
+    [
+     "2027-03-21",
+     "2027-03-28",
+     "Cabbage, Carrot, Rice"
+    ],
+    [
+     "2027-03-28",
+     "2027-04-04",
+     "Tomato, Potato, Rice"
+    ]
+   ]
+  },
+  {
+   "title": "Crop choice for the Greenmarket",
+   "note": "Prices in Dough. Seeds cost 2 Dough each at Glenn's Goods, max 20 per purchase. Planting the same crop side by side gives Plump, mixing crops gives Strange, both together can give Dreamcrown (Tooltip). The best crop to sell is simply whichever wanted crop is nearest 200% today.",
+   "columns": [
+    "Crop group",
+    "Grow time / harvests",
+    "Base price (regular)",
+    "Plump or Strange",
+    "Dreamcrown",
+    "Radiant Crown (min)",
+    "Base profit per plot per day",
+    "When to grow"
+   ],
+   "rows": [
+    [
+     "Wheat, Rice, Pepper",
+     "1 day, 1 harvest per seed",
+     "12",
+     "25",
+     "150",
+     "225",
+     "About 10 Dough (12 minus the 2 Dough seed)",
+     "Only when the market pays far more for them; they can be planted the day before a forecast spike."
+    ],
+    [
+     "Tomato, Melon, Corn, Strawberry, Carrot, Pineapple, Potato, Eggplant, Cucumber, Cabbage",
+     "2 days to first harvest, 3 harvests per seed",
+     "24",
+     "50",
+     "300",
+     "450",
+     "About 17.5 Dough (Tooltip estimate; regrow gap assumed to be 1 day)",
+     "Default money crops. All equal at base price, so plant whichever the market wants this week and next."
+    ],
+    [
+     "Blueberry, Passion Fruit",
+     "2 days, 3 harvests; seeds not sold by Glenn",
+     "24",
+     "50",
+     "not listed",
+     "not listed",
+     "Income only (no seed price)",
+     "Never wanted by the Greenmarket; sell to Glenn, cook, or list on a rack."
+    ],
+    [
+     "Dragon Fruit, Garlic",
+     "1 day, 1 harvest; seeds not sold by Glenn",
+     "12",
+     "25",
+     "not listed",
+     "not listed",
+     "Income only",
+     "Never wanted by the Greenmarket."
+    ]
+   ]
+  },
+  {
+   "title": "Money-making methods, ranked",
+   "note": "No source read gives a measured Dough-per-hour figure; the ranking combines GameWith's method table, petitplanetwiki.net's guide and game-data tables from Miracle Parade. Per-day numbers are simple arithmetic from the published rates.",
+   "columns": [
+    "Rank",
+    "Method",
+    "Stage",
+    "Numbers from sources",
+    "Limits",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "1",
+     "Sell shore-dwellers, fish and bugs to Glenn",
+     "Early to late",
+     "Top 3-star tags: Ornate Rock Lobster 360, Neptune Lobster 342, Deep-Sea Coral Crab 325 (night), Taimen 286, Bluefin Tuna 286 (islet), Stinky Giant Mountain Ant 259. 2 stars pay about +10%, 3 stars about +30% over 1 star.",
+     "No daily cap; limited by Strength and respawns",
+     "Shoreline first. Donate the first of each species to the Omni-Gallery before selling. Cooking through seafood recipes unlocks lobster recipes, which makes lobsters start spawning (petitplanetwiki.net)."
+    ],
+    [
+     "2",
+     "Greenmarket crops",
+     "Mid to late",
+     "Up to 48 Dough per regular crop (24 base at 200%). 3 crops x 50 a day x 48 = 7,200 Dough a day on one market at the ceiling with regular grade; realistic prices are lower. Dreamcrown (300 base) and Radiant Crown (450+ base) scale the same way.",
+     "50 per wanted crop per day per market; half price for crops harvested before the period",
+     "Extra planets' markets have their own allowance, so more friends means more volume."
+    ],
+    [
+     "3",
+     "StarDash deliveries",
+     "Early to late",
+     "Neighbor orders pay 150, 300 or 450 Dough plus a 10 Dough fee (time limits 20/30/40 min). Unknown Planet orders pay 200 or 400 plus 10 to 20. So 2 orders a day is roughly 320 to 920, 3 orders roughly 480 to 1,380.",
+     "2 orders a day at Delivery Skill 1, 3 a day from Skill 2",
+     "Cook the dish before accepting. Late delivery keeps the reward but halves the fee. Higher ranks shift odds toward better pay tiers."
+    ],
+    [
+     "4",
+     "Cooked dishes at high proficiency",
+     "Mid",
+     "A dish sells for about the sum of its ingredients' prices at Beginner; Proficient and above add a bonus and Perfect adds a large one. Exact multipliers not published by the sources read.",
+     "Daily limit on proficiency gains; failed dishes sell below ingredient value",
+     "Use cheap 1-star ingredients (star rating does not change the Strength restored), sell the high-star catches raw."
+    ],
+    [
+     "5",
+     "Haggle-selling to Neighbors",
+     "Mid to late",
+     "When you sell to a Neighbor, each successful haggle raises the price: Bond 1-4: 120%, 150%, 200%. Bond 5-6: 120%, 150%, 200%, 1,000%. Bond 7+: 140%, 180%, 250%, 400%, 1,000%. Success chance drops each step (for example 90/70/40/20% at Bond 7+).",
+     "How often a Neighbor offers to buy is not documented",
+     "From Miracle Parade's game-data table; what a failed haggle costs is not described there."
+    ],
+    [
+     "6",
+     "High-Value Furniture Buyback",
+     "Early only",
+     "Glenn pays extra for one named craft per day (examples: a houseplant pot, DIY Bench, Glowspire Round Side Table, all craftable from 5 flowers or 5 Broken Wood). Amount not shown in game.",
+     "Once a day; ends when Glenn's shop building is finished (about 3 uses if you rush)",
+     "Part of the memo 'All Sorts of Money-Making Tips'."
+    ],
+    [
+     "7",
+     "Cross-planet mushroom sale",
+     "Any",
+     "A mushroom is said to sell for 10x its tag on a planet that does not grow it.",
+     "Needs a friend or open planet",
+     "Reported only by petitplanetwiki.net, which leans on beta records. Unconfirmed for the launch build."
+    ],
+    [
+     "8",
+     "Trading Rack sales",
+     "Supplementary",
+     "You set a unit price from 50% to 150% of the item's base price.",
+     "1 to 3 slots; each visitor can buy 3 times a day",
+     "Depends on other players visiting; also counts toward rack upgrades (10 and 30 sales)."
+    ],
+    [
+     "9",
+     "Pitch & Profit at the Galactic Bazaar",
+     "Supplementary",
+     "Pays Dough plus Bazaar Jelly for presenting an item; amount varies with the appraisal.",
+     "Dough once a day; sign-up 12:00 to 19:00",
+     "GameWith"
+    ],
+    [
+     "10",
+     "Keepsakes, quizzes, codes",
+     "Supplementary",
+     "Season of Snowfall keepsake tracks include Dough x1,000 and x2,000 steps; Harpeno's daily traffic quiz pays Dough on a wrong answer; launch codes pay 50 to 100 Dough each.",
+     "One-off or daily",
+     "Small but free."
+    ],
+    [
+     "Avoid",
+     "Selling wood, sap and ore",
+     "-",
+     "Wood sells for 1 to 7 Dough, ores 10 to 30.",
+     "-",
+     "Nearly every furniture recipe and neighbor house upgrade eats them; sell only overflow."
+    ],
+    [
+     "Avoid",
+     "Selling furniture to Glenn",
+     "-",
+     "Glenn buys furniture at one fifth of its price.",
+     "-",
+     "Tooltip"
+    ]
+   ]
+  },
+  {
+   "title": "StarDash delivery ranks",
+   "note": "Miracle Parade game-data table. Dough per tier is not labeled there; GameWith's observed rewards are 150 / 300 / 450 for neighbor orders.",
+   "columns": [
+    "Level",
+    "Rank name",
+    "Total Delivery Skill needed",
+    "Orders per day",
+    "Order pay-tier odds",
+    "Perk"
+   ],
+   "rows": [
+    [
+     "1",
+     "Wish-Bringer Apprentice",
+     "-",
+     "2",
+     "Tier 1: 100%",
+     "StarDash Helmet and Backpack"
+    ],
+    [
+     "2",
+     "Neighborhood Express Knight",
+     "4",
+     "3",
+     "Tier 1: 100%",
+     "One more order per day"
+    ],
+    [
+     "3",
+     "Far-Roving Runner",
+     "10",
+     "3",
+     "T1 55%, T2 35%, T3 9%, T4 1%",
+     "Better-paying orders more likely"
+    ],
+    [
+     "4",
+     "All-Around Delivery Champ",
+     "16",
+     "3",
+     "T1 55%, T2 35%, T3 9%, T4 1%",
+     "Orders from unknown planets can appear"
+    ],
+    [
+     "5",
+     "Flawless Delivery Legend",
+     "25",
+     "3",
+     "T1 55%, T2 35%, T3 9%, T4 1%",
+     "Delivery pay increased"
+    ],
+    [
+     "6",
+     "Trusty Long-Range Speedster",
+     "34",
+     "3",
+     "T1 40%, T2 40%, T3 15%, T4 5%",
+     "StarDash Uniform"
+    ],
+    [
+     "7",
+     "Ace Courier to Every Door",
+     "46",
+     "3",
+     "T1 40%, T2 40%, T3 15%, T4 5%",
+     "Delivery pay increased"
+    ],
+    [
+     "8",
+     "King of Instant Delivery",
+     "58",
+     "3",
+     "T1 9.5%, T2 9.5%, T3 47.6%, T4 28.6%, T5 4.8%",
+     "Title: The Rain-or-Shine Paragon"
+    ]
+   ]
+  },
+  {
+   "title": "Dough sinks worth planning for",
+   "note": "House upgrades are ordered through Housing Services (Mobai / Loomix), which older beta wikis call Loomix Homes.",
+   "columns": [
+    "Sink",
+    "Cost",
+    "Requirement"
+   ],
+   "rows": [
+    [
+     "Small Cottage (8x8, storage 100)",
+     "1,200 Dough",
+     "None; built in 1 day"
+    ],
+    [
+     "Charming Cottage (10x10, storage 150)",
+     "5,000 Dough",
+     "Home Rating 350"
+    ],
+    [
+     "Bright Cottage (2 rooms, storage 200)",
+     "50,000 Dough",
+     "Home Rating 600"
+    ],
+    [
+     "Cozy Villa (3 rooms, storage 300)",
+     "50,000 Dough",
+     "Home Rating 1,000"
+    ],
+    [
+     "Glenn's featured outfits (dinosaur onesies)",
+     "17,500 Dough each",
+     "Daily rotation, 1 a day"
+    ],
+    [
+     "Dorjelang's Lucky Hat Box",
+     "150 Dough per draw at Bond 2; 450 at Bond 4 and 6",
+     "10, 15, 20 hats in the box; draws favor hats you do not own"
+    ],
+    [
+     "Neighbor Outfit Tokens",
+     "1 Dough per token to top up a shortfall",
+     "Neighbor Wardrobe items cost 30 to 2,330 tokens"
+    ],
+    [
+     "Seeds",
+     "2 Dough each",
+     "Up to 20 per purchase"
+    ]
+   ]
+  },
+  {
+   "title": "Currencies: what each is, how you earn it, caps",
+   "columns": [
+    "Currency",
+    "Used for",
+    "How you get it",
+    "Rates, caps and limits"
+   ],
+   "rows": [
+    [
+     "Dough",
+     "Glenn's Goods, house upgrades, Trading Racks, hat box, topping up Neighbor Outfit Tokens",
+     "Selling creatures, crops, dishes, materials; StarDash; keepsakes; codes",
+     "No wallet cap reported. Greenmarket: 50 per wanted crop per day. StarDash: 2 to 3 orders a day."
+    ],
+    [
+     "Luca",
+     "Luca Arbor levels only",
+     "Daily planet work and Footprint tasks (1 to 8 per task tier)",
+     "Not tradable or convertible."
+    ],
+    [
+     "Footprint (formerly Loomi)",
+     "Loomix Mart",
+     "Footprints Journal: permanent tasks 100 to 800 each, Daily Footprints first reward 400, Vignette layouts 200 to 500, Neighbors' Journey 100",
+     "Daily reward resets at 06:00. Beta guides quoted about 600 a day; unconfirmed for launch."
+    ],
+    [
+     "Starberry",
+     "Premium currency: converts to Lucasprouts, buys whistles, bundles, Spellbubble, Travel Passes",
+     "Real money only",
+     "1 Starberry = 1 Lucasprout (one way). First purchase of each pack size is doubled, once per size."
+    ],
+    [
+     "Lucasprout",
+     "Buys Sea Whistles and Curio Sea Whistles",
+     "Luca Arbor levels (10 or 50; 800 total over 40 levels per petitplanetwiki.net), Omnidex milestones (10 to 150), memos (30 to 50), Daily Footprints (25), set completion (20 to 80), following 7 official socials (5 each), keepsake tracks (10 per step), Wandering Stars (30 when leaving an islet area, per GameWith), Planet Nurturing Pass (40 a day)",
+     "60 per Sea Whistle, 80 per Curio Sea Whistle, fixed. Cannot be turned back into anything."
+    ],
+    [
+     "Sea Whistle",
+     "1 call on the Yarn/Block pools (Cloud Waltz, Unfallen Rain, Sprouting Star)",
+     "60 Lucasprouts or 60 Starberries; Planet Growth Rewards (10 by Luca Arbor Lv 30); keepsake tracks; codes",
+     "Does not expire; carries to later pools of the same kind."
+    ],
+    [
+     "Curio Sea Whistle",
+     "1 call on the limited direct pools (Dreamseeker outfits, Floradise)",
+     "80 Lucasprouts or 80 Starberries; 7-day login event (10); launch mail and codes (10 + 5); discounted bundles",
+     "Does not expire. Not interchangeable with Sea Whistles."
+    ],
+    [
+     "Yarn",
+     "Exchange counter of an outfit Yarn pool (dress or hair 200, mid pieces 70, small pieces 45)",
+     "Calls on Yarn pools: 5 to 8 (90%), 20 to 24 (8%), 100 (2%)",
+     "At least one 20+ result every 10 calls. Leftovers carry to the next round of Seasonal Picks per official notices."
+    ],
+    [
+     "Block",
+     "Exchange counter of a furniture Block pool (Sprouting Star: 116 / 50 / 30, Inspo Cards 70)",
+     "Calls on Block pools, same amounts and odds as Yarn",
+     "Same guarantee and carry-over as Yarn."
+    ],
+    [
+     "Curio Cloth",
+     "Buys unowned clothing from the season's New Curios (Miracle 220, Stellar 170 / 150 / 60, Rare 20, Uncommon 5; Spellbubble 15)",
+     "Duplicate clothing from Curio calls: Miracle 20, Stellar 15 or 10, Rare 4, Uncommon 1",
+     "Carries over to the next season."
+    ],
+    [
+     "Curio Block",
+     "Buys furniture from the season's New Curios (Miracle 70, Stellar 30, Rare 6)",
+     "Duplicate furniture from Curio calls: Miracle 20, Stellar 10, Rare 2",
+     "Carries over. Extra copies of furniture you already own cost far less."
+    ],
+    [
+     "Bazaar Jelly",
+     "Prize Kiosk at the Galactic Bazaar",
+     "Beat Boogie (19:00 to 12:00 per GameWith, to 07:00 per Miracle Parade), Pitch & Profit (12:00 to 19:00), Riffe's story games, Goodman interviews, Daily Mingle tasks (5 to 10 each), Bazaar Jelly Special drink, jelly-covered fish in the Bazaar river (6 each), pre-registration mail (100)",
+     "Daily cap 80 per GameWith and petitplanetwiki.net; an older fan wiki says 60. One source says Daily Mingle sits outside the cap; unconfirmed."
+    ],
+    [
+     "Kudos Jelly",
+     "Prize Kiosk (second currency there)",
+     "MiniCorner: posting and events. Photo-contest like milestones pay 10 at 10 likes, 10 at 25, 20 at 50",
+     "No cap published. Which kiosk items take Kudos Jelly is not listed by the sources read."
+    ],
+    [
+     "Hat-Trick Magic Ticket",
+     "Guesses on Civilla's Hat-Trick Magic Wheel",
+     "Prize Kiosk: free when you hold 0, then 2 Bazaar Jelly each; one-time Bazaar task milestones (2 and 3 tickets)",
+     "Beta wiki: 1 free + 9 paid a day, resets daily. Gold Prize gives a Bazaar Jelly Special."
+    ],
+    [
+     "Omni-Voucher",
+     "Giftarium inside the Omni-Gallery (15 to 120 per souvenir)",
+     "Donating creatures, Omnidex and MomentFolio research milestones; Season of Snowfall Omnidex pays 5 / 10 / 15 / 20",
+     "8 souvenirs always on display, 8 rotate daily."
+    ],
+    [
+     "Neighbor Outfit Token",
+     "Neighbor Wardrobe (outfits for Neighbors)",
+     "Recycling unwanted clothing with Glenn; converting Dough 1:1; some tasks",
+     "Max 10 per item purchase."
+    ],
+    [
+     "White Archiboo / Snowspring Archiboo",
+     "Neighbor Keepsakes in Starcove (6 to 13 per growth stage)",
+     "White: everyday activities. Snowspring: the season's Daily Footprints, 4 tasks a day, 1 each; Travel Pass adds 1 a day; Wonder pass adds 30 at once",
+     "Snowspring is tied to the Season of Snowfall."
+    ],
+    [
+     "Mirabell",
+     "Wonder (Ultimate) Keepsakes, 1 each",
+     "Finishing a neighbor's redemption track with the Travel Pass (stage 12)",
+     "3 per season (one per seasonal Neighbor)."
+    ],
+    [
+     "Spellbubble",
+     "Hair dye",
+     "Curio Emporium for 180 Starberries, 15 Curio Cloth, or trading flowers to Nimue",
+     "-"
+    ],
+    [
+     "Wandering Stars",
+     "Starboat upgrades (3 to 15 per step)",
+     "Starsea islets, up to 14 per area",
+     "GameWith says leftovers convert to 30 Lucasprouts when leaving; wording is ambiguous."
+    ],
+    [
+     "Miraprint / MiraLoomi",
+     "Beta-only season currency for a Bazaar 'Curio Emporium' stall",
+     "-",
+     "Not present in the launch game data on Miracle Parade; treat as removed or renamed. At launch 'Curio Emporium' is the real-money shop app."
+    ]
+   ]
+  },
+  {
+   "title": "Fixed exchange rates",
+   "columns": [
+    "From",
+    "To",
+    "Rate",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Starberry",
+     "Lucasprout",
+     "1 : 1",
+     "One way only"
+    ],
+    [
+     "Lucasprout or Starberry",
+     "Sea Whistle",
+     "60 each",
+     ""
+    ],
+    [
+     "Lucasprout or Starberry",
+     "Curio Sea Whistle",
+     "80 each",
+     ""
+    ],
+    [
+     "Dough",
+     "Neighbor Outfit Token",
+     "1 : 1",
+     "Used to cover a shortfall at the Neighbor Wardrobe"
+    ],
+    [
+     "Bazaar Jelly",
+     "Hat-Trick Magic Ticket",
+     "0 for the first, then 2 each",
+     "Daily"
+    ],
+    [
+     "Footprint",
+     "Star Anchor",
+     "First 2 free, then 300 each, 3 a day (Miracle Parade launch data)",
+     "Beta wiki said 100 then 200; conflict"
+    ]
+   ]
+  },
+  {
+   "title": "Daily and weekly limits at a glance",
+   "columns": [
+    "Thing",
+    "Limit",
+    "Reset"
+   ],
+   "rows": [
+    [
+     "Game day",
+     "06:00 to 05:59 server time",
+     "Daily 06:00"
+    ],
+    [
+     "Greenmarket sales",
+     "50 of each of the 3 wanted crops per market",
+     "Daily; wanted crops change about weekly"
+    ],
+    [
+     "Greenmarket prices",
+     "Change at 12:00 and 20:00 (Tooltip adds 04:00)",
+     "-"
+    ],
+    [
+     "StarDash orders",
+     "2 a day, 3 from Delivery Skill 2",
+     "Daily; order list refreshes at intervals"
+    ],
+    [
+     "Glenn's Goods stock",
+     "Rotating shelves reroll",
+     "Daily 06:00 server"
+    ],
+    [
+     "Loomix Mart Daily New",
+     "1 item per shelf per day; 3 paid Star Anchors",
+     "Daily 06:00"
+    ],
+    [
+     "Trading Rack purchases",
+     "3 purchases per visitor per day across all of one planet's racks; several units of one item count as one",
+     "Daily"
+    ],
+    [
+     "Trading Rack slots",
+     "One item type per slot per day; unsold items can be relisted the same day",
+     "Daily"
+    ],
+    [
+     "Bazaar Jelly",
+     "80 a day (60 in an older wiki)",
+     "Daily; reset clock not stated"
+    ],
+    [
+     "Pitch & Profit Dough",
+     "Once a day",
+     "Daily"
+    ],
+    [
+     "Rebella's stone cracking",
+     "3 guessed stones a day",
+     "Daily"
+    ],
+    [
+     "High-Value Furniture Buyback",
+     "Once a day until Glenn's shop is built",
+     "Daily"
+    ],
+    [
+     "Daily Footprints",
+     "One set of 4 tasks; first gauge reward 400 Footprints + 25 Lucasprouts",
+     "Daily"
+    ],
+    [
+     "Planet Nurturing Pass claim",
+     "40 Lucasprouts a day; missed days are held for 3 days",
+     "Daily"
+    ],
+    [
+     "Visitors on one planet",
+     "Up to 7 at once",
+     "-"
+    ],
+    [
+     "Weekly limits",
+     "None found in any source",
+     "-"
+    ]
+   ]
+  },
+  {
+   "title": "Real-money shop (Curio Emporium): USD prices",
+   "note": "USD prices are the in-app purchase list on the US Apple App Store page, read Dec 14 2026. The official web Top-Up Center may price differently. Starberry bonus amounts after the first-time double differ between Miracle Parade's game data and reseller listings.",
+   "columns": [
+    "Product",
+    "US price",
+    "Contents",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Starberry x60",
+     "$0.99",
+     "60 Starberries (120 on first purchase)",
+     "Cheapest way to trigger the first top-up outfit"
+    ],
+    [
+     "Starberry x300",
+     "$4.99",
+     "300 (600 first time)",
+     "Later bonus: +50 per Miracle Parade, +30 per a reseller listing; conflict"
+    ],
+    [
+     "Starberry x980",
+     "$14.99",
+     "980 (1,960 first time)",
+     "Later bonus: +150 or +110; conflict"
+    ],
+    [
+     "Starberry x1,980",
+     "$29.99",
+     "1,980 (3,960 first time)",
+     "Later bonus: +300 or +260; conflict"
+    ],
+    [
+     "Starberry x3,280",
+     "Not shown on the App Store page (likely $49.99; unconfirmed)",
+     "3,280 (6,560 first time)",
+     "Later bonus: +500 or +600; conflict"
+    ],
+    [
+     "Starberry x6,480",
+     "Not shown on the App Store page (likely $99.99; unconfirmed)",
+     "6,480 (12,960 first time)",
+     "Later bonus: +1,500 or +1,600; conflict"
+    ],
+    [
+     "Planet Nurturing Pass (monthly)",
+     "$2.99",
+     "180 Starberries at once + 40 Lucasprouts a day for 30 days (1,200)",
+     "About 17 Curio calls of value. Stacks up to 179 days. Missed days held 3 days; unclaimed rewards are lost once the pass expires."
+    ],
+    [
+     "Travel Pass (Season of Snowfall)",
+     "$9.99 or 680 Starberries",
+     "Second keepsake at every stage of the 3 seasonal Neighbor tracks, +1 Snowspring Archiboo a day, access to Mirabells and Wonder Keepsakes",
+     "Season dates per a pass guide: Dec 11 2026 to Feb 22 2027. Each neighbor's paid track includes Sea Whistles, 10-Lucasprout steps, 2,000 Dough, outfit and furniture pieces."
+    ],
+    [
+     "Wonder Travel Pass",
+     "$14.99 or 980 Starberries",
+     "Travel Pass + 300 Lucasprouts + 30 Snowspring Archiboos + title 'Merry Idler'",
+     "Upgrade from Travel Pass: 400 Starberries"
+    ],
+    [
+     "Duo Travel Pass",
+     "1,080 Starberries (USD not listed)",
+     "Travel Pass for you plus a Companion Pass for a friend",
+     "Upgrade from Travel Pass: 400"
+    ],
+    [
+     "Duo Wonder Travel Pass",
+     "$25.99 or 1,680 Starberries",
+     "Wonder pass plus a Companion Pass",
+     "Upgrade from Travel Pass 1,200; from Wonder 700"
+    ],
+    [
+     "Curio Sea Whistle x10",
+     "$11.99",
+     "10 Curio calls (contents inferred from the product name)",
+     "Listed as a direct in-app purchase on the App Store"
+    ],
+    [
+     "Sea Whistle x10",
+     "$8.99",
+     "10 Sea Whistle calls (contents inferred from the product name)",
+     "Listed as a direct in-app purchase on the App Store"
+    ],
+    [
+     "Sea Whistle Bundle, 50% off",
+     "200 Starberries",
+     "5 Curio Sea Whistles",
+     "Limit 1; limit shared between the outfit and furniture pools"
+    ],
+    [
+     "Sea Whistle Bundle, 30% off",
+     "280 Starberries",
+     "5 Curio Sea Whistles",
+     "Limit 2"
+    ],
+    [
+     "Curio Sea Whistle (single)",
+     "80 Starberries",
+     "1",
+     ""
+    ],
+    [
+     "Sea Whistle (single)",
+     "60 Starberries",
+     "1",
+     ""
+    ],
+    [
+     "Spellbubble",
+     "180 Starberries",
+     "1 hair-dye bubble",
+     ""
+    ],
+    [
+     "First top-up reward",
+     "Free with any first purchase",
+     "Puffy Mushroom Outfit (Freckles, Costume, Shoes)",
+     "Permanent offer, once"
+    ]
+   ]
+  },
+  {
+   "title": "Starsea Call (gacha): rates and guarantees",
+   "note": "There is no 50/50, no featured-item hard pity and no pity carry-over described in any source; the only guarantee is the 10-call floor. A base Yarn/Block call averages about 9.6 before the guarantee, so a 200-Yarn dress is roughly 15 to 20 calls; Tooltip quotes 2 to 31 calls for the dearest Cloud Waltz item and 2 to 20 for Sprouting Star from the game's own text.",
+   "columns": [
+    "Pool",
+    "Type / cost",
+    "Base rates",
+    "Rate including guarantee",
+    "Guarantee (pity)",
+    "Ends"
+   ],
+   "rows": [
+    [
+     "Astral Dreamseeker, Galactic Dreamseeker (outfits)",
+     "Direct; 1 Curio Sea Whistle",
+     "Set piece 7%; other clothing 93%",
+     "Set piece 13.5654%. Tooltip quotes Miracle 0.4070% per Miracle item (each set has 2).",
+     "At least one set piece within every 10 calls. Tooltip also reports that every 50th call uses a special 'prismatic' weight table (not confirmed elsewhere).",
+     "2027-01-13 05:59 server"
+    ],
+    [
+     "Floradise (furniture)",
+     "Direct; 1 Curio Sea Whistle",
+     "Miracle 1.4%; Stellar 5.6%; the remaining 93% is Rare",
+     "Miracle 2.7131% (0.6783% per Miracle item, 4 items); Stellar 10.8523%",
+     "A Miracle or Stellar seasonal piece within every 10 calls",
+     "2027-02-24 05:29 UTC+8"
+    ],
+    [
+     "Cloud Waltz, Unfallen Rain (outfits)",
+     "Pay-out; 1 Sea Whistle gives Yarn",
+     "100 Yarn 2%; 20/22/24 Yarn 8% total (about 2.6% each); 5/6/7/8 Yarn 90% (22.5% each)",
+     "100 Yarn 1.8664%; 20 to 24 Yarn 14.1440%",
+     "A 20+ Yarn result at least once every 10 calls",
+     "2027-01-05 05:59 server"
+    ],
+    [
+     "Sprouting Star (furniture)",
+     "Pay-out; 1 Sea Whistle gives Blocks",
+     "Same table as Yarn pools",
+     "Same",
+     "A 20+ Block result at least once every 10 calls",
+     "2027-01-05 05:59 server"
+    ],
+    [
+     "Wildbloom Promenade / Wildbloom Saunter (next outfit pools)",
+     "Direct; Curio Sea Whistle",
+     "Same structure as Dreamseeker per Tooltip",
+     "Miracle 0.4070% per item",
+     "Same",
+     "Jan 13 to Feb 24 2027 (Tooltip's next-banner list)"
+    ],
+    [
+     "Everbliss, Everjoy, Everfortune (next Yarn/Block pools)",
+     "Pay-out; Sea Whistle",
+     "Not yet published",
+     "-",
+     "20+ every 10 calls",
+     "Jan 25 to Feb 22 2027 (Tooltip)"
+    ]
+   ]
+  },
+  {
+   "title": "Starsea Call: duplicates and exchange counters",
+   "columns": [
+    "Pool",
+    "Duplicate converts to",
+    "Exchange prices"
+   ],
+   "rows": [
+    [
+     "Dreamseeker outfit pools",
+     "Curio Cloth: Miracle piece 20, top Stellar pieces 15, lesser Stellar 10, Rare 4, Uncommon 1",
+     "Curio Cloth: Miracle 220, Stellar 170 / 150 / 60, Rare 20, Uncommon 5, Spellbubble 15. One of each piece."
+    ],
+    [
+     "Floradise",
+     "Curio Block: Miracle 20, Stellar 10, Rare 2",
+     "Curio Block: Miracle 70, Stellar 30, Rare 6, Inspo Card: Floradise Fence 40 (once). Repeat copies allowed."
+    ],
+    [
+     "Cloud Waltz / Unfallen Rain",
+     "No duplicates; calls pay Yarn",
+     "Yarn: dress/top and hair 200 each, three mid pieces 70 each, three small pieces 45 each (745 for a full 8-piece set)."
+    ],
+    [
+     "Sprouting Star",
+     "No duplicates; calls pay Blocks",
+     "Blocks: Bench and Gazebo 116, larger pieces 50, small pieces 30, three Inspo Cards 70 each (once)."
+    ]
+   ]
+  },
+  {
+   "title": "Player-to-player trading: what exists",
+   "columns": [
+    "Channel",
+    "How it works",
+    "Limits"
+   ],
+   "rows": [
+    [
+     "Direct player trade window",
+     "Does not exist. No item-for-item or Dough transfer screen is described by any source.",
+     "-"
+    ],
+    [
+     "Trading Rack",
+     "Your own outdoor stall. You list items at a unit price; a visitor on your planet presses buy and pays Dough. First rack comes from Fella at the Galactic Bazaar (quest 'Interplanetary Trading Services').",
+     "Price must be 50% to 150% of base price. Small rack 1 slot; Medium (after 10 sales) 2 slots; Large (after 30 sales) 3 slots. Per slot: wood 10, crafting materials 5 to 10, ores 5 to 10, crops 3 to 5, fish / bugs / shore-dwellers / Inspo Cards 1. One item type per slot per day. A visitor gets 3 purchases a day."
+    ],
+    [
+     "Rack tabs",
+     "Consumables, Gardening and Materials, Creatures, Clothing (GameWith).",
+     "Furniture is not listed as rack-sellable by the sources read."
+    ],
+    [
+     "Selling crops on other planets",
+     "Visit another planet and sell to its Glenn / Greenmarket at that planet's prices.",
+     "That market's own 50-per-crop allowance; same server only"
+    ],
+    [
+     "Buying from another planet's Glenn",
+     "Visitors can shop the non-owner tabs of the host's Glenn's Goods, so players share Star Codes when a rare item rolls.",
+     "Memo Items tab is owner-only"
+    ],
+    [
+     "Gifts",
+     "Gift Table on a friend's planet, or hand a gift over directly. Received 'Visitor Gifts' cannot be re-gifted.",
+     "Tooltip says gifts between players are basic materials only"
+    ],
+    [
+     "Star Codes",
+     "8-character code per planet, off ('Always Closed') by default. Turn it on with visiting hours in Multiplayer Settings. Code visits do not count toward the visit limit (Tooltip).",
+     "Same regional server; code entry unlocks in the memo 'Another Mysterious Visitor'"
+    ],
+    [
+     "Real-money item/account sellers",
+     "Third-party sites exist.",
+     "HoYoverse's fair-play statement names account trading and unauthorized top-ups as violations; a refunded pass can leave your balance negative."
+    ]
+   ]
+  },
+  {
+   "title": "Market and trade-tracking sites",
+   "columns": [
+    "Site",
+    "What it tracks",
+    "Public API?",
+    "Endpoint / JSON shape"
+   ],
+   "rows": [
+    [
+     "Starmigo Market (official HoYoverse web tool, since Dec 6 2026)",
+     "Market Assistant (your own Greenmarket's wanted crops and trend), Greenmarket Board (other players' crop offers with UID and Star Code), Shop Board (Glenn stock sharing, announced for later)",
+     "No documented API; page needs a HoYoverse login",
+     "https://act.hoyoverse.com/planet/event/e20261204market-r3pqf8/index.html (short link https://hoyo.link/AdzZrKdB8)"
+    ],
+    [
+     "Miracle Parade - market board (miracleparade.com/market)",
+     "Player-posted Greenmarket prices and Glenn's Goods stock by Star Code, per server",
+     "Not in the public API. The page calls an internal route under /api/ which the site's robots.txt disallows, so do not scrape it.",
+     "Internal only: /api/editor/market/board?server=...&langs=... (shape not inspected)"
+    ],
+    [
+     "Miracle Parade - trading board (miracleparade.com/tools/trade-board)",
+     "Selling and Wanted cards. 5 selling + 5 wanted per account, cards expire after 7 days, no links.",
+     "Not public (internal /api/editor/trades/list)",
+     "-"
+    ],
+    [
+     "Miracle Parade - public data API",
+     "Game data including Greenmarket buying windows, shop stock with restock rules, currencies, exchange rates, Starberry packs, banner dates",
+     "Yes. Base https://api.miracleparade.com/v1 ; 300 requests a minute per endpoint; credit the site",
+     "GET https://api.miracleparade.com/v1/datasets/calendar -> {\"market\":[{\"start\":\"2026-12-13T06:00:00\",\"end\":\"2026-12-20T05:59:59\",\"groups\":[{\"crops\":[{\"eng\":\"Tomato\",\"jpn\":\"...\"}],\"value\":100}]}],\"seasons\":[{\"start\":\"...\",\"end\":\"...\",\"season\":\"winter\"}]}"
+    ],
+    [
+     "Miracle Parade - shops dataset",
+     "Every shelf of Glenn's Goods, Loomix Mart, Prize Kiosk, Neighbor Wardrobe",
+     "Yes",
+     "GET https://api.miracleparade.com/v1/datasets/shops -> {\"title\":{},\"intro\":{},\"machine\":...,\"sections\":[{\"id\":\"glenn-outfits\",\"title\":{\"eng\":\"...\"},\"columns\":[],\"rows\":[{\"item\":[{\"ref\":\"clothing.60454\",\"name\":{\"eng\":\"...\"}}],\"price\":17500,\"currency\":{\"eng\":\"Dough\"},\"limit\":1,\"level\":1,\"restocks\":{\"eng\":\"Daily rotation, 1 a day\"}}]}]}"
+    ],
+    [
+     "Miracle Parade - currencies dataset",
+     "Exchange rates and Starberry packs",
+     "Yes",
+     "GET https://api.miracleparade.com/v1/datasets/currencies -> sections 'currencies', 'exchange' (rows {from,to,rate}), 'packs' (rows {pack,amount,bonus})"
+    ],
+    [
+     "Tooltip.gg Trading Outpost (tooltip.gg/petit-planet/trading/)",
+     "Player offers (gives / wants / free) with UID per server; /trading/racks/ lists racks for sale today with min-max legal prices per item; /trading/glenn/ lists shared Glenn stock and Greenmarket prices",
+     "None found. robots.txt blocks query-string URLs under /trading/ and blocks AI training crawlers site-wide.",
+     "-"
+    ],
+    [
+     "PetitPlanetDex Marketplace (petitplanetdex.com/guides/marketplace)",
+     "Glenn's Goods stock by open shop (up to 200 items per shop), Today's Prices crop board, Wanted Board (5 requests, 3 to 24 hour windows), valid/invalid votes",
+     "None found",
+     "-"
+    ],
+    [
+     "gameta.gg/petit-planet",
+     "Wiki-style database with a Greenmarket page; no player market seen",
+     "None found (its /api/ is robots-disallowed)",
+     "-"
+    ],
+    [
+     "meowdb.com, gamesdb.gg, petitplanet.life",
+     "Not checked: their robots rules ask automated tools to stay out",
+     "-",
+     "-"
+    ]
+   ]
+  },
+  {
+   "title": "Trading: going rates seen",
+   "note": "Community trading is very young: ten days after launch the fan boards were almost empty, so no reliable market rates exist yet.",
+   "columns": [
+    "Item",
+    "Rate",
+    "Where / when",
+    "Comment"
+   ],
+   "rows": [
+    [
+     "Anything on a Trading Rack",
+     "50% to 150% of base price, by rule",
+     "Game rule",
+     "Because the game caps rack prices, there is no free-floating player price. A 'deal' is just the low end of the band."
+    ],
+    [
+     "Iron Ore, Quartz, Meteorite Ore",
+     "10 to 30 Dough",
+     "Tooltip rack table",
+     "Base 20"
+    ],
+    [
+     "Tree Sap",
+     "10 to 30 Dough",
+     "Tooltip rack table",
+     ""
+    ],
+    [
+     "Wood (most kinds)",
+     "3 to 7 Dough; Broken Wood and Frostpine 1 to 3",
+     "Tooltip rack table",
+     ""
+    ],
+    [
+     "Rare hybrid flowers",
+     "24 to 72 Dough",
+     "Tooltip rack table",
+     "Common hybrids 6 to 18; wild colors 1 to 3"
+    ],
+    [
+     "Pure Snowflake",
+     "25 to 75 Dough",
+     "Tooltip rack table",
+     "Snow Crystal 5 to 15"
+    ],
+    [
+     "Plump or Strange 24-base crops",
+     "25 to 75 Dough",
+     "Tooltip rack table",
+     "Regular 12 to 36"
+    ],
+    [
+     "1-star fish and bugs",
+     "Roughly 7 to 67 Dough depending on species",
+     "Tooltip rack table",
+     "More stars and Radiant variants raise both ends"
+    ],
+    [
+     "3-star Zebrafish",
+     "Listed at 70 Dough on the owner's rack, offered free on the board",
+     "Tooltip Trading Outpost, Europe, about Dec 9 2026",
+     "The only live offer visible on Dec 14; boards for other servers were empty"
+    ],
+    [
+     "Crop prices",
+     "6 to 48 Dough per regular crop",
+     "Greenmarket band",
+     "Fan boards exist mainly to find planets near the 200% end"
+    ]
+   ]
+  },
+  {
+   "title": "Shops: what each sells and when it restocks",
+   "columns": [
+    "Shop",
+    "Currency",
+    "Where",
+    "Stock",
+    "Restock / rotation"
+   ],
+   "rows": [
+    [
+     "Glenn's Goods",
+     "Dough",
+     "Your planet (yellow Loomix truck, later a built shop)",
+     "Clothing (about 376 pieces), furniture and home goods (357), flooring and walls, dividers, fences, paths, a themed set, seeds, ingredients, Inspo gift boxes",
+     "Daily at 06:00 server time. Each planet rolls its own items. More shelves and more picks per day as the shop levels (1 to 3)."
+    ],
+    [
+     "Greenmarket",
+     "Pays Dough",
+     "Crates beside Glenn's stall",
+     "Buys 3 crops",
+     "Prices 12:00 and 20:00 (maybe 04:00); crops change about weekly at 06:00"
+    ],
+    [
+     "Loomix Mart",
+     "Footprints",
+     "Plaza machine, phone, or the Starsea Voyage departure screen",
+     "Daily New shelves (outfits, tops, bottoms, hats, footwear, socks/accessories, hairstyles, eye styles, Inspo cards, umbrellas/handhelds), permanent Trendy Picks and Stellar Paths, Star Anchors, Housing Services",
+     "Daily New: 1 item per shelf per day. Permanent shelves always in stock, max 5 per item."
+    ],
+    [
+     "Housing Services ('Loomix Homes' in beta wikis)",
+     "Dough",
+     "Talk to Mobai / Loomix Mart",
+     "House upgrades 1,200 / 5,000 / 50,000 / 50,000",
+     "No rotation; each build takes 1 day and needs a Home Rating"
+    ],
+    [
+     "Prize Kiosk",
+     "Bazaar Jelly and Kudos Jelly",
+     "Near the stage at the Galactic Bazaar",
+     "Handy Picks (31 reactions at 15 to 50, Hat-Trick tickets), Bazaar Style clothing/hair/eyes (30 to 1,750), instruments (60 to 120), Bazaar furniture (10 to 800)",
+     "Launch data shows no rotation: fixed list, 1 of each. Beta wiki said sections reset daily; only the ticket price clearly resets daily."
+    ],
+    [
+     "Neighbor Wardrobe",
+     "Neighbor Outfit Tokens",
+     "Through Glenn or the vending machine behind his clothing section",
+     "172 outfits Neighbors can wear (30 to 2,330), plus 4 Winter Banquet pieces (1,000 to 1,500) until Feb 28 2027",
+     "Fixed list; up to 10 per item"
+    ],
+    [
+     "Giftarium",
+     "Omni-Vouchers",
+     "Inside the Omni-Gallery (Roofus)",
+     "16 souvenirs at 15 to 120",
+     "8 always on display, 8 rotate daily; more display stands unlock through creature research"
+    ],
+    [
+     "Curio Emporium",
+     "Real money / Starberries",
+     "Phone app",
+     "Starberry packs, passes, whistle bundles, Spellbubble",
+     "Bundles tied to the current Starsea Call pools"
+    ],
+    [
+     "Pool exchange counters",
+     "Yarn, Blocks, Curio Cloth, Curio Blocks",
+     "Inside each Starsea Call pool",
+     "That pool's pieces",
+     "Close with the pool; currencies carry over"
+    ],
+    [
+     "Dorjelang's Lucky Hat Box",
+     "Dough",
+     "Neighbor service at Bond 2 / 4 / 6",
+     "Random hat from 10 / 15 / 20",
+     "Every hat equally likely; protected against duplicates"
+    ],
+    [
+     "Neighbors selling spare items",
+     "Dough",
+     "Random neighbor offers",
+     "A spare item at 95% of base, haggle down to 90%, 70%, then as low as 10% (more steps at higher Bond)",
+     "Not scheduled"
+    ],
+    [
+     "Islet Self-Service Vending Cart",
+     "Not recorded",
+     "Starsea islets (Driftingale Travel Agency)",
+     "Not recorded",
+     "Listed by a beta-era wiki only"
+    ],
+    [
+     "Event shops",
+     "Event currency",
+     "Open with events",
+     "Event items",
+     "Time-limited"
+    ],
+    [
+     "Travelling merchants / visiting vendors",
+     "-",
+     "-",
+     "None found in any source",
+     "If they exist they are undocumented as of Dec 14 2026"
+    ]
+   ]
+  },
+  {
+   "title": "Glenn's Goods shelves in detail",
+   "note": "From Miracle Parade's shops dataset (game data, launch build). Tooltip summarizes the same thing as tabs: Level 1 shows 9 of 518 clothing and furniture items a day; Levels 2 and 3 show 10 of 79 planet-building items and 11 to 16 of about 700 store-shelf items.",
+   "columns": [
+    "Shelf",
+    "Items in pool",
+    "Price range (Dough)",
+    "Shown per day",
+    "Max per purchase",
+    "Shop level"
+   ],
+   "rows": [
+    [
+     "Featured outfits (dinosaur onesies)",
+     "5",
+     "17,500",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "Tops and dresses",
+     "129",
+     "280 to 1,100",
+     "1 to 2 by shop level",
+     "1",
+     "1 (51 items), 2 (78 items)"
+    ],
+    [
+     "Bottoms",
+     "80",
+     "230 to 450",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "Footwear",
+     "40",
+     "200 to 580",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "Socks",
+     "41",
+     "100 to 360",
+     "1 to 2",
+     "1",
+     "1"
+    ],
+    [
+     "Face items and accessories",
+     "37",
+     "130 to 380",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "Hats",
+     "44",
+     "230 to 490",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "Furniture",
+     "96",
+     "230 to 1,260",
+     "1 to 3 by shop level",
+     "1",
+     "1 to 3"
+    ],
+    [
+     "Home goods and decor",
+     "261",
+     "100 to 1,620",
+     "1 to 3 by shop level",
+     "1",
+     "1 to 3"
+    ],
+    [
+     "Flooring",
+     "25",
+     "350 to 2,700",
+     "1 to 2",
+     "1",
+     "1"
+    ],
+    [
+     "Walls",
+     "21",
+     "350 to 2,700",
+     "1 to 2",
+     "1",
+     "1"
+    ],
+    [
+     "Room dividers",
+     "8",
+     "50",
+     "1 to 2",
+     "10",
+     "1"
+    ],
+    [
+     "Fences",
+     "11",
+     "20 to 40",
+     "1 to 2",
+     "100",
+     "1"
+    ],
+    [
+     "Garden walls",
+     "2",
+     "100 to 140",
+     "1",
+     "100",
+     "1"
+    ],
+    [
+     "Paths",
+     "12",
+     "800 to 1,000",
+     "1",
+     "1",
+     "2"
+    ],
+    [
+     "Themed furniture set (Redcap Grove)",
+     "10",
+     "1,600 to 3,800",
+     "1",
+     "1",
+     "3"
+    ],
+    [
+     "Ingredients and supplies (Meat, Egg, Milk 10; Color Can 20; Grassy Ramp 800)",
+     "5",
+     "10 to 800",
+     "Always in stock once unlocked",
+     "10 (Color Can 5)",
+     "1"
+    ],
+    [
+     "Flower and tree seeds",
+     "29",
+     "2",
+     "Always in stock once unlocked",
+     "20",
+     "1"
+    ],
+    [
+     "Crop seeds",
+     "11 always + 3 daily picks from 13",
+     "2",
+     "Always, plus 3 daily picks",
+     "20",
+     "1"
+    ],
+    [
+     "Inspo gift boxes (Hexia / Taffeh I to III)",
+     "6",
+     "50",
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "Temporary half-price offers",
+     "36",
+     "50 to 590",
+     "Temporary offers",
+     "10",
+     "1"
+    ]
+   ]
+  },
+  {
+   "title": "Loomix Mart shelves in detail",
+   "note": "Pools and prices from Miracle Parade; per-day chances from Tooltip.gg's reading of the game's weights.",
+   "columns": [
+    "Shelf",
+    "Items in pool",
+    "Price (Footprints)",
+    "Chance to appear per day",
+    "Rule"
+   ],
+   "rows": [
+    [
+     "Starter picks (Fragrant Flowerbox #1 400, Sleepymoon Nightgown 1,500, New Rain Sun Hat 900)",
+     "3",
+     "400 to 1,500",
+     "Always",
+     "Max 5 each"
+    ],
+    [
+     "Featured outfits",
+     "16",
+     "2,000 to 7,700",
+     "1 in 16",
+     "1 a day"
+    ],
+    [
+     "Tops and dresses",
+     "15",
+     "1,500 to 3,000",
+     "1 in 15",
+     "1 a day"
+    ],
+    [
+     "Bottoms",
+     "12",
+     "1,000 to 1,500",
+     "1 in 12",
+     "1 a day"
+    ],
+    [
+     "Hats",
+     "18",
+     "900 to 2,200",
+     "1 in 18",
+     "1 a day"
+    ],
+    [
+     "Footwear",
+     "21",
+     "700 to 2,500",
+     "1 in 21",
+     "1 a day"
+    ],
+    [
+     "Socks and accessories",
+     "19",
+     "800 to 2,000",
+     "1 in 19",
+     "1 a day"
+    ],
+    [
+     "Hairstyles",
+     "14",
+     "2,500",
+     "1 in 14",
+     "1 a day"
+    ],
+    [
+     "Eye styles",
+     "11",
+     "1,500",
+     "1 in 11",
+     "1 a day"
+    ],
+    [
+     "Inspo cards (bridges, steps, slopes)",
+     "12",
+     "500",
+     "1 in 12",
+     "1 a day"
+    ],
+    [
+     "Umbrellas and handhelds",
+     "9",
+     "700 to 900",
+     "1 in 9",
+     "1 a day"
+    ],
+    [
+     "Trendy Picks (Daisy set, Windwhisper Creek Waterwheel)",
+     "12",
+     "300 to 3,000",
+     "Always",
+     "Max 5 each"
+    ],
+    [
+     "Stellar Paths",
+     "17",
+     "2,000 to 2,200",
+     "Always (no rotation recorded)",
+     "Max 5 each"
+    ],
+    [
+     "Star Anchor",
+     "-",
+     "First 2 free, then 300",
+     "Always",
+     "3 a day once unlocked (beta: 100 then 200)"
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  "Check the Greenmarket after 12:00 and again after 20:00 server time; sell only when a wanted crop is well above its base price (12 or 24).",
+  "Harvest inside the current buying period. Crops picked before the period started sell for half.",
+  "You can only sell 50 of each wanted crop per day at home, so line up one or two friends' planets with good prices for the overflow.",
+  "Unlock the Price Forecast (sell 800 Dough of crops) early; wheat, rice and pepper can be planted the day before a spike, the 2-day crops need a head start.",
+  "At base prices every 3-harvest crop earns the same, so plant whatever this week's and next week's buying windows want.",
+  "The shoreline is the best early money: 3-star lobsters and crabs top the price tables at around 290 to 360 Dough.",
+  "Always donate the first of a species before selling; sell duplicates at the highest star rating and cook with the 1-star ones.",
+  "Cook the StarDash dish before accepting the order so the timer never matters, and take all 3 orders every day.",
+  "Raise one or two cheap dishes to high proficiency; a proficient dish sells for more than its ingredients.",
+  "When a Neighbor offers to buy from you, haggle: at Bond 5 and above the last successful step pays ten times the base price.",
+  "Do not sell wood, sap or ore for money; they are worth single digits and every upgrade needs them.",
+  "Use all three High-Value Furniture Buybacks before Glenn's shop building is finished; they stop after that.",
+  "Trading Rack prices are locked between half and one and a half times base value, so nobody can scam you and nobody gets rich from racks.",
+  "Each visitor can make only 3 rack purchases a day; stock the items people actually need (ore, sap, hybrid flowers).",
+  "Lucasprouts are the only free route to gacha calls: 60 for a Sea Whistle, 80 for a Curio Sea Whistle. Pick one pool before converting.",
+  "Whistles, Curio Cloth and Curio Blocks carry over, so saving costs nothing; check each pool's end date first.",
+  "If you spend at all: the $0.99 pack unlocks the Puffy Mushroom Outfit, and the $2.99 monthly pass is the best value (about 17 Curio calls).",
+  "Log in at least every 3 days with the monthly pass or the stored Lucasprouts are lost.",
+  "The first purchase of each Starberry pack size is doubled once, so first purchases of different sizes beat repeating one size.",
+  "The half-price whistle bundle (5 Curio Sea Whistles for 200 Starberries) is limited to one and shared across pools.",
+  "Bazaar Jelly is capped at about 80 a day; the jelly-covered fish in the Bazaar river are a quiet way to fill it.",
+  "Grab the free Hat-Trick Magic Ticket at the Prize Kiosk every day; extra tickets are only 2 Jelly.",
+  "Buy the 2 free Star Anchors first; paid ones cost Footprints, which are otherwise only for cosmetics.",
+  "Glenn's stock is different on every planet and rerolls at 06:00, so visiting open planets by Star Code is how you hunt a specific item.",
+  "You cannot trade across regional servers; check a listing's server before copying its Star Code.",
+  "Avoid third-party top-up and account sellers; HoYoverse treats them as violations and a refund can lock your premium balance."
+ ],
+ "sources": [
+  "https://api.miracleparade.com/v1/datasets/calendar",
+  "https://api.miracleparade.com/v1/datasets/shops",
+  "https://api.miracleparade.com/v1/datasets/currencies",
+  "https://api.miracleparade.com/v1/currency",
+  "https://api.miracleparade.com/v1/shop",
+  "https://api.miracleparade.com/v1/banner",
+  "https://miracleparade.com/developers",
+  "https://miracleparade.com/market",
+  "https://miracleparade.com/tools/trade-board",
+  "https://miracleparade.com/guides/starsea-call",
+  "https://miracleparade.com/data/starsea-call-pools",
+  "https://miracleparade.com/data/greenmarket-crops",
+  "https://miracleparade.com/data/neighbor-services",
+  "https://miracleparade.com/data/ranks-and-collectibles",
+  "https://miracleparade.com/data/daily-tasks",
+  "https://miracleparade.com/data/upgrades",
+  "https://miracleparade.com/data/season-of-snowfall",
+  "https://miracleparade.com/data/events",
+  "https://tooltip.gg/petit-planet/",
+  "https://tooltip.gg/petit-planet/trading/",
+  "https://tooltip.gg/petit-planet/trading/racks/",
+  "https://tooltip.gg/petit-planet/trading/glenn/",
+  "https://tooltip.gg/petit-planet/shops/",
+  "https://tooltip.gg/petit-planet/starsea-call/",
+  "https://tooltip.gg/petit-planet/tools/crop-calculator/",
+  "https://gamewith.ai/petitplanet/en/articles/greenmarket-guide",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-get-dough",
+  "https://gamewith.ai/petitplanet/en/articles/stardash-guide",
+  "https://gamewith.ai/petitplanet/en/articles/sell-furniture-for-more",
+  "https://gamewith.ai/petitplanet/en/articles/in-game-purchases",
+  "https://gamewith.ai/petitplanet/en/articles/planet-nurturing-pass",
+  "https://gamewith.ai/petitplanet/en/articles/starsea-call-guide",
+  "https://gamewith.ai/petitplanet/en/articles/bazaar-jelly",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-get-lucasprouts",
+  "https://gamewith.ai/petitplanet/en/articles/footprints-farming",
+  "https://gamewith.ai/petitplanet/en/articles/daily-tasks",
+  "https://gamewith.ai/petitplanet/en/articles/multiplayer-guide",
+  "https://gamewith.ai/petitplanet/en/articles/neighbor-wardrobe-guide",
+  "https://www.theclick.gg/petit-planet-greenmarket/",
+  "https://www.theclick.gg/petit-planet-starmigo-market/",
+  "https://petitplanetwiki.net/currencies/",
+  "https://petitplanetwiki.net/make-dough/",
+  "https://petitplanetwiki.net/shops/",
+  "https://petitplanetdex.com/guides/marketplace",
+  "https://gameta.gg/petit-planet/",
+  "https://dotgg.gg/petit-planet/new-arrivals-at-the-curio-emporium/",
+  "https://www.topuplive.com/news/petit-planet-season-pass-guide.html",
+  "https://apps.apple.com/us/app/petit-planet/id6776621908",
+  "https://act.hoyoverse.com/planet/event/e20261204market-r3pqf8/index.html"
+ ]
+}

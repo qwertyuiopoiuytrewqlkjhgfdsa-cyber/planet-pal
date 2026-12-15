@@ -1,0 +1,2449 @@
+{
+ "topic": "Characters, Tools, Housing & Progression",
+ "tables": [
+  {
+   "title": "Every character",
+   "note": "Launch (v1.0) has 10 recruitable Neighbors plus 5 story Coordinators; Frostia and Nerina exist in data but have no launch route. 'Shore-Dwellers' are a creature category (crabs, clams, etc.), not characters. Species come from one third-party guide and are not official.",
+   "columns": [
+    "Name",
+    "Kind",
+    "Role / personality",
+    "Galaxy",
+    "How to meet / invite",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Mobai",
+     "Coordinator (story NPC)",
+     "Life Coordinator; calm tea-drinking guide who runs Loomix Homes housing services, hands out Building Kits and rates your home. Sheepdog-like (species per LDShop guide only (single source))",
+     "None listed",
+     "Joins automatically at the start of the story; lives at The Camp",
+     "No Bond track, uses no Neighbor slot. Birthday Feb 19. Gives a cake recipe on your own birthday"
+    ],
+    [
+     "Elsasani",
+     "Coordinator (story NPC)",
+     "Starsea Racer; runs the pier/Station and launches Starsea Voyages; teaches beachcombing",
+     "None listed",
+     "Story character from day 1",
+     "No Bond track, no slot. Birthday Feb 14. Species not documented"
+    ],
+    [
+     "Glenn",
+     "Coordinator (story NPC)",
+     "Shopkeeper of Glenn's Goods (Dough shop: seeds, clothes, furniture). Squirrel-like (species per LDShop guide only (single source))",
+     "None listed",
+     "Story character from day 1; shop starts as a stall and becomes a store",
+     "No Bond track, no slot. Birthday May 1. Buys one furniture piece a day at a premium for the first 3 days (player reports)"
+    ],
+    [
+     "Mors",
+     "Coordinator (story NPC)",
+     "Curator of the Omni-Gallery; takes creature donations and runs a daily trivia question",
+     "None listed",
+     "Arrives through the story (Ecohouse memo on day 1)",
+     "No Bond track, no slot. Birthday Dec 8. Species not documented"
+    ],
+    [
+     "Trixie",
+     "Coordinator (story NPC)",
+     "Anchor of the Shortwave News Buzz broadcast, helped by Kookoo",
+     "None listed",
+     "Arrives later in the story; her quest chain gates Luca Arbor level 25",
+     "No Bond track, no slot. Birthday not recorded"
+    ],
+    [
+     "Yunguo",
+     "Neighbor (starter)",
+     "Cultivator; jumpy, farming-obsessed. Red panda (species per LDShop guide only (single source)). Voyage: Harvesting Expert, Bug-catching Enthusiast",
+     "Hexia",
+     "First Neighbor for everyone, met in the story memo 'First Meeting with Yunguo'. Reaches Bond 3 through the memo 'Yunguo's Wishes' (give a Tomato)",
+     "Gives you the Shovel and Watering Bucket. Waters your crops at Bond 5; Crop Garden at Bond 8. Birthday Sep 19. Female"
+    ],
+    [
+     "Isaki",
+     "Neighbor",
+     "Battle Beetle Trainer; small, fiery, never gives up. Shiba Inu (species per LDShop guide only (single source)). Voyage: Bug-catching Expert; weak at fishing",
+     "Hexia",
+     "Second Neighbor if you start in Hexia (memo 'Another Mysterious Visitor'); otherwise Insect Chorus Islet encounter in Hexia Zone H83",
+     "Beetle battles; Epic Beetle Brawl at Bond 8. Birthday Jul 22. Male"
+    ],
+    [
+     "Msafiri",
+     "Neighbor",
+     "Adventure Guide; cheerful explorer with big ears. Caracal (species per LDShop guide only (single source)). Voyage: Woodcutting and Fishing Expert",
+     "Taffeh",
+     "Second Neighbor if you start in Taffeh (memo 'The Fallen Mysterious Visitor'); otherwise Treelodge Islet encounter in Taffeh Zone T31",
+     "Co-op Expeditions (from Bond 5 per one guide). Building Kit is 6x6 instead of 5x6. Birthday Aug 8. Male"
+    ],
+    [
+     "Dorjelang",
+     "Neighbor",
+     "Hatmaker; quiet, burly craftsman who makes lucky hats. Yak (species per LDShop guide only (single source)). Voyage: Woodcutting Expert; weak at bug catching",
+     "Hexia",
+     "Duskshore Islet encounter, Hexia Zone H83; meet twice, finish his memo, invite at Bond 3",
+     "Sells one Hat Gift Box per day from Bond 2 (Hatmaker's Lucky Hat). Birthday May 2. Male"
+    ],
+    [
+     "Manna",
+     "Neighbor",
+     "Action Actor; Wing Chun performer who dreams of hero roles. Voyage: Mining and Woodcutting Expert",
+     "Hexia",
+     "Improv Reel Islet encounter, Hexia Zone H83",
+     "Wing Chun sparring (Bond 6 per one guide). Birthday Feb 22. Female. Species not documented"
+    ],
+    [
+     "Harpeno",
+     "Neighbor",
+     "Starsea Patrol Officer; strict about rules but protective. Harpy eagle (species per LDShop guide only (single source)). Voyage: Bug-catching Expert; weak at fishing",
+     "Taffeh",
+     "Patrol Crossing Islet encounter, Taffeh Zone T31",
+     "Starsea Traffic Quiz at Bond 6. Birthday Dec 7. Female"
+    ],
+    [
+     "Tika",
+     "Neighbor",
+     "Agriculture Student; tiny avocado (palta) grower who insists she is grown-up. Alpaca (species per LDShop guide only (single source)). Voyage: Beachcombing and Harvest Expert",
+     "Taffeh",
+     "Fruit-Laden Islet encounter, Taffeh Zone T31",
+     "Clears Wildgrass / weeding lessons (Bond 4 per one guide). Birthday Aug 16. Female"
+    ],
+    [
+     "Heyu",
+     "Neighbor (seasonal)",
+     "Hot Spring Innkeeper; calm fortune-teller with a feather fan. Red-crowned crane (species per LDShop guide only (single source)). Voyage: Harvest Expert; weak at fishing, bugs, beachcombing",
+     "Hexia",
+     "Season of Snowfall only: Home of Yesteryear Islet, Hexia Zone H84. Meet twice and reach Bond 2 before the season ends (Feb 22, 2027 05:59 UTC+8)",
+     "Miss the deadline and he can no longer be invited. Keepsakes use Snowspring Archiboo. Birthday Feb 15. Male"
+    ],
+    [
+     "Medowlyn",
+     "Neighbor (seasonal)",
+     "Plushie Designer; gentle, turns memories into plushies. Sheep (species per LDShop guide only (single source)). Voyage: Beachcombing, Harvest, Woodcutting Enthusiast",
+     "Norvan",
+     "Season of Snowfall only: Cloudslumber Islet, Hexia Zone H84; same two-meetings + Bond 2 deadline",
+     "Plushie Exchange from Bond 2 (one guide). Loves Wildgrass. Birthday Jul 5. Female"
+    ],
+    [
+     "Rebella",
+     "Neighbor (seasonal)",
+     "Gemsmith; rebellious free spirit who loves stew. Voyage: Mining Expert; weak at harvesting",
+     "Norvan",
+     "Season of Snowfall only: Mineral Maze Islet, Hexia Zone H84; same deadline",
+     "Lucky Lodes / stone guessing at Bond 4. Birthday Feb 9. Female. Species not documented"
+    ],
+    [
+     "Frostia",
+     "Neighbor (not confirmed at launch)",
+     "Mystic Scholar; stargazing thesis writer. Three-tailed fox (species per LDShop guide only (single source))",
+     "Norvan",
+     "No launch route published. Seen in test builds only; her galaxy cannot be visited yet",
+     "Birthday Sep 9. Six-stage keepsake track ending in a wave skin (beta record). Treat as upcoming"
+    ],
+    [
+     "Nerina",
+     "Neighbor (not confirmed at launch)",
+     "Composer; sea-themed musician",
+     "Pashah",
+     "No launch route published; her house order was removed from the shop in the Final Beta",
+     "Birthday Jun 8. Keepsake track priced in Dough, ends in the Luminescent Waves fruit (beta record). Treat as upcoming"
+    ],
+    [
+     "Kookoo",
+     "Helper NPC",
+     "Trixie's assistant on the news broadcast",
+     "-",
+     "Appears with Trixie",
+     "Not a Neighbor"
+    ],
+    [
+     "Roofus",
+     "Shop NPC",
+     "Runs the Giftarium gift shop inside the Omni-Gallery (Omni-Voucher currency)",
+     "-",
+     "Available once the Omni-Gallery opens",
+     "Not a Neighbor"
+    ],
+    [
+     "Archiboo",
+     "Collectible creature",
+     "Small visitors drawn by your daily Footprints activity; you hand them to Neighbors for Keepsakes",
+     "-",
+     "Appear on your planet each day until they 'rest'; daily amount is capped",
+     "White Archiboo for regular Neighbors, Snowspring Archiboo for the three seasonal ones"
+    ],
+    [
+     "Nalo",
+     "AI NPC (Galactic Bazaar)",
+     "Manager/barista of Cafe Untamed; free-typed conversation, remembers earlier chats",
+     "-",
+     "Visit Cafe Untamed in the Galactic Bazaar; the private room is where chats happen (friends by invitation)",
+     "Some guides spell the name Naro or Nala. Memory keeping is opt-in; interviews mention a toggle to switch AI features off (not shown in official material)"
+    ],
+    [
+     "Aleo",
+     "Bazaar host",
+     "Stage host: Beat Boogie rhythm game and Pitch & Profit auction show",
+     "-",
+     "Aleo's Stage in the Galactic Bazaar",
+     "Pays Bazaar Jelly"
+    ],
+    [
+     "Civilla",
+     "Bazaar host",
+     "Runs the Hat-Trick Magic Wheel",
+     "-",
+     "Galactic Bazaar; one free ticket a day, more for 2 Jelly each",
+     "Sometimes misspelled Sevilla"
+    ],
+    [
+     "Riffe",
+     "Bazaar host",
+     "Campfire host: Story Soup and Word Soup group games",
+     "-",
+     "Riffe's Story Circle at the Bazaar campfire",
+     "A conference talk describes a campfire host among the AI-driven Bazaar characters (unconfirmed in official English material)"
+    ],
+    [
+     "Goodman",
+     "Bazaar NPC",
+     "Entrance notice board and a daily interview that pays Bazaar Jelly",
+     "-",
+     "Galactic Bazaar entrance",
+     "-"
+    ],
+    [
+     "Nimue",
+     "Bazaar NPC",
+     "Hair magician who runs the Spell Salon (hair dye) and a periodic flower-for-Spellbubble exchange",
+     "-",
+     "Spell Salon in the Galactic Bazaar",
+     "-"
+    ],
+    [
+     "Fella",
+     "Bazaar NPC",
+     "Listed among other Bazaar characters; role not described in sources read",
+     "-",
+     "Galactic Bazaar",
+     "Unconfirmed details"
+    ],
+    [
+     "Starmigos / visitors",
+     "Other players",
+     "Friends and Star Code visitors who can shop, water flowers and (with permission) gather on your planet",
+     "-",
+     "Yoohoo app, Star Codes, Galactic Bazaar",
+     "Up to 7 visitors on one planet"
+    ]
+   ]
+  },
+  {
+   "title": "Neighbor slots and moving in",
+   "columns": [
+    "Topic",
+    "What the sources say",
+    "Confidence"
+   ],
+   "rows": [
+    [
+     "Steps to move someone in",
+     "1) Meet on their Encounter Islet (Bond 1, contact swap). 2) Meet again anywhere in the Starsea (Bond 2, can invite for visits). 3) Fill the Bond bar and finish their named memo task (Bond 3). 4) Ask them to move in, get their Building Kit from Mobai, place it, then call them over; a welcome party follows",
+     "Confirmed by several launch guides (one guide says the contact swap only happens at the second meeting)"
+    ],
+    [
+     "Encounter islets",
+     "Random chance when landing; the islet disappears after the first greeting, later meetings happen on other islets in the same zone",
+     "Confirmed"
+    ],
+    [
+     "Visit invitations",
+     "From Bond 2 you can invite a Neighbor to visit through Starcove; 2 invitations per day. They may also ask to visit",
+     "Confirmed (GameWith)"
+    ],
+    [
+     "Extra slots",
+     "Luca Arbor levels 17, 24, 28 and 31 each add +1 Neighbor Capacity",
+     "Confirmed"
+    ],
+    [
+     "Starting capacity / max total",
+     "Not stated exactly. One guide says fewer than the 10-Neighbor roster fit, and that the beta cap was 9",
+     "Unconfirmed"
+    ],
+    [
+     "Coordinators",
+     "Mobai, Elsasani, Glenn, Mors and Trixie never use a slot",
+     "Confirmed"
+    ],
+    [
+     "Moving a Neighbor out",
+     "One launch guide says there is no eviction option, so invites are permanent. No official statement found",
+     "Single source"
+    ],
+    [
+     "Seasonal Neighbors",
+     "Heyu, Medowlyn, Rebella: two Starsea meetings and Bond 2 before Feb 22, 2027, or they cannot be invited. Once moved in they stay",
+     "Confirmed"
+    ],
+    [
+     "Voyage party",
+     "Up to 2 Neighbors per Starsea Voyage; commands: Follow, Wait Here, Explore Freely, Gathering",
+     "Confirmed"
+    ],
+    [
+     "Building Kit size",
+     "5x6 for most (Yunguo, Isaki); 6x6 for Msafiri. Houses can be moved later in Planet Building",
+     "Confirmed"
+    ]
+   ]
+  },
+  {
+   "title": "Bond levels",
+   "note": "A full Bond bar is not enough: each level also needs its condition (a named memo task or another Starsea meeting), shown in Starcove. No 'BFF outfit' or 'secret recipe' reward by those names was found; instead Neighbors teach recipes (10 Neighbors teach 13 dishes) and Keepsakes give outfits/furniture.",
+   "columns": [
+    "Level",
+    "Rank name",
+    "EXP to next (beta record)",
+    "Unlock"
+   ],
+   "rows": [
+    [
+     "1",
+     "Familiar Face",
+     "0",
+     "Exchange contacts; profile visible in Starcove"
+    ],
+    [
+     "2",
+     "Familiar Face",
+     "0",
+     "Meet casually: invite them to visit your planet (some perks start here, e.g. Dorjelang's daily hat box)"
+    ],
+    [
+     "3",
+     "Like-Minded Buddy",
+     "20",
+     "Invite to Move In; shared diary after they settle"
+    ],
+    [
+     "4",
+     "Like-Minded Buddy",
+     "29",
+     "Take photos together (up to 6 Neighbors in one shot)"
+    ],
+    [
+     "5",
+     "Like-Minded Buddy",
+     "29",
+     "Recommend outfits (dress them with Neighbor Wardrobe clothes); Yunguo waters crops"
+    ],
+    [
+     "6",
+     "Heartfelt Bond",
+     "39",
+     "Homi Decor: redecorate their house for rewards"
+    ],
+    [
+     "7",
+     "Heartfelt Bond",
+     "49",
+     "Invite to hang out / accompany you and take commands"
+    ],
+    [
+     "8",
+     "Top rank (name not confirmed; one guide calls it Friendship Flower)",
+     "-",
+     "Exclusive title for that Neighbor; top perks such as Yunguo's Crop Garden and Isaki's Epic Beetle Brawl"
+    ]
+   ]
+  },
+  {
+   "title": "Bond gains and gift rules",
+   "note": "Daily reset is 06:00 server time.",
+   "columns": [
+    "Action",
+    "Bond gained",
+    "Limit / condition",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Daily chat",
+     "1-2",
+     "Only the first chat each server day counts",
+     "Beta record, matches launch guides"
+    ],
+    [
+     "Loved gift",
+     "2-4",
+     "One gift per Neighbor per day",
+     "Beta record"
+    ],
+    [
+     "Liked gift (often a colour, material or dish type)",
+     "1-2",
+     "Shares the one-gift limit",
+     "Beta record"
+    ],
+    [
+     "Neutral gift",
+     "1",
+     "Shares the one-gift limit",
+     "Beta record"
+    ],
+    [
+     "Disliked gift",
+     "0",
+     "Handed back; still uses the day's gift. Most sources say no Bond loss, one guide warns it can lower Bond",
+     "Conflicting"
+    ],
+    [
+     "Item a Neighbor asked for from Glenn's Goods",
+     "4",
+     "They must have mentioned wanting it in a chat",
+     "Beta record"
+    ],
+    [
+     "Dinner party",
+     "1-2 plus a gift",
+     "Needs Cooking Skill Lv.5, a settled Neighbor, a table, 2 chairs, 2 themed dishes; 1 guest per day",
+     "Launch guide"
+    ],
+    [
+     "Bond memo tasks",
+     "Level-up trigger",
+     "E.g. Yunguo's Wishes (Lv.3), Yunguo's Talisman (Lv.5)",
+     "Launch guide"
+    ],
+    [
+     "Neighbor-face Vignettes",
+     "One-time boost",
+     "First completion of a Vignette showing that Neighbor's icon",
+     "Launch guide"
+    ],
+    [
+     "Meeting again in the Starsea",
+     "Boost / level condition",
+     "Random timing; sail in their zone",
+     "Launch guide"
+    ],
+    [
+     "Homi Decor first 3-star result",
+     "One-time boost (+5 in beta record)",
+     "Bond 6 needed",
+     "Launch guide + beta record"
+    ],
+    [
+     "Gift on the Neighbor's birthday",
+     "Bonus claimed by one guide",
+     "Another site says launch notices describe no birthday bonus",
+     "Conflicting / unconfirmed"
+    ],
+    [
+     "Heartbeat Bottle item and 'Gravity Day' double-gift day",
+     "Claimed by one guide",
+     "Not seen in other sources",
+     "Unconfirmed"
+    ]
+   ]
+  },
+  {
+   "title": "Neighbor perks and friendship tracks",
+   "note": "Perk levels marked 'one guide' come from a single launch guide.",
+   "columns": [
+    "Neighbor",
+    "Unique perk",
+    "Personal track (milestones)",
+    "Keepsake final reward (Luca Fruit)"
+   ],
+   "rows": [
+    [
+     "Yunguo",
+     "Bond 5 waters crops; Bond 8 Crop Garden",
+     "Crops 10 / 50 / 100",
+     "Bamboo Brooks (river colour)"
+    ],
+    [
+     "Isaki",
+     "Beetle battles; Bond 8 Epic Beetle Brawl",
+     "Beetle Battles 3 / 20 / 50",
+     "Pawprint Sigil (sky decoration)"
+    ],
+    [
+     "Msafiri",
+     "Co-op Expeditions",
+     "Expeditions 3 / 20 / 50",
+     "Echoing Star Sigil (sky decoration)"
+    ],
+    [
+     "Dorjelang",
+     "Bond 2 daily Hat Gift Box",
+     "Hats 3 / 20 / 50",
+     "Crimsoncloud Cliffs (cliffs)"
+    ],
+    [
+     "Manna",
+     "Wing Chun sparring",
+     "Wing Chun 3 / 20 / 50",
+     "Wing Chun Flow (river colour)"
+    ],
+    [
+     "Harpeno",
+     "Bond 6 Starsea Traffic Quiz",
+     "Quiz 3 / 20 / 50",
+     "Skywoven Plume (constellation)"
+    ],
+    [
+     "Tika",
+     "Weeding help / lessons",
+     "Weeding lessons 50 / 150 / 300",
+     "Mossy Reef (reef colour)"
+    ],
+    [
+     "Rebella",
+     "Bond 4 Lucky Lodes stone guessing",
+     "Stones 3 / 20 / 50",
+     "Iridescent Cliffs (cliffs)"
+    ],
+    [
+     "Medowlyn",
+     "Plushie Exchange (Bond 2, one guide)",
+     "Not recorded",
+     "Drowsy Cloudlet (clouds)"
+    ],
+    [
+     "Heyu",
+     "Not confirmed",
+     "Not recorded",
+     "Soaring Crane (clouds)"
+    ],
+    [
+     "All invited Neighbors",
+     "Shared tracks",
+     "Chat 10/30/50/100/150; Gifts 2/20/50; Neighbor Events 2/20/50; Voyages together 3/20/50",
+     "Each track counts separately; Journey stars in Starcove pay 100 Footprints each"
+    ]
+   ]
+  },
+  {
+   "title": "Keepsakes",
+   "columns": [
+    "Topic",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "How it works",
+     "In Starcove > Neighbor Keepsakes you hand over White Archiboo to buy stages in order"
+    ],
+    [
+     "Stage pattern (beta record)",
+     "Odd stages: furniture or a reaction; even stages: Lucasprouts; stage 8: a planet-wide Luca Fruit. GameWith counts 11 tiers for Yunguo, Msafiri and Harpeno at launch"
+    ],
+    [
+     "Known Yunguo costs",
+     "Tier 1: 1 Archiboo for 200 Dough; Tier 2: 32 for a bamboo bed canopy; Tier 3: 16 for 10 Lucasprouts; Tier 4: 48 for the Baduanjin reaction"
+    ],
+    [
+     "First tier for Msafiri / Harpeno",
+     "8 White Archiboo each"
+    ],
+    [
+     "Seasonal Neighbors",
+     "Heyu, Medowlyn, Rebella use Snowspring Archiboo from Daily Footprints; rewards include an exclusive outfit and a Luca Fruit (Snowspring Waters river colour is the season keepsake fruit)"
+    ],
+    [
+     "Archiboo supply",
+     "Appears as you fill Daily Footprints; stops for the day once it 'rests', so the daily amount is limited"
+    ],
+    [
+     "Lucasprouts",
+     "About 40 per Neighbor keepsake track (beta record)"
+    ]
+   ]
+  },
+  {
+   "title": "Voyage crew specialties",
+   "note": "Expert = best skill, Enthusiast = fairly good. From beta records; take at most 2 Neighbors per voyage.",
+   "columns": [
+    "Neighbor",
+    "Strong at",
+    "Weak at"
+   ],
+   "rows": [
+    [
+     "Yunguo",
+     "Harvesting (Expert), Bug catching",
+     "-"
+    ],
+    [
+     "Isaki",
+     "Bug catching (Expert), Mining, Woodcutting",
+     "Fishing"
+    ],
+    [
+     "Msafiri",
+     "Woodcutting (Expert), Fishing (Expert), Mining, Bug catching",
+     "-"
+    ],
+    [
+     "Dorjelang",
+     "Woodcutting (Expert), Fishing, Beachcombing",
+     "Bug catching"
+    ],
+    [
+     "Manna",
+     "Mining (Expert), Woodcutting (Expert), Beachcombing",
+     "-"
+    ],
+    [
+     "Harpeno",
+     "Bug catching (Expert), Beachcombing, Harvesting",
+     "Fishing"
+    ],
+    [
+     "Tika",
+     "Beachcombing (Expert), Harvest (Expert), Fishing, Bug catching",
+     "-"
+    ],
+    [
+     "Heyu",
+     "Harvest (Expert), Mining, Woodcutting",
+     "Fishing, Bug catching, Beachcombing"
+    ],
+    [
+     "Medowlyn",
+     "Beachcombing, Harvest, Woodcutting",
+     "-"
+    ],
+    [
+     "Rebella",
+     "Mining (Expert), Beachcombing, Fishing",
+     "Harvesting"
+    ]
+   ]
+  },
+  {
+   "title": "Tools",
+   "note": "No source read lists axe, pickaxe, slingshot, vehicles or mounts as separate items: chopping and mining share the Mattock, and Stamina (called Strength in beta) replaces durability. Treat 'no tiers' as 'none documented'.",
+   "columns": [
+    "Tool",
+    "What it does",
+    "How you get it",
+    "Tiers / durability",
+    "Tips and special rules"
+   ],
+   "rows": [
+    [
+     "Fishing Rod",
+     "Cast at fish shadows, pull when the bobber sinks; big sea fish need hold-and-release reeling",
+     "Story memo 'Freshwater Fish Observation' (after 'New Life on the Planet'); catch 5 species to continue",
+     "No tiers or durability found",
+     "A snapped line does not lose the fish. 'Fishing Power' dishes (e.g. Fruit-Infused Fish Stew, Cooking Lv.3) help with tough fish"
+    ],
+    [
+     "Insect Net",
+     "Catch bugs when the yellow icon shows; also catches Shooting Stars",
+     "Story memo 'Insect Observation'; catch 5 species",
+     "No tiers or durability found",
+     "Hold the button to creep with the net raised; selfie camera view or 'Sneaking' dishes stop bugs fleeing"
+    ],
+    [
+     "Shellfish Tongs",
+     "Grab Shore-Dwellers (crabs, clams, shrimp, urchins) on the beach",
+     "Memo 'The Planet's Beach and Sea': find Elsasani on the beach; catch 5 species",
+     "No tiers or durability found",
+     "Species change with season, weather and time of day"
+    ],
+    [
+     "Mattock",
+     "One tool for both chopping trees and mining rocks",
+     "Early story (exact memo not captured; one wiki says Mobai gives it)",
+     "No tiers or durability confirmed; one unverified wiki mentions upgrades",
+     "Trees never disappear and drop up to 3 times a day; rocks break after 5 hits and respawn elsewhere next day. 'Mighty Strike' food (Grain Porridge, Cooking Lv.2) drops everything in one hit"
+    ],
+    [
+     "Shovel",
+     "Till soil, plant seeds, dig up and transplant plants and trees, dig Dirt Mounds",
+     "Given by Yunguo with the Watering Bucket (memo 'Farming 101 With Yunguo')",
+     "No tiers or durability found",
+     "Dirt Mounds (Luca Arbor Lv.9) can drop Meteorite Ore and Radiant Star Inspo Cards. Has a Precision Farming Mode"
+    ],
+    [
+     "Watering Bucket",
+     "Waters up to 6 plots per use; hold while walking to keep watering",
+     "Given by Yunguo with the Shovel",
+     "No tiers or durability found",
+     "'Full Spread I' dishes widen it to 9 tiles for 4 uses. Daily watering prevents pests and helps giant or rare-colour results"
+    ],
+    [
+     "Paint Roller",
+     "Paves outdoor ground with paths and decals; has a precise Painting Mode",
+     "From Mobai in memo 'New Tool for Planet Building' after placing your first bridge ('Build a Better Planet')",
+     "None",
+     "Starts with the Rustic Dirt Path pattern"
+    ],
+    [
+     "Tool Wheel",
+     "Radial menu that holds all tools (Tab on PC); slots can be rearranged",
+     "Available from the first tool",
+     "-",
+     "-"
+    ],
+    [
+     "Pogo Stick",
+     "Named in test-build records only",
+     "Unknown",
+     "Unknown",
+     "Unconfirmed for launch"
+    ],
+    [
+     "Camera + Album",
+     "Photo mode with zoom, selfie view and 8 poses",
+     "Phone apps added during / after the 'Nurture a Planet' chapter",
+     "-",
+     "Photos with Neighbors need Bond 4"
+    ],
+    [
+     "Ol' Trusty Scarecrow",
+     "Farm helper that makes it easier to see which crops need water",
+     "Reward from 'Farming 101 With Yunguo'; also craftable / sold under Glenn's memo tab",
+     "-",
+     "Furniture, not a held tool"
+    ],
+    [
+     "Eco-Tank",
+     "Holds a caught creature so you can donate it later",
+     "Inspo Cards from touring the Aquarium and Insectarium",
+     "-",
+     "Use it to keep first catches before the gallery opens"
+    ],
+    [
+     "Quick Bite Pouch",
+     "3 food slots eaten automatically when Stamina runs out",
+     "Backpack > Consumables",
+     "-",
+     "Every tool swing costs Stamina; at 0 you cannot use tools"
+    ]
+   ]
+  },
+  {
+   "title": "Other gear, toys and apps",
+   "columns": [
+    "Item",
+    "Type",
+    "How to get",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Melody Mini Guitar",
+     "Instrument",
+     "Prize Kiosk in the Galactic Bazaar, 60 Bazaar Jelly",
+     "Beta shop record"
+    ],
+    [
+     "Melody Recorder",
+     "Instrument",
+     "Prize Kiosk, 120 Bazaar Jelly",
+     "Beta shop record"
+    ],
+    [
+     "Maracas, Ukulele, Clarinet, Drums",
+     "Bazaar instruments",
+     "Music Corner in the Galactic Bazaar",
+     "Older beta record; jam with other players"
+    ],
+    [
+     "Starboat",
+     "Voyage vehicle",
+     "Used automatically for Starsea Voyages from Elsasani's pier",
+     "Old vehicle upgrades (Battery Pack, Lumia Booster) were removed before launch"
+    ],
+    [
+     "Star Anchor",
+     "Voyage consumable",
+     "Loomix Mart daily deals: 100 Footprints for the first, 200 each for the 2nd and 3rd; 2 free before the first voyage",
+     "One anchor per islet landing; max 3 bought per day"
+    ],
+    [
+     "Friendship Surprise Box",
+     "Gift item",
+     "DIY Bench: 5 Wildgrass + 2 Broken Seashells",
+     "Leave on a friend's planet"
+    ],
+    [
+     "Balloon Sets",
+     "Toy / decor",
+     "Birthday gifts from settled Neighbors",
+     "-"
+    ],
+    [
+     "Reactions",
+     "Emotes",
+     "Prize Kiosk, Keepsakes, friend unlocks ('Follow Me')",
+     "5 friend reactions such as Leap Hug and Nose Boop"
+    ],
+    [
+     "Phone apps",
+     "Menus",
+     "Memo, Starcove, Omnidex, Footprints Journal, Vignette, Planet Building, Yoohoo, StarDash, MiniCorner, Camera, Album, Outfit, Map, Event Center, Homi Decor",
+     "Each is installed by a story memo"
+    ]
+   ]
+  },
+  {
+   "title": "House upgrades",
+   "note": "Buy from Mobai > Housing Services (Loomix Homes). You can pay Dough in instalments; the house is finished the next day. Total for all four upgrades: 206,200 Dough. No second floor or basement is documented; bigger tiers add rooms instead. A Footprint goal calls the top tier 'Perfect Villa'.",
+   "columns": [
+    "Stage",
+    "House",
+    "Indoor size",
+    "Yard",
+    "Dough cost",
+    "Home Rating needed",
+    "Exterior colours"
+   ],
+   "rows": [
+    [
+     "1",
+     "Grasstop Grotto (starter, placed with My Building Kit)",
+     "6 x 6",
+     "5 x 4",
+     "Free",
+     "-",
+     "-"
+    ],
+    [
+     "2",
+     "Small Cottage",
+     "8 x 8",
+     "5 x 4",
+     "1,200",
+     "None",
+     "Blue, Yellow, Brown"
+    ],
+    [
+     "3",
+     "Charming Cottage",
+     "10 x 10",
+     "7 x 4",
+     "5,000",
+     "350 (rank 2 stars)",
+     "Blue, Yellow, Brown"
+    ],
+    [
+     "4",
+     "Bright Cottage",
+     "2 rooms",
+     "7 x 4",
+     "50,000",
+     "600 (rank 3 stars)",
+     "Green, Yellow, Black"
+    ],
+    [
+     "5",
+     "Cozy Villa (final)",
+     "3 rooms",
+     "7 x 4",
+     "150,000",
+     "Rank 4 (score not recorded)",
+     "Green, Yellow, Black"
+    ]
+   ]
+  },
+  {
+   "title": "Home Rating",
+   "note": "Unlocks after you own the Small Cottage. Press Home Rating indoors and apply for certification as often as you like. Score depends on amount, variety, colour, material and rarity of furniture; matching a furniture series helps. Footprint goals at 380 and 480 pay extra. This rating is separate from Homi Decor, which scores Neighbor homes.",
+   "columns": [
+    "Rank",
+    "Score to reach",
+    "Reward"
+   ],
+   "rows": [
+    [
+     "Lv.1 (1 star)",
+     "Given when rating unlocks",
+     "1-star wreath for the door"
+    ],
+    [
+     "Lv.2 (2 stars)",
+     "350",
+     "2-star wreath; Charming Cottage order unlocks"
+    ],
+    [
+     "Lv.3 (3 stars)",
+     "600",
+     "3-star wreath; Bright Cottage order unlocks"
+    ],
+    [
+     "Lv.4",
+     "Not recorded",
+     "Exterior reward; Cozy Villa order unlocks"
+    ],
+    [
+     "Lv.5",
+     "Not recorded",
+     "Exterior reward"
+    ]
+   ]
+  },
+  {
+   "title": "Neighbor houses",
+   "note": "All are 8 x 8 inside with a 5 x 4 yard. The upgrade opens the day after you learn that Neighbor's Vignette: talk about their dream home to get the blueprint, order it under Housing Services > Neighbors' House, and it is built the next day. Materials are beta records.",
+   "columns": [
+    "Neighbor",
+    "House",
+    "Blueprint + materials"
+   ],
+   "rows": [
+    [
+     "Yunguo",
+     "Bamboo Harvest House",
+     "Blueprint, 10 Tree Sap, 15 Broken Wood"
+    ],
+    [
+     "Msafiri",
+     "Savanna Sunset House",
+     "Blueprint, 10 Tree Sap, 10 Iron Ore, 8 Baobab Wood"
+    ],
+    [
+     "Isaki",
+     "Mushi no Mori (Bugsong) House",
+     "Blueprint, 10 Tree Sap, 10 Iron Ore, 20 Broken Wood"
+    ],
+    [
+     "Rebella",
+     "Fluorite House",
+     "Blueprint, 10 Iron Ore, 10 Tree Sap, 10 Quartz"
+    ],
+    [
+     "Dorjelang",
+     "Yakraft House",
+     "Blueprint, 10 Tree Sap, 10 Raw Timber, 20 Broken Wood"
+    ],
+    [
+     "Harpeno",
+     "Starhaven House",
+     "Blueprint, 15 Dracaena Wood, 10 Tree Sap, 10 Cactus Fiber"
+    ],
+    [
+     "Medowlyn",
+     "Floofy House",
+     "Blueprint; materials not recorded"
+    ],
+    [
+     "Heyu",
+     "Timeless Pine House",
+     "Blueprint; materials not recorded"
+    ],
+    [
+     "Tika",
+     "Orchard Sprout House",
+     "Blueprint; materials not recorded"
+    ],
+    [
+     "Manna",
+     "Peach Tassel House",
+     "Blueprint; materials not recorded"
+    ],
+    [
+     "Nerina",
+     "Wavesong House",
+     "10 Tree Sap, 30 Broken Seashell, 30 Coral Branch (order removed in Final Beta; unconfirmed)"
+    ]
+   ]
+  },
+  {
+   "title": "Homi Decor",
+   "note": "Beta records; each reward set once per Neighbor. Listed score marks are 500/700, 600/1,000 and 800/1,400 (meaning of the pairs not explained). Required lists mix generic items (bed, window, lighting) with the Neighbor's own wall, floor and signature piece.",
+   "columns": [
+    "Request",
+    "Unlock",
+    "3-star reward",
+    "4-star reward",
+    "5-star reward"
+   ],
+   "rows": [
+    [
+     "Basic",
+     "Bond 6 with a settled Neighbor whose house you upgraded; install the app at Mobai",
+     "50 Dough + 5 Bond",
+     "75 Dough",
+     "100 Dough"
+    ],
+    [
+     "Wish (their own furniture set)",
+     "5 days after finishing Basic",
+     "100 Dough + 5 Bond",
+     "150 Dough",
+     "200 Dough"
+    ]
+   ]
+  },
+  {
+   "title": "Planet Building and terraforming unlocks",
+   "columns": [
+    "Feature",
+    "Unlock",
+    "What it lets you do"
+   ],
+   "rows": [
+    [
+     "Bridges",
+     "Main memo 'Build a Better Planet' (learn the Simple Wooden Bridge Inspo Card)",
+     "Cross rivers"
+    ],
+    [
+     "Paint Roller / paths",
+     "Memo 'New Tool for Planet Building'",
+     "Pave ground and add decals"
+    ],
+    [
+     "Planet Building app (Planetmaker)",
+     "Memo 'Beautify the Outdoor Scenery', around day 4-5 of steady play",
+     "Top-down Item Mode: move, rotate, store houses, trees, furniture; K on PC; must Save & Exit"
+    ],
+    [
+     "Slopes / ramps",
+     "After the Highland (mountain) area from Luca Arbor Lv.13",
+     "Simple Wooden Ramp to climb cliffs"
+    ],
+    [
+     "Terrain modification",
+     "Main memo 'Planet Landscaping Galore' (one guide ties expanded terraforming to Luca Arbor Lv.23)",
+     "Raised platforms up to 8 tiers, shrinking every 3 tiers; waterfalls in the middle of a platform"
+    ],
+    [
+     "Vignettes",
+     "Memo 'Decorate the Stars' (buy Flower Box 1 at Loomix Mart)",
+     "Preset outdoor scenes that pay Footprints, Bond or spawn a creature"
+    ],
+    [
+     "Blueprints",
+     "Decorating Skill Lv.4 (templates); Lv.5 custom + import, up to 30 saved",
+     "Save and share whole layouts by code or MiniCorner"
+    ],
+    [
+     "Luca Fruits",
+     "Luca Arbor levels and Keepsakes",
+     "Recolour grass, beach, reefs, rivers, cliffs, clouds, stars"
+    ],
+    [
+     "Area Load",
+     "Always on",
+     "Each zone holds 10,000 load; at the cap you cannot place or plant more there"
+    ],
+    [
+     "Recover tools",
+     "Planet Building menu",
+     "Collect Lost Items, Repair Damaged Terrain, Ctrl+Z undo on PC"
+    ]
+   ]
+  },
+  {
+   "title": "Luca Arbor levels",
+   "note": "Levels 1-14 match launch (v1.0) guides; 15-40 come from the beta table with v1.0 changes folded in by a fan wiki, so check in game. Whole track costs about 1,000 Luca (one source intro says 960) and pays about 800 Lucasprouts. Luca comes from permanent Footprint tiers (1-8 each) and main memo rewards, not from the field.",
+   "columns": [
+    "Level",
+    "Luca to reach it",
+    "Lucasprouts paid",
+    "Unlock"
+   ],
+   "rows": [
+    [
+     "1",
+     "Free",
+     "-",
+     "Beach area; Luca Fruit slot +1"
+    ],
+    [
+     "2",
+     "20",
+     "10",
+     "Farming unlocked"
+    ],
+    [
+     "3",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "4",
+     "20",
+     "10",
+     "Luca Fruit: Starlined Meadows (Hexia start) or Starbloom Meadows (Taffeh start)"
+    ],
+    [
+     "5",
+     "35",
+     "50",
+     "Weather system"
+    ],
+    [
+     "6",
+     "20",
+     "10",
+     "Farm plots +5. Next level needs the Omni-Gallery finished ('First Visit to the Giftarium')"
+    ],
+    [
+     "7",
+     "20",
+     "10",
+     "Luca Fruit: Dragonstone Reef; fruit slot +1"
+    ],
+    [
+     "8",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "9",
+     "20",
+     "10",
+     "Dirt Mound terrain (daily dig spots, Meteorite Ore). Next level needs Glenn's Goods store built"
+    ],
+    [
+     "10",
+     "35",
+     "50",
+     "Luca Fruit: Pinecone Constellations; fruit slot +1"
+    ],
+    [
+     "11",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "12",
+     "20",
+     "10",
+     "Fruit slot +1"
+    ],
+    [
+     "13",
+     "20",
+     "10",
+     "Mountain / Highland area"
+    ],
+    [
+     "14",
+     "20",
+     "10",
+     "Flower Trees of your home galaxy. Next level needs the Station finished"
+    ],
+    [
+     "15",
+     "40",
+     "50",
+     "Luca Fruit: Cherry Blossom Beaches"
+    ],
+    [
+     "16",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "17",
+     "20",
+     "10",
+     "Neighbor Capacity +1"
+    ],
+    [
+     "18",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "19",
+     "20",
+     "10",
+     "Fruit slot +1. Next level needs the Neighbor Hub finished"
+    ],
+    [
+     "20",
+     "40",
+     "50",
+     "The other meadow pattern fruit (Starbloom for Hexia, Starlined for Taffeh)"
+    ],
+    [
+     "21",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "22",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "23",
+     "20",
+     "10",
+     "Meteor Shower"
+    ],
+    [
+     "24",
+     "20",
+     "10",
+     "Neighbor Capacity +1. Next level needs Trixie's quest chain"
+    ],
+    [
+     "25",
+     "40",
+     "50",
+     "Luca Fruit: Morning Glory Meadows"
+    ],
+    [
+     "26",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "27",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "28",
+     "20",
+     "10",
+     "Neighbor Capacity +1"
+    ],
+    [
+     "29",
+     "20",
+     "10",
+     "Farm plots +5"
+    ],
+    [
+     "30",
+     "50",
+     "50",
+     "Fruit slot +1"
+    ],
+    [
+     "31",
+     "25",
+     "20",
+     "Neighbor Capacity +1 (an older beta table listed farm plots here)"
+    ],
+    [
+     "32",
+     "25",
+     "20",
+     "Lucasprouts only"
+    ],
+    [
+     "33",
+     "25",
+     "20",
+     "Fruit slot +1"
+    ],
+    [
+     "34",
+     "25",
+     "20",
+     "Lucasprouts only"
+    ],
+    [
+     "35",
+     "50",
+     "50",
+     "Fruit slot +1 (payout was 20 in beta)"
+    ],
+    [
+     "36",
+     "25",
+     "20",
+     "Lucasprouts only"
+    ],
+    [
+     "37",
+     "25",
+     "20",
+     "Fruit slot +1"
+    ],
+    [
+     "38",
+     "25",
+     "20",
+     "Lucasprouts only"
+    ],
+    [
+     "39",
+     "25",
+     "20",
+     "Fruit slot +1"
+    ],
+    [
+     "40",
+     "50",
+     "60",
+     "Title: Planet Homesteader"
+    ]
+   ]
+  },
+  {
+   "title": "Planet Growth Rewards",
+   "note": "Permanent Event Center campaign (10 Sea Whistles total, no deadline). The Event Center opens after the 'Miracle Parade Station' story memo; claim any milestones you already passed.",
+   "columns": [
+    "Luca Arbor level",
+    "Reward"
+   ],
+   "rows": [
+    [
+     "2",
+     "1 Sea Whistle"
+    ],
+    [
+     "7",
+     "1 Sea Whistle"
+    ],
+    [
+     "10",
+     "1 Sea Whistle"
+    ],
+    [
+     "15",
+     "1 Sea Whistle"
+    ],
+    [
+     "20",
+     "2 Sea Whistles"
+    ],
+    [
+     "25",
+     "2 Sea Whistles"
+    ],
+    [
+     "30",
+     "2 Sea Whistles"
+    ]
+   ]
+  },
+  {
+   "title": "Luca Fruits",
+   "note": "Set fruits at the Luca Arbor in the plaza; slots come from Arbor levels 1, 7, 10, 12, 19, 30, 33, 35, 37, 39.",
+   "columns": [
+    "Fruit",
+    "Changes",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Starlined Meadows",
+     "Grass pattern",
+     "Arbor Lv.4 (Hexia) / Lv.20 (Taffeh)"
+    ],
+    [
+     "Starbloom Meadows",
+     "Grass pattern",
+     "Arbor Lv.4 (Taffeh) / Lv.20 (Hexia)"
+    ],
+    [
+     "Dragonstone Reef",
+     "Reef colour",
+     "Arbor Lv.7"
+    ],
+    [
+     "Pinecone Constellations",
+     "Constellation",
+     "Arbor Lv.10"
+    ],
+    [
+     "Cherry Blossom Beaches",
+     "Beach colour",
+     "Arbor Lv.15"
+    ],
+    [
+     "Morning Glory Meadows",
+     "Grass colour",
+     "Arbor Lv.25"
+    ],
+    [
+     "Hexia Meadows / Taffeh Meadows",
+     "Grass colour",
+     "Source not listed"
+    ],
+    [
+     "Bamboo Brooks",
+     "River colour",
+     "Yunguo keepsakes"
+    ],
+    [
+     "Crimsoncloud Cliffs",
+     "Cliffs",
+     "Dorjelang keepsakes"
+    ],
+    [
+     "Drowsy Cloudlet",
+     "Clouds",
+     "Medowlyn keepsakes"
+    ],
+    [
+     "Echoing Star Sigil",
+     "Sky decoration",
+     "Msafiri keepsakes"
+    ],
+    [
+     "Iridescent Cliffs",
+     "Cliffs",
+     "Rebella keepsakes"
+    ],
+    [
+     "Mossy Reef",
+     "Reef colour",
+     "Tika keepsakes"
+    ],
+    [
+     "Pawprint Sigil",
+     "Sky decoration",
+     "Isaki keepsakes"
+    ],
+    [
+     "Skywoven Plume",
+     "Constellation",
+     "Harpeno keepsakes"
+    ],
+    [
+     "Soaring Crane",
+     "Clouds",
+     "Heyu keepsakes"
+    ],
+    [
+     "Wing Chun Flow",
+     "River colour",
+     "Manna keepsakes"
+    ],
+    [
+     "Snowspring Waters",
+     "River colour",
+     "Season of Snowfall keepsakes"
+    ],
+    [
+     "Luminescent Waves",
+     "Waves",
+     "Nerina track (unconfirmed)"
+    ]
+   ]
+  },
+  {
+   "title": "Footprints (permanent achievements)",
+   "note": "Each tier pays 100-800 Footprints plus Luca (1, 2, 3, 4, then 8 on the fifth tier). 65 sets in 15 themes are recorded; '?' means not captured. Thresholds are mostly beta values (launch guides show small differences, e.g. Mining tier 3 = 90, tier 5 = 350). Footprints (the currency) are spent at Loomix Mart, including Star Anchors and new hairstyles.",
+   "columns": [
+    "Footprint",
+    "Goal",
+    "Tier thresholds"
+   ],
+   "rows": [
+    [
+     "Profishional Angler",
+     "Catch fish on your planet",
+     "25 / 50 / 100 / 200 / 350"
+    ],
+    [
+     "Fish Collector",
+     "Donate fish",
+     "15 / 30 / 45 / 60 / 75"
+    ],
+    [
+     "Bug Wrangler",
+     "Catch insects on your planet",
+     "25 / 50 / 100 / 200 / 350"
+    ],
+    [
+     "Insect Collector",
+     "Donate insects",
+     "10 / 15 / 20 / 25 / 30"
+    ],
+    [
+     "Beachcombing Beast",
+     "Catch shore-dwellers",
+     "25 / 50 / 100 / 200 / 350"
+    ],
+    [
+     "Shore-Dweller Collector",
+     "Donate shore-dwellers",
+     "5 / 10 / 15 / 20 / 25"
+    ],
+    [
+     "Caught a Redmoon Snakehead",
+     "Catch that fish once",
+     "1 (pays 1,000 Footprints)"
+    ],
+    [
+     "Busy Bee",
+     "Use Stamina",
+     "50 / 200 / 500 / 1000 / 1500"
+    ],
+    [
+     "Lumber Axpert",
+     "Chop wood",
+     "25 / 50 / 100 / 200 / 300-350"
+    ],
+    [
+     "Rock Star",
+     "Mine ore with the Mattock",
+     "15 / 30 / 80-90 / 160 / 300-350"
+    ],
+    [
+     "Ground Breaker",
+     "Dig up items with the Shovel",
+     "10 / 20 / 30 / 40 / 50"
+    ],
+    [
+     "Shooting Star Catcher",
+     "Net shooting stars",
+     "6 / 12 / 24"
+    ],
+    [
+     "Flotsam Salvager",
+     "Pick up Drifting Stars on the shore",
+     "2 / 10"
+    ],
+    [
+     "Everyday Helper",
+     "Complete seasonal Daily Footprints",
+     "3 / 15 / 50"
+    ],
+    [
+     "From Seed to Luca Arbor",
+     "Luca Arbor level 15",
+     "1"
+    ],
+    [
+     "Luca Wizard",
+     "Collect Luca Fruits",
+     "2 / 4 / 6"
+    ],
+    [
+     "Omni-Curator",
+     "Omnidex collection total",
+     "? / ? / 100"
+    ],
+    [
+     "Crop Cultivator",
+     "Plant crops",
+     "? / 60 / ? / 300"
+    ],
+    [
+     "Plant Quencher",
+     "Water plants",
+     "? / 40 / ? / 160 / 300"
+    ],
+    [
+     "Master Wildgrass Mower",
+     "Pick up wildgrass",
+     "20 / 70 / 150 / 250 / 400"
+    ],
+    [
+     "Strange Crop Cultivator",
+     "Harvest strange crops",
+     "1 / 10"
+    ],
+    [
+     "Verdant Virtuoso",
+     "Plant flower seeds",
+     "10 / 50"
+    ],
+    [
+     "Recipe Supplier",
+     "Discover recipes",
+     "5 / 10 / 20 / 30 / 40"
+    ],
+    [
+     "Smoldering Stove",
+     "Obtain dishes",
+     "15 / 40 / 80 / 150 / 250"
+    ],
+    [
+     "Furniture Color / Hairstyle Color",
+     "Dye furniture / dye hair",
+     "10 each"
+    ],
+    [
+     "Inspo Master",
+     "Craft furniture",
+     "5 / 10 / 20 / 30 / 40"
+    ],
+    [
+     "Furniture Collector",
+     "Place furniture at home",
+     "10 / 20"
+    ],
+    [
+     "Home Decor Star",
+     "Reach a Home Rating",
+     "380 / 480"
+    ],
+    [
+     "Perfect Home",
+     "Upgrade to the top villa",
+     "1"
+    ],
+    [
+     "Fashionista",
+     "Own clothing items",
+     "? / 10 / 20 / 30 / 50"
+    ],
+    [
+     "Glenn's Regular Customer",
+     "Buy at Glenn's",
+     "10 / 200"
+    ],
+    [
+     "Smoking Calculator",
+     "Spend Dough at Glenn's Goods",
+     "400 / 2000 / ? / 8000"
+    ],
+    [
+     "Loony About Loomix",
+     "Redeem Loomix Mart products",
+     "3 / 20 / 50"
+    ],
+    [
+     "Greenmarket Trader",
+     "Sell crops on other planets",
+     "200"
+    ],
+    [
+     "Bustling Planet",
+     "Welcome new Neighbors",
+     "3 / 4 / 6"
+    ],
+    [
+     "Neighbors' Haven",
+     "Build houses for Neighbors",
+     "? / 3 / 4 / 5"
+    ],
+    [
+     "Cozy Homes for All!",
+     "Upgrade Neighbor houses",
+     "2 / 2 / 4 / 5 / 6"
+    ],
+    [
+     "Gifted Giver",
+     "Give gifts",
+     "2 / 5 / 10 / 20"
+    ],
+    [
+     "Friendly Neighbor",
+     "Chat with Neighbors",
+     "20"
+    ],
+    [
+     "Neighborly Bond",
+     "Raise Bond levels",
+     "1 / 2 / 3 / 4"
+    ],
+    [
+     "Islet Encounters",
+     "Meet Neighbors in the Starsea",
+     "5 / 10"
+    ],
+    [
+     "Stable Star Anchor",
+     "Use Star Anchors",
+     "5 / 10"
+    ],
+    [
+     "Sap Forager",
+     "Obtain Tree Sap",
+     "? / 20 / 40 / 70"
+    ],
+    [
+     "Bridge Planner",
+     "Place bridges or inclines",
+     "? / 7 / 12"
+    ],
+    [
+     "Reaction Tinkerer",
+     "Learn reactions",
+     "8 / ? / 16"
+    ],
+    [
+     "Social set",
+     "Add a friend, visit a planet, host a visitor, leave 3 surprise boxes, gift 2 flowers, place 3 welcome gifts, take 5 photos",
+     "1 tier each"
+    ],
+    [
+     "True Friendship",
+     "Become Best Friends",
+     "1 / 3"
+    ],
+    [
+     "Civilla's Turn of Luck",
+     "Play the Hat-Trick wheel",
+     "10 / 50"
+    ]
+   ]
+  },
+  {
+   "title": "Daily Footprints",
+   "note": "Unlocks at the start of day 2. Fill the gauge for a first reward of 400 Footprints a day; it also brings the day's Archiboo and (at launch) the daily Lucasprouts. Resets at 06:00 server time.",
+   "columns": [
+    "Category",
+    "Example activities"
+   ],
+   "rows": [
+    [
+     "Life",
+     "Fishing, watering plants, gathering, cooking"
+    ],
+    [
+     "Neighbors",
+     "Finish a Neighbor event, take a photo with a Neighbor, chat"
+    ],
+    [
+     "Special events",
+     "Join the current season or holiday event, exchange Keepsakes"
+    ],
+    [
+     "Social",
+     "Bazaar activities, Hat-Trick Magic Wheel"
+    ],
+    [
+     "Planet building",
+     "Finish a building session, visit another planet"
+    ]
+   ]
+  },
+  {
+   "title": "Omnidex and Omni-Gallery",
+   "columns": [
+    "System",
+    "How it works",
+    "Rewards"
+   ],
+   "rows": [
+    [
+     "Omnidex (phone app)",
+     "Auto-records the first of everything: creatures, plants, dishes, furniture, materials and more in 6 categories. Unlocks with the memo 'Freshwater Fish Observation'",
+     "Category progress bars pay Omni-Vouchers; a Collection Score ladder pays titles, Dough, rugs and Lucasprouts"
+    ],
+    [
+     "Ecohouse -> Omni-Gallery",
+     "Place the Ecohouse kit from Mors on day 1 and donate the first catch of each species. 35 different species donated completes the Omni-Gallery (finished the next day)",
+     "Aquarium and Insectarium displays, daily trivia (1 Omni-Voucher), Giftarium shop"
+    ],
+    [
+     "Catch vs donate",
+     "Catching fills the Omnidex; donating to Mors is a separate step and feeds the Collector Footprints",
+     "Donate first, sell duplicates"
+    ],
+    [
+     "Giftarium (Roofus)",
+     "Daily rotating stock bought with Omni-Vouchers; 10 display stands",
+     "Stands 3-7 need 20/40/60/80/100 researched 3-star creatures; stands 8-10 need 30/40/60 large species (beta record)"
+    ],
+    [
+     "Season of Snowfall",
+     "Adds 48 limited creatures to the Omnidex",
+     "Omni-Vouchers by progress and a limited furniture piece for the full set"
+    ]
+   ]
+  },
+  {
+   "title": "Omnidex score rewards (beta record)",
+   "note": "Rarer (higher-star) creatures add more score. A fan wiki also counts about 820 Lucasprouts from this ladder. Not re-verified at launch.",
+   "columns": [
+    "Score",
+    "Title earned",
+    "Extra reward"
+   ],
+   "rows": [
+    [
+     "400",
+     "Budding Archivist-in-Training",
+     "100 Dough"
+    ],
+    [
+     "800",
+     "Aspiring Assistant Archivist",
+     "Hexia Blossom Rug"
+    ],
+    [
+     "1,600",
+     "Practiced Associate Archivist",
+     "Taffeh Wildbloom Rug"
+    ],
+    [
+     "3,500",
+     "Perceptive Senior Archivist",
+     "Hexia Meadow Rug"
+    ],
+    [
+     "5,000",
+     "Versatile Archivist Advisor",
+     "Taffeh Fullbloom Rug"
+    ],
+    [
+     "8,000",
+     "Illustrious Expert Archivist",
+     "500 Dough"
+    ],
+    [
+     "11,000",
+     "Peerless Archivist Mentor",
+     "500 Dough"
+    ],
+    [
+     "15,000",
+     "Legendary Archivist Laureate",
+     "1,000 Dough"
+    ]
+   ]
+  },
+  {
+   "title": "Character customisation",
+   "columns": [
+    "What",
+    "Where to change",
+    "Cost / unlock"
+   ],
+   "rows": [
+    [
+     "Creation options",
+     "Character creator",
+     "5 skin tones, 6 eye shapes, 5 eye colours, 6 hairstyles, hair colour palette, starter outfit in 4 colours. No gender choice"
+    ],
+    [
+     "Hairstyle, eyes, skin tone",
+     "Outfit app > Dress Up > Appearance (app arrives in the day-1 memo 'First-Day Dinner')",
+     "Free for styles you own"
+    ],
+    [
+     "New hairstyles and eye styles",
+     "Loomix Mart 'Daily Styles' (rotates daily) or Bazaar Prize Kiosk 'Bazaar Style'",
+     "Footprints, or 500 Bazaar Jelly for any hairstyle"
+    ],
+    [
+     "Hair base colour (Flower Dye)",
+     "Nimue's Spell Salon in the Galactic Bazaar",
+     "Up to 2 flower types; rolls 1 of 6 shades in the colour family. Flowers needed: 30 (2-Dough flowers), 3 (12), 2 (48) or 1 (240)"
+    ],
+    [
+     "Hair highlights (Spellbubble Dye)",
+     "Spell Salon",
+     "Spellbubbles from the Curio Emporium, Starsea Call, or Nimue's trade for gold-quality flowers"
+    ],
+    [
+     "Duplicate shades",
+     "Spell Salon exchange",
+     "Duplicates give Spellbound Musing / Whisper Tags to trade for the exact shade"
+    ],
+    [
+     "Resplendent colours",
+     "Bonus bubble from Spellbubble draws",
+     "0.01% base chance, guaranteed within 102 draws; limited-time colours"
+    ],
+    [
+     "Clothes",
+     "Dress Up; Glenn's Goods, Loomix Mart, Starsea Call, Curio Emporium",
+     "Dough, Footprints, whistles, Miraprint"
+    ],
+    [
+     "Nickname and planet name",
+     "Profile editing",
+     "Free, 72-hour cooldown each"
+    ],
+    [
+     "Birthday, starting galaxy, server",
+     "Set at the start",
+     "Cannot be changed"
+    ]
+   ]
+  },
+  {
+   "title": "Hair dye flower mixes",
+   "note": "Resulting hair colour family when two flower dye colours are combined (fan-wiki chart). A flower's dye colour can differ from the colour in its name. Use picked blooms, not dug-up plants.",
+   "columns": [
+    "Flower 1 \\ Flower 2",
+    "White",
+    "Red",
+    "Pink",
+    "Purple",
+    "Blue",
+    "Teal",
+    "Green",
+    "Yellow",
+    "Orange",
+    "Black"
+   ],
+   "rows": [
+    [
+     "White",
+     "-",
+     "Pink",
+     "Orange",
+     "Pink",
+     "Teal",
+     "Blue",
+     "Teal",
+     "Orange",
+     "Pink",
+     "Teal"
+    ],
+    [
+     "Red",
+     "Pink",
+     "-",
+     "Orange",
+     "Black",
+     "Purple",
+     "White",
+     "Orange",
+     "Orange",
+     "Yellow",
+     "Purple"
+    ],
+    [
+     "Pink",
+     "Orange",
+     "Orange",
+     "-",
+     "Red",
+     "Purple",
+     "Purple",
+     "Orange",
+     "Orange",
+     "Red",
+     "Red"
+    ],
+    [
+     "Purple",
+     "Pink",
+     "Black",
+     "Red",
+     "-",
+     "Teal",
+     "Blue",
+     "Black",
+     "Black",
+     "Red",
+     "Red"
+    ],
+    [
+     "Blue",
+     "Teal",
+     "Purple",
+     "Purple",
+     "Teal",
+     "-",
+     "Green",
+     "Teal",
+     "Green",
+     "Black",
+     "Teal"
+    ],
+    [
+     "Teal",
+     "Blue",
+     "White",
+     "Purple",
+     "Blue",
+     "Green",
+     "-",
+     "Blue",
+     "Green",
+     "Yellow",
+     "Blue"
+    ],
+    [
+     "Green",
+     "Teal",
+     "Orange",
+     "Orange",
+     "Black",
+     "Teal",
+     "Blue",
+     "-",
+     "Teal",
+     "Yellow",
+     "Teal"
+    ],
+    [
+     "Yellow",
+     "Orange",
+     "Orange",
+     "Orange",
+     "Black",
+     "Green",
+     "Green",
+     "Teal",
+     "-",
+     "Red",
+     "Green"
+    ],
+    [
+     "Orange",
+     "Pink",
+     "Yellow",
+     "Red",
+     "Red",
+     "Black",
+     "Yellow",
+     "Yellow",
+     "Red",
+     "-",
+     "Red"
+    ],
+    [
+     "Black",
+     "Teal",
+     "Purple",
+     "Red",
+     "Red",
+     "Teal",
+     "Blue",
+     "Teal",
+     "Green",
+     "Red",
+     "-"
+    ]
+   ]
+  },
+  {
+   "title": "Multiplayer",
+   "columns": [
+    "Feature",
+    "How it works",
+    "Limits"
+   ],
+   "rows": [
+    [
+     "Yoohoo (friends app)",
+     "Installed when you first reach the Galactic Bazaar (memo 'Planet Station Sign'). Add by UID; requests last 20 days",
+     "60 Acquaintances, 75 Starmigos, 5 Best Friends, 100 pending requests"
+    ],
+    [
+     "Visiting",
+     "Yoohoo > Starmigo > Interact > Visit Star, or enter a Star Code",
+     "7 visitors per planet; same server only (America, Europe, Asia, TW/HK/MO)"
+    ],
+    [
+     "Star Codes",
+     "8-character code per planet, hidden by default. Set it to always open or to visiting hours in Multiplayer settings; unlocked during memo 'Another Mysterious Visitor'",
+     "Shared daily codes on fan boards expire at the 06:00 shop refresh unless kept open"
+    ],
+    [
+     "What visitors can do",
+     "Shop at the host's Glenn's Goods (stock differs per planet), buy seeds, sell crops at the host's Greenmarket (compare prices), talk to Neighbors, water flowers (raises rare-colour chance), leave gifts",
+     "Gathering with tools needs the owner's permission; loot goes to a sub-backpack until you go home"
+    ],
+    [
+     "Friend perks",
+     "Private chat, 'Follow Me' and 5 friend reactions, gift table and Welcome Gift Rack, Friendship Surprise Boxes, sharing birthday cake",
+     "Popularity and Impression Lighthouse messages record visits"
+    ],
+    [
+     "Friend Follow",
+     "Hanging out with a friend can speed up gathering and pays the follower Footprints",
+     "Final Beta feature, unconfirmed at launch"
+    ],
+    [
+     "Best Friends",
+     "Made at the Kindred Gate in the Galactic Bazaar once enough friendship points build up",
+     "5 maximum"
+    ],
+    [
+     "Galactic Bazaar",
+     "Shared hub reached from Elsasani's pier: Cafe Untamed (private room for invited friends), Aleo's stage games, Hat-Trick wheel, campfire games, Almif card table (2-4 players), river fishing, Spell Salon, Prize Kiosk",
+     "Bazaar Jelly from activities is capped daily (80 in beta); Daily Mingle tasks are extra. Bonfire seats 6, dance game 4 (older record)"
+    ],
+    [
+     "MiniCorner",
+     "In-game feed for sharing blueprints and layouts",
+     "-"
+    ],
+    [
+     "Cross-platform",
+     "Multiplayer works only inside one server; no server transfers. Cross-platform details were not checked",
+     "Unconfirmed"
+    ]
+   ]
+  },
+  {
+   "title": "Skills and what they unlock",
+   "columns": [
+    "Skill",
+    "Level",
+    "Unlock"
+   ],
+   "rows": [
+    [
+     "Cooking",
+     "2",
+     "Grain Porridge (Mighty Strike: all drops in one hit)"
+    ],
+    [
+     "Cooking",
+     "3",
+     "Fruit-Infused Fish Stew (Fishing Power), Seafood Combo Noodle Soup (Sneaking)"
+    ],
+    [
+     "Cooking",
+     "5",
+     "Dinner parties (talk to Mobai afterwards)"
+    ],
+    [
+     "Decorating",
+     "2, 3, 5, 6, 8",
+     "New Vignettes; Inspo Card rewards at 2-6"
+    ],
+    [
+     "Decorating",
+     "4",
+     "Blueprint templates"
+    ],
+    [
+     "Decorating",
+     "5",
+     "Custom and imported Blueprints (30 saved)"
+    ],
+    [
+     "Decorating",
+     "7-9",
+     "More Blueprint options; 800 and 1,000 Footprints at 7 and 8"
+    ],
+    [
+     "Delivery",
+     "-",
+     "Rises with StarDash orders, which pay Dough and tips"
+    ],
+    [
+     "Farming",
+     "-",
+     "Rises by selling crops and GreenNote tasks"
+    ]
+   ]
+  },
+  {
+   "title": "Your own birthday",
+   "note": "The date is set once at the start and cannot be changed; everything must be claimed that day.",
+   "columns": [
+    "Step",
+    "What you get"
+   ],
+   "rows": [
+    [
+     "Talk to Mobai in the plaza (memo 'Mobai's Surprise')",
+     "Wishing Star Birthday Crown, wearable for 24 hours"
+    ],
+    [
+     "Party",
+     "Song, candles (button or microphone), group photo"
+    ],
+    [
+     "After the party",
+     "A birthday cake to share that expires at day end"
+    ],
+    [
+     "Talk to Coordinators",
+     "Cake recipes from Mobai, Elsasani and Glenn; a dish from Trixie"
+    ],
+    [
+     "Talk to settled Neighbors",
+     "A gift pack each, e.g. Balloon Sets"
+    ],
+    [
+     "'It's my birthday today!' option",
+     "Ask anyone for a hug, a spin or the birthday song; some offer minigames"
+    ]
+   ]
+  },
+  {
+   "title": "First week roadmap",
+   "note": "A suggested order assembled from several beginner guides, not something the game enforces. Memo tasks with a moon icon need their first step done the day before, so check them before logging off.",
+   "columns": [
+    "Day",
+    "Do this",
+    "Why"
+   ],
+   "rows": [
+    [
+     "1",
+     "Claim mail and codes, follow the story memos, catch 5 freshwater fish and 5 bugs, place your starter hut near The Camp, build the Ecohouse, move Yunguo in, put Luca into the Arbor",
+     "Unlocks Omnidex, tools, Starcove and the beach overnight"
+    ],
+    [
+     "2",
+     "Learn farming from Yunguo (Shovel, Watering Bucket), fill every plot, start Daily Footprints and StarDash orders, take the first Starsea Voyage with all 5 anchors if it is open",
+     "Farming is the first steady Dough; voyages find Neighbors"
+    ],
+    [
+     "3",
+     "Fish, net and beachcomb at two different times of day; donate every first catch toward the 35 needed for the Omni-Gallery; sell Glenn one furniture piece at his premium",
+     "Gallery completion gates Arbor Lv.7"
+    ],
+    [
+     "4",
+     "Meet and gift the early Neighbors (check likes first), buy 3 Star Anchors, save 1,200 Dough for the Small Cottage; Planet Building opens around now so fix house positions",
+     "Bond 3 gets more Neighbors; rating unlocks after the cottage"
+    ],
+    [
+     "5",
+     "Second voyage loop for repeat meetings, finish Bond memos, apply for Home Rating toward 350",
+     "Second meeting = Bond 2; 350 opens the 5,000-Dough cottage"
+    ],
+    [
+     "6",
+     "Push the Arbor to Lv.5 (weather) and toward Lv.9-13 (Dirt Mounds, mountain); raise Cooking to Lv.5 for dinner parties",
+     "Each level also pays Lucasprouts and Sea Whistles"
+    ],
+    [
+     "7",
+     "Review: unclaimed mail and Event Center rewards, Bazaar daily jelly, Keepsake tiers; after Dec 11 start Season of Snowfall voyages in Zone H84",
+     "Seasonal Neighbors need two meetings before Feb 22, 2027"
+    ]
+   ]
+  },
+  {
+   "title": "Common mistakes",
+   "columns": [
+    "Mistake",
+    "Why it hurts",
+    "Do this instead"
+   ],
+   "rows": [
+    [
+     "Selling a first catch",
+     "It cannot be donated or registered for Collector goals",
+     "Donate to Mors first or park it in an Eco-Tank"
+    ],
+    [
+     "Gifting without checking tastes",
+     "A disliked gift is returned and wastes the single daily gift",
+     "Read the profile in Starcove; liked tags are broad categories"
+    ],
+    [
+     "Hoarding Luca",
+     "Only the Arbor uses it",
+     "Spend it as soon as a level is available"
+    ],
+    [
+     "Skipping a day of memos",
+     "Many memos finish 'tomorrow', so the chain slips a day",
+     "Do at least the main memo step daily"
+    ],
+    [
+     "Not buying Star Anchors",
+     "Limit is 3 per day and does not carry over",
+     "Buy all 3 every day"
+    ],
+    [
+     "Leaving mail unopened",
+     "PuffPost mail expires 30 days after arrival",
+     "Claim on login"
+    ],
+    [
+     "Playing at one time of day only",
+     "Night and weather-only creatures never appear",
+     "Check different hours and weather"
+    ],
+    [
+     "Splitting Lucasprouts between both whistle types",
+     "The two Starsea Call lines do not share currency",
+     "Pick one line first"
+    ],
+    [
+     "Filling Neighbor slots carelessly",
+     "No way to move a Neighbor out is known",
+     "Plan slots; keep room for a seasonal Neighbor"
+    ],
+    [
+     "Ignoring seasonal deadlines",
+     "Heyu, Medowlyn, Rebella vanish as invite options",
+     "Meet each twice and reach Bond 2 during the season"
+    ],
+    [
+     "Selling Tree Sap, Quartz, Iron Ore, lumber, Wildgrass early",
+     "Needed for Neighbor houses, furniture and fertiliser",
+     "Keep a stock; sell duplicate common fish and bugs"
+    ],
+    [
+     "Decorating densely near houses",
+     "Area Load cap (10,000) blocks more placing or planting",
+     "Spread orchards and farms into other zones"
+    ],
+    [
+     "Wrong server or birthday",
+     "Neither can be changed",
+     "Choose with friends before creating the character"
+    ],
+    [
+     "Expecting a bigger house without rating",
+     "Charming and Bright Cottage are gated by Home Rating",
+     "Furnish and re-apply for certification"
+    ]
+   ]
+  },
+  {
+   "title": "Shops and currencies (quick reference)",
+   "columns": [
+    "Currency",
+    "Earned from",
+    "Spent at"
+   ],
+   "rows": [
+    [
+     "Dough",
+     "Selling crops, fish, dishes, StarDash, Homi Decor",
+     "Glenn's Goods, house upgrades, Neighbor Wardrobe top-ups"
+    ],
+    [
+     "Footprints",
+     "Permanent and Daily Footprints, Vignettes, Neighbor Journeys",
+     "Loomix Mart (Star Anchors, hairstyles, furniture)"
+    ],
+    [
+     "Luca",
+     "Footprint tiers, main memos",
+     "Luca Arbor only"
+    ],
+    [
+     "Lucasprouts",
+     "Arbor levels, Omnidex ladder, outfit sets, Keepsakes, daily footprints",
+     "Sea Whistles (60) and Curio whistles (80) for Starsea Call"
+    ],
+    [
+     "Bazaar Jelly",
+     "Bazaar activities, Daily Mingles, river fishing",
+     "Prize Kiosk (reactions, instruments, hairstyles, wheel tickets)"
+    ],
+    [
+     "Omni-Voucher",
+     "Omnidex milestones, Mors's trivia",
+     "Giftarium"
+    ],
+    [
+     "White / Snowspring Archiboo",
+     "Daily Footprints activity",
+     "Neighbor Keepsakes"
+    ],
+    [
+     "Neighbor Outfit Token",
+     "Recycling unwanted clothes, Dough exchange (500 free at first)",
+     "Neighbor Wardrobe at Glenn's Goods"
+    ],
+    [
+     "Miraprint / Mirabell",
+     "Season and Starsea Call systems",
+     "Curio Emporium"
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  "Follow the main memos first every day; almost every tool and app is handed out by one.",
+  "Put Luca into the Arbor the moment a level is affordable: cheap levels pay back 10 Lucasprouts, milestone levels 50.",
+  "Arbor order that matters: 2 farming, 3 plots, 5 weather, 9 dirt mounds, 13 mountain, 17/24/28/31 Neighbor slots.",
+  "Donate the first of every species to Mors; 35 donations finish the Omni-Gallery, which the Arbor needs before level 7.",
+  "One chat and one gift per Neighbor per day is the whole Bond routine; then finish the memo named in Starcove to actually level up.",
+  "A Neighbor must be met twice in the Starsea before they can visit, and needs Bond 3 plus a free slot to move in.",
+  "Buy all 3 Star Anchors daily (100 + 200 + 200 Footprints) and sail the zone where the Neighbor you want lives.",
+  "Meet Heyu, Medowlyn and Rebella twice each in Hexia Zone H84 and reach Bond 2 before Feb 22, 2027.",
+  "Chopping and mining both use the Mattock; trees give up to 3 drops a day and rocks respawn elsewhere tomorrow.",
+  "Tools have no durability in any source read; Stamina is the limit, so load the Quick Bite Pouch with cooked food.",
+  "Eat Grain Porridge before a gathering run to get all drops in one swing.",
+  "Dig the daily Dirt Mounds after Arbor level 9 for Meteorite Ore.",
+  "Place your house and Neighbor houses near The Camp; you can move them freely once Planet Building opens around day 4-5.",
+  "Leave two spare tiles beside your house: the yard widens from 5x4 to 7x4 at Charming Cottage.",
+  "Home Rating can be re-applied for endlessly; matching a furniture series and adding decorations raises the score.",
+  "Cook the dish before accepting a StarDash order because the timer starts on acceptance.",
+  "Any hairstyle can be bought for 500 Bazaar Jelly if it never shows up in your Loomix Mart rotation.",
+  "Turn your Star Code to open so others can shop your planet; every planet's daily stock is different.",
+  "Ask a host for gathering permission before using tools on their planet.",
+  "Your birthday, starting galaxy and server are permanent; nickname and planet name can change every 72 hours.",
+  "Much third-party data still comes from the Final Beta; where this file says 'beta record', confirm in game."
+ ],
+ "sources": [
+  "https://petitplanetwiki.net/neighbors/",
+  "https://petitplanetwiki.net/neighbors/yunguo/",
+  "https://petitplanetwiki.net/gift-guide/",
+  "https://petitplanetwiki.net/house/",
+  "https://petitplanetwiki.net/how-to-move-house/",
+  "https://petitplanetwiki.net/luca-arbor/",
+  "https://petitplanetwiki.net/footprints/",
+  "https://petitplanetwiki.net/hair-dye/",
+  "https://petitplanetwiki.net/friend-board/",
+  "https://petitplanetwiki.net/shops/",
+  "https://petitplanetwiki.net/beginner-guide/",
+  "https://petitplanetwiki.org/neighbors",
+  "https://petitplanetwiki.org/bond-guide",
+  "https://petitplanetwiki.org/gift-guide",
+  "https://petitplanetwiki.org/housing",
+  "https://petitplanetwiki.org/homi-decor",
+  "https://petitplanetwiki.org/luca-arbor",
+  "https://petitplanetwiki.org/footprints",
+  "https://petitplanetwiki.org/omnidex",
+  "https://petitplanetwiki.org/galactic-bazaar",
+  "https://petitplanetwiki.org/starsea-voyage",
+  "https://petitplanetwiki.org/crafting",
+  "https://petitplanetwiki.gg/neighbors/",
+  "https://petitplanetwiki.gg/tools/",
+  "https://petitplanetwiki.gg/ai-npc/",
+  "https://petitplanetwiki.gg/daily/",
+  "https://petitplanetwiki.gg/gift-guide/",
+  "https://gamewith.ai/petitplanet/en/neighbors",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-move-in-neighbors",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-raise-bond",
+  "https://gamewith.ai/petitplanet/en/articles/birthday-guide",
+  "https://gamewith.ai/petitplanet/en/articles/dinner-party-guide",
+  "https://gamewith.ai/petitplanet/en/articles/starcove-guide",
+  "https://gamewith.ai/petitplanet/en/articles/vignette-guide",
+  "https://gamewith.ai/petitplanet/en/articles/neighbor-wardrobe-guide",
+  "https://gamewith.ai/petitplanet/en/articles/mattock-guide",
+  "https://gamewith.ai/petitplanet/en/articles/shovel",
+  "https://gamewith.ai/petitplanet/en/articles/watering-can",
+  "https://gamewith.ai/petitplanet/en/articles/paint-roller",
+  "https://gamewith.ai/petitplanet/en/articles/scarecrow",
+  "https://gamewith.ai/petitplanet/en/articles/fishing-guide",
+  "https://gamewith.ai/petitplanet/en/articles/bug-catching-guide",
+  "https://gamewith.ai/petitplanet/en/articles/beachcombing-guide",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-restore-stamina",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-build-and-upgrade-house",
+  "https://gamewith.ai/petitplanet/en/articles/home-rating-guide",
+  "https://gamewith.ai/petitplanet/en/articles/house-location-and-moving",
+  "https://gamewith.ai/petitplanet/en/articles/planet-building-guide",
+  "https://gamewith.ai/petitplanet/en/articles/area-load",
+  "https://gamewith.ai/petitplanet/en/articles/blueprint-guide",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-change-terrain-colors",
+  "https://gamewith.ai/petitplanet/en/articles/luca-arbor-guide",
+  "https://gamewith.ai/petitplanet/en/articles/planet-growth-rewards",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-get-jars-of-luca",
+  "https://gamewith.ai/petitplanet/en/articles/daily-footprints",
+  "https://gamewith.ai/petitplanet/en/articles/footprints-farming",
+  "https://gamewith.ai/petitplanet/en/articles/omnidex-guide",
+  "https://gamewith.ai/petitplanet/en/articles/omni-gallery",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-change-hair",
+  "https://gamewith.ai/petitplanet/en/articles/can-you-change-gender",
+  "https://gamewith.ai/petitplanet/en/articles/multiplayer-guide",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-add-friends",
+  "https://gamewith.ai/petitplanet/en/articles/galactic-bazaar-guide",
+  "https://gamewith.ai/petitplanet/en/articles/points-of-no-return",
+  "https://gamewith.ai/petitplanet/en/articles/beginners-guide",
+  "https://gamewith.ai/petitplanet/en/articles/season-of-snowfall",
+  "https://gamewith.ai/petitplanet/en/articles/how-to-get-archiboo",
+  "https://gamewith.ai/petitplanet/en/articles/daily-tasks",
+  "https://gamewith.ai/petitplanet/en/articles/starsea-voyage-guide",
+  "https://gamewith.ai/petitplanet/en/articles/star-anchor-guide",
+  "https://gamewith.ai/petitplanet/en/articles/photos-and-album",
+  "https://www.rosenberryrooms.com/petit-planet-neighbors-guide-gifts/",
+  "https://www.ldshop.gg/blog/petit-planet/neighbors-guide.html",
+  "https://www.destructoid.com/how-to-get-heyu-medowlyn-and-rebella-in-petit-planet/",
+  "https://petitplanethub.com/characters"
+ ]
+}
